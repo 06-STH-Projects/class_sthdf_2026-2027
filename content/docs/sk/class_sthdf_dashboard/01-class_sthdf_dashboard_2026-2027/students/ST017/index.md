@@ -141,7 +141,7 @@ fm_reserved2: ""
 ![Nightjar – model krytu](./img/iso_front_left.png)
 
 Nightjar (lelek) je dekoratívny vták, ktorý počúva: zapískaš a odpovie hlasom skutočného vtáka.
-Obsah tejto sekcie je prevzatý z dokumentácie projektu na [knifes.nightjar.gift](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/).
+Obsah tejto sekcie je prevzatý z dokumentácie projektu na [knifes.nightjar.gift](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/).
 
 ## Navigácia
 - 🧑‍🎓 [About Me](./about-me/index.md)
@@ -157,7 +157,7 @@ Obsah tejto sekcie je prevzatý z dokumentácie projektu na [knifes.nightjar.gif
 - 🎞️ Záverečná prezentácia: [slides.nightjar.gift](https://slides.nightjar.gift)
 - 📚 Dokumentácia a KNIFE blog: [knifes.nightjar.gift](https://knifes.nightjar.gift)
 - 🌐 Promo web: [nightjar.gift](https://nightjar.gift)
-- 💻 Repozitár dosiek, firmvéru a krytu: [github.com/iairu/ST-016-MOTHERBOARD](https://github.com/iairu/ST-016-MOTHERBOARD)
+- 💻 Repozitár dosiek, firmvéru a krytu: [github.com/iairu/ST-017-MOTHERBOARD](https://github.com/iairu/ST-017-MOTHERBOARD)
 
 ## Rýchly checklist
 - [x] About Me vyplnené

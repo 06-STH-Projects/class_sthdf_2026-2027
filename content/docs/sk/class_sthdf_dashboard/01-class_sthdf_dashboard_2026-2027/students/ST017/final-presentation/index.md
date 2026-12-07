@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/).
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zaverecna-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zaverecna-prezentacia/).
 
 ## 🔖 Stav projektu
 *(doplním pred finálnou prezentáciou v januári 2027)*
@@ -147,14 +147,14 @@ fm_reserved2: ""
 - Najväčšie prekvapenie počas výroby: …
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. **Business požiadavky** – lelek, ktorý zavrčí, keď držíš tlačidlo a zapískaš; v pokoji nič neodoberá; nabíja sa bez rozoberania ([Requirements](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/))
-2. **Top Level Architecture** – tlačidlo v napájaní → ESP32-S3 + MAX9814 → Q1 → DFPlayer Pro → R1 ∥ R2 → reproduktor; LiPo + TP4056 + F1 (v13) ([Architecture](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury))
+1. **Business požiadavky** – lelek, ktorý zavrčí, keď držíš tlačidlo a zapískaš; v pokoji nič neodoberá; nabíja sa bez rozoberania ([Requirements](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/))
+2. **Top Level Architecture** – tlačidlo v napájaní → ESP32-S3 + MAX9814 → Q1 → DFPlayer Pro → R1 ∥ R2 → reproduktor; LiPo + TP4056 + F1 (v13) ([Architecture](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury))
 3. **Solution Architecture** – dve polovice zo smrekového hranola, kapsy pre všetky diely, USB kanál pod chvostom, hlavica tlačidla na švíku, bukové kolíky
-4. **Analysis** – výber dreva podľa dostupných hranolov, prúdová bilancia, výber batérie a modulov ([Feasibility](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti))
-5. **Design** – rozmery, kapsy, mriežka, schéma v13 / v13L ([Design](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/))
-6. **Implementation** – CAM, výroba, firmvér `whistle.ino`, kusovník v13 ([Implementation](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/))
-7. **Verification & Testing** – testy T-01 … T-08 a ich výsledky ([Testing](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/))
-8. **Operation** – návod na používanie a nabíjanie ([User Guide](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka))
+4. **Analysis** – výber dreva podľa dostupných hranolov, prúdová bilancia, výber batérie a modulov ([Feasibility](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti))
+5. **Design** – rozmery, kapsy, mriežka, schéma v13 / v13L ([Design](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/))
+6. **Implementation** – CAM, výroba, firmvér `whistle.ino`, kusovník v13 ([Implementation](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/))
+7. **Verification & Testing** – testy T-01 … T-08 a ich výsledky ([Testing](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/))
+8. **Operation** – návod na používanie a nabíjanie ([User Guide](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka))
 
 ![V-model projektu](../img/v-model.svg)
 
@@ -165,7 +165,7 @@ fm_reserved2: ""
 ![Lelek – model krytu v2](../img/iso_front_left.png)
 
 - Demo naživo: držať tlačidlo, zapískať, lelek zavrčí; ukázať, že bez pískania a po pustení je ticho.
-- Repo: [github.com/iairu/ST-016-SMVIT](https://github.com/iairu/ST-016-SMVIT)
+- Repo: [github.com/iairu/PRJ-042-Documentation](https://github.com/iairu/PRJ-042-Documentation)
 
 ## 🧭 Porovnanie s Project Summary
 | Plán | Skutočnosť | Odchýlka a dôvod |
@@ -183,7 +183,7 @@ fm_reserved2: ""
 
 ### Súčiastky v13
 
-*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/).*
+*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zaverecna-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zaverecna-prezentacia/).*
 
 ## 🎞️ Podklady na slajdy (aktualizované 2026-10-15)
 - Vývoj dosky v1 → v13 a krytu v1 → v2 v skratke ([KNIFE blog](https://knifes.nightjar.gift/sk/knifes/)).

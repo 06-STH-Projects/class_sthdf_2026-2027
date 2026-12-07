@@ -42,7 +42,7 @@ sidebar_position: 5
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 ## Štruktúra repozitárov
@@ -50,12 +50,12 @@ sidebar_position: 5
 Dokumentácia a doska sú v dvoch repozitároch:
 
 ```
-ST-016-SMVIT/                                     ← documentation (this website)
-├── content/docs/{sk,en}/sthdf/ST-016-OndrejSpanik/   ← 7Ds, SDLC, Q12, deliverables
+PRJ-042-Documentation/                                     ← documentation (this website)
+├── content/docs/{sk,en}/sthdf/ST017-OndrejSpanik/   ← 7Ds, SDLC, Q12, deliverables
 ├── content/docs/{sk,en}/knifes/knife-0NN/            ← KNIFE blog
 └── content/docs/assets/                              ← images, part SVGs, enclosure renders
 
-ST-016-MOTHERBOARD/                               ← boards, firmware, enclosure
+ST-017-MOTHERBOARD/                               ← boards, firmware, enclosure
 ├── LELEK_board_v13.fzz, LELEK_board_v13L.fzz     ← Fritzing (schematic, breadboard, PCB)
 ├── docs/v13_parts.md …                           ← parts and checks of every version
 ├── firmware/whistle/whistle.ino, whistle_sim.py  ← ESP32-S3 firmware + Python model of the detector

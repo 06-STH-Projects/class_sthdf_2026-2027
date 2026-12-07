@@ -162,3 +162,35 @@ Pri podiele 0,1 % slovenských pozorovateľov vtákov ide o 150 kusov a ~6 700 �
 - sériová výroba a certifikácia (CE);
 - knižnica 1 000+ druhov – zatiaľ jedna odpoveď;
 - bezdrôtové funkcie a mobilná aplikácia.
+
+## Vyplnená šablóna 7Ds v Enterprise Architect
+
+Export z balíka **PRJ-042 / NightJar** v triednom modeli Enterprise Architect (úplná šablóna 7Ds, D1–D7), vyplnený podľa dokumentácie projektu v decembri 2026. Všetky diagramy: [KNIFE-022](https://knifes.nightjar.gift/sk/knifes/knife-022/).
+
+![Prehľad – zhrnutie projektu a odkazy na D1–D7](../../img/ea/nightjar_ea_00_overview.png)
+
+*Prehľad – zhrnutie projektu a odkazy na D1–D7*
+
+![D1 – Ciele G1–G7 a očakávania](../../img/ea/nightjar_ea_d1_goals.png)
+
+*D1 – Ciele G1–G7 a očakávania*
+
+![D1 – Míľniky M1–M8 (zelená = hotovo, žltá = rozpracované)](../../img/ea/nightjar_ea_d1_milestones.png)
+
+*D1 – Míľniky M1–M8 (zelená = hotovo, žltá = rozpracované)*
+
+![D1 – Kľúčové rozhodnutia s alternatívami a dôvodmi](../../img/ea/nightjar_ea_d1_decisions.png)
+
+*D1 – Kľúčové rozhodnutia s alternatívami a dôvodmi*
+
+![D1 – SWOT projektu NightJar](../../img/ea/nightjar_ea_d1_swot.png)
+
+*D1 – SWOT projektu NightJar*
+
+![D1 – Opatrenia a riziká R1–R14, ktoré zmierňujú](../../img/ea/nightjar_ea_d1_risks_measures.png)
+
+*D1 – Opatrenia a riziká R1–R14, ktoré zmierňujú*
+
+![D2 – Stakeholderi](../../img/ea/nightjar_ea_d2_stakeholders.png)
+
+*D2 – Stakeholderi*

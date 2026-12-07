@@ -42,12 +42,12 @@ sidebar_position: 2
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d4-navrh/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d4-navrh/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d4-navrh/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d4-navrh/)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 > **Stav 2026-10-15 – doska v13 / v13L, kryt Nightjar v2.** História návrhu: [KNIFE blog](https://knifes.nightjar.gift/sk/knifes/).
 
-Návrh riešenia a jeho štruktúra. Podrobnosti sú v [SDLC → Design](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/); tu je prehľad a **bezpečnostný návrh**.
+Návrh riešenia a jeho štruktúra. Podrobnosti sú v [SDLC → Design](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/); tu je prehľad a **bezpečnostný návrh**.
 
 ## Štruktúra riešenia
 
@@ -55,11 +55,11 @@ Návrh riešenia a jeho štruktúra. Podrobnosti sú v [SDLC → Design](https:/
 
 | Vrstva | Riešenie | Podrobne |
 |---|---|---|
-| Mechanika | 2 polovice zo smrekového hranola 60 × 120, kapsy zvnútra (R4), tvar zvonku, 4 bukové kolíky, moridlo + vosk + lak | [Data Model](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/datovy-model) |
-| Elektronika | tlačidlo v batériovej vetve, LiPo + TP4056 + F1, ESP32-S3 + MAX9814, Q1 → DFPlayer Pro → reproduktor | [Architecture](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury) |
-| Firmvér | Goertzelov detektor pískania, mikrofón vypnutý počas hrania, prehrávač spínaný zemou | [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu) |
-| Rozhranie | hlavica tlačidla na chrbte, pískanie, mriežka, micro-USB pod chvostom | [UI Mockups](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania) |
-| Bezpečnosť | nižšie | [NFR](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/nefunkcne-poziadavky) |
+| Mechanika | 2 polovice zo smrekového hranola 60 × 120, kapsy zvnútra (R4), tvar zvonku, 4 bukové kolíky, moridlo + vosk + lak | [Data Model](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/datovy-model) |
+| Elektronika | tlačidlo v batériovej vetve, LiPo + TP4056 + F1, ESP32-S3 + MAX9814, Q1 → DFPlayer Pro → reproduktor | [Architecture](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury) |
+| Firmvér | Goertzelov detektor pískania, mikrofón vypnutý počas hrania, prehrávač spínaný zemou | [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu) |
+| Rozhranie | hlavica tlačidla na chrbte, pískanie, mriežka, micro-USB pod chvostom | [UI Mockups](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania) |
+| Bezpečnosť | nižšie | [NFR](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/nefunkcne-poziadavky) |
 
 ![Pravá polovica s dielmi](../../img/inside_right_parts.png)
 
@@ -74,10 +74,10 @@ používa **viac nezávislých bariér** – žiadna jedna chyba nesmie viesť k
 4. **Tlačidlo v batériovej vetve** – s pusteným tlačidlom nie je nič za článkom pod napätím.
 5. **Hrubé steny** – najtenšia stena 6,4 mm (nabíjačka), kapsa LiPo 17,1 mm od povrchu.
 6. **Izolované vodiče a spoje** – silikónové vodiče, bužírka na každom spoji, kapton pod doskou.
-7. **Prevádzkové pravidlá** v [User Guide](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka): nabíjať s pusteným tlačidlom, pod dohľadom, na nehorľavom podklade; nenechávať na slnku / pri radiátore.
+7. **Prevádzkové pravidlá** v [User Guide](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka): nabíjať s pusteným tlačidlom, pod dohľadom, na nehorľavom podklade; nenechávať na slnku / pri radiátore.
 8. **Otvorené:** nehorľavá výstelka kapsy článku a nabíjačky (sľuda / keramický papier, kapsy +0,5–1 mm) – rozhodnúť pred CNC (R12).
 
-**Odhad rizika po opatreniach:** pravdepodobnosť incidentu veľmi nízka (viď [R6](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/)); dopad obmedzuje odpojenie článku poistkou a hrúbka dreva.
+**Odhad rizika po opatreniach:** pravdepodobnosť incidentu veľmi nízka (viď [R6](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/)); dopad obmedzuje odpojenie článku poistkou a hrúbka dreva.
 
 ## Elektronika v13 – schéma a breadboard
 

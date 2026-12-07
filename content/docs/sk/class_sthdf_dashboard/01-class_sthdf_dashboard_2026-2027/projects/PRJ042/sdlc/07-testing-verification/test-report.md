@@ -42,7 +42,7 @@ sidebar_position: 1
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 *(Tabuľka sa dopĺňa po každom testovacom kole. Stav k 15. 10. 2026: hardvér ešte nie je postavený.)*

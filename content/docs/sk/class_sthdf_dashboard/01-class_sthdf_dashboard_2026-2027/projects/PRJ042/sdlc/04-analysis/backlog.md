@@ -42,12 +42,12 @@ sidebar_position: 1
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/pouzivatelske-pribehy](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/pouzivatelske-pribehy) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/nefunkcne-poziadavky](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/nefunkcne-poziadavky)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/pouzivatelske-pribehy](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/pouzivatelske-pribehy) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/nefunkcne-poziadavky](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/poziadavky/nefunkcne-poziadavky)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 ## 01 Requirements
 
-> **Stav 2026-10-15.** Požiadavky zodpovedajú aktuálnemu návrhu (v13, Nightjar v2). Zmeny voči schválenému zadaniu (nabíjanie v tele namiesto výmeny článku, pískanie ako druhá podmienka, smrekový hranol namiesto bukových dosiek) sú v [Change Request](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/riadenie-zmien/poziadavka-na-zmenu).
+> **Stav 2026-10-15.** Požiadavky zodpovedajú aktuálnemu návrhu (v13, Nightjar v2). Zmeny voči schválenému zadaniu (nabíjanie v tele namiesto výmeny článku, pískanie ako druhá podmienka, smrekový hranol namiesto bukových dosiek) sú v [Change Request](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/riadenie-zmien/poziadavka-na-zmenu).
 
 Zachytenie potrieb, cieľov a očakávaní používateľov projektu **LELEK**.
 

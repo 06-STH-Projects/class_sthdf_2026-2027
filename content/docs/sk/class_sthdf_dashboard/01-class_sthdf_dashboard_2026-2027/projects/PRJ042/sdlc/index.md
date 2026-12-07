@@ -84,8 +84,8 @@ Tabuľka ukazuje, odkiaľ sa obsah jednotlivých etáp berie.
 
 ![Balík 7D – Nightjar v Enterprise Architect](../img/nightjar_7d_model_tree.png)
 
-Úplná dokumentácia: [knifes.nightjar.gift](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/) ·
-[7Ds](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/) ·
+Úplná dokumentácia: [knifes.nightjar.gift](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/) ·
+[7Ds](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/) ·
 [KNIFE-022 – 7D v Enterprise Architect](https://knifes.nightjar.gift/sk/knifes/knife-022/)
 
 **Navigation:** [⬅️ Projekt](../index.md)

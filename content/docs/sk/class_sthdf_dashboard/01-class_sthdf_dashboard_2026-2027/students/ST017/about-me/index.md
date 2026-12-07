@@ -136,7 +136,7 @@ fm_reserved2: ""
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
 # ST017 — About Me
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/o-mne/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/o-mne/).
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/o-mne/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/o-mne/).
 
 ## 🔖 Základné informácie
 - **Meno a priezvisko:** Ondrej Špánik
@@ -145,7 +145,7 @@ fm_reserved2: ""
 - **Fakulta:** Fakulta informatiky a informačných technológií (FIIT), Slovenská technická univerzita v Bratislave, Ilkovičova 2, 842 16 Bratislava – [fiit.stuba.sk](https://www.fiit.stuba.sk)
 - **Predmet:** Systémové myslenie v IT a digitálna fabrikácia (STHDF)
 - **Študentský GitHub profil:** [github.com/iairu](https://github.com/iairu)
-- **Repozitár projektu:** [github.com/iairu/ST-016-SMVIT](https://github.com/iairu/ST-016-SMVIT)
+- **Repozitár projektu:** [github.com/iairu/PRJ-042-Documentation](https://github.com/iairu/PRJ-042-Documentation)
 - **Kontaktný e-mail:** spanik11@gmail.com
 
 ## 🎯 Profesijné záujmy
@@ -169,7 +169,7 @@ fm_reserved2: ""
 ## 🚀 Čo viem ponúknuť
 - Pomoc s Arduino / ESP32 firmvérom (zvuk z mikrofónu, spínanie záťaže MOSFETom, napájanie z pinov).
 - Skúsenosť s Docusaurusom, Gitom a automatizáciou dokumentácie (Makefile, CI).
-- Hotový návod ([KNIFE](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/prinos-znalosti/)), ako do CNC frézovaného dreveného vtáka zabudovať reproduktor, mikrofón a nabíjateľnú batériu – využiteľný pre ktorýkoľvek podobný projekt (sova, dudok, kukučka…).
+- Hotový návod ([KNIFE](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/prinos-znalosti/)), ako do CNC frézovaného dreveného vtáka zabudovať reproduktor, mikrofón a nabíjateľnú batériu – využiteľný pre ktorýkoľvek podobný projekt (sova, dudok, kukučka…).
 - Ochotu podeliť sa o CNC nastavenia, ktoré na smreku fungovali (a o tie, ktoré nefungovali).
 
 ## 🛠️ Čo pribudlo od začiatku projektu

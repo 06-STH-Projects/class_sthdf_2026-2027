@@ -42,7 +42,7 @@ sidebar_position: 4
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/)
 
 Zhrnutie z [záverečnej prezentácie](https://slides.nightjar.gift) (snímky Target Market a Market Penetration & Profitability). Čísla sú odhady.
 

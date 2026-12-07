@@ -113,3 +113,11 @@ nerobili. Podrobne: [Test report](./test-report.md).
 - **Verifikácia** (robíme to správne?): testy proti nefunkčným požiadavkám.
 - **Validácia** (robíme správnu vec?): ľudia, ktorí vtáka nepoznajú, ho podržia, zapískajú a povedia, čo
   počuli. Ak povedia „vták“ a pískanie im príde prirodzené, pointa funguje.
+
+## Vyplnená šablóna 7Ds v Enterprise Architect
+
+Export z balíka **PRJ-042 / NightJar** v triednom modeli Enterprise Architect (úplná šablóna 7Ds, D1–D7), vyplnený podľa dokumentácie projektu v decembri 2026. Všetky diagramy: [KNIFE-022](https://knifes.nightjar.gift/sk/knifes/knife-022/).
+
+![D6 – Testovacie prípady T-01…T-11, každý previazaný s overovanou požiadavkou](../../img/ea/nightjar_ea_d6_tests.png)
+
+*D6 – Testovacie prípady T-01…T-11, každý previazaný s overovanou požiadavkou*

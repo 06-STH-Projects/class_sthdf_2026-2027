@@ -42,7 +42,7 @@ sidebar_position: 4
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/)
 
 Pravdepodobnosť (P) a dopad (D) 1–3; skóre = P × D.
 
@@ -53,7 +53,7 @@ Pravdepodobnosť (P) a dopad (D) 1–3; skóre = P × D.
 | R3 | Rozmery ESP32-S3 dosky a výšky dielov sa líšia od predpokladov | 2 | 2 | 4 | zmerať pred CAM; upraviť čísla v `nightjar_v2.py` |
 | R4 | Zubový spoj alebo hrča v polotovare | 2 | 2 | 4 | vybrať úsek hranola; 2,5 m hranol = 3 vtáky + rezerva |
 | R5 | Firmvér: falošné spustenie (stály tón 2 kHz) alebo nerozpozná pískanie | 2 | 2 | 4 | test T-07; ladenie `TONAL`, `HOLD`; neskôr CNN (KNIFE-009) |
-| **R6** | **Li-ion incident (skrat, prehriatie, požiar) v drevenom tele** | 1 | 3 | 3 | chránený článok; F1 77 °C; nabíjanie 0,36 A len s pusteným tlačidlom; izolované spoje; steny ≥ 6 mm – viď [D4 Design](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d4-navrh/) |
+| **R6** | **Li-ion incident (skrat, prehriatie, požiar) v drevenom tele** | 1 | 3 | 3 | chránený článok; F1 77 °C; nabíjanie 0,36 A len s pusteným tlačidlom; izolované spoje; steny ≥ 6 mm – viď [D4 Design](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d4-navrh/) |
 | R7 | Nedostupná CNC fréza v potrebnom týždni | 2 | 2 | 4 | rezervovať bloky vopred; záložná dielňa |
 | R8 | Hlavica tlačidla sa zasekne alebo nestláča SW1 | 1 | 2 | 2 | skúška na sucho; 3D tlač ako záloha |
 | R9 | Šev polovíc viditeľný / škára | 2 | 1 | 2 | rovná hobľovaná plocha; registračné kolíky; test na sucho |

@@ -114,3 +114,11 @@ prehrávačom DFPlayer Pro je zdokumentovaný v [Solution design](./design.md). 
 edíciu s nabíjaním v tele.
 
 ![Architektúra v13](../../img/architecture-v13.svg)
+
+## Vyplnená šablóna 7Ds v Enterprise Architect
+
+Export z balíka **PRJ-042 / NightJar** v triednom modeli Enterprise Architect (úplná šablóna 7Ds, D1–D7), vyplnený podľa dokumentácie projektu v decembri 2026. Všetky diagramy: [KNIFE-022](https://knifes.nightjar.gift/sk/knifes/knife-022/).
+
+![D4 – Stavový automat firmvéru (whistle.ino)](../../img/ea/nightjar_ea_d4_firmware_states.png)
+
+*D4 – Stavový automat firmvéru (whistle.ino)*

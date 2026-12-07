@@ -42,7 +42,7 @@ sidebar_position: 7
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/navod-na-instalaciu](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/navod-na-instalaciu)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/navod-na-instalaciu](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/navod-na-instalaciu)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 Kompletný postup **od dielov po hotového lelka** (doska v13, kryt Nightjar v2). Každý krok má kontrolný bod (✅) – bez neho nepokračuj.
@@ -50,17 +50,17 @@ Podrobné rozmery a súradnice krytu sú v `enclosure/NIGHTJAR_V2_GUIDE.pdf`.
 
 ## Fáza A – Elektronika na breadboarde (míľnik M3)
 
-**Potrebuješ:** diely z [kusovníka](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/pouzite-technologie), 60-stĺpcový breadboard, multimeter, spájkovačku, USB-C kábel.
+**Potrebuješ:** diely z [kusovníka](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/pouzite-technologie), 60-stĺpcový breadboard, multimeter, spájkovačku, USB-C kábel.
 
 1. **Priprav zvuk.** Nahrávku z xeno-canto zostrihaj na 6 s, normalizuj, ulož ako `lelek.mp3`. Pripoj DFPlayer Pro cez jeho USB-C (**bez článku**) a skopíruj súbor do koreňa (`/lelek.mp3`).
    ✅ Modul po pripojení k napájaniu sám zahrá súbor.
-2. **Nahraj firmvér do ESP32-S3** podľa [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu) (`LELEK_BOARD 13`).
+2. **Nahraj firmvér do ESP32-S3** podľa [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu) (`LELEK_BOARD 13`).
    ✅ Sériový monitor (115200 Bd) beží, pri pískaní do mikrofónu vypíše `whistle at … Hz`.
-3. **Zapoj obvod** podľa [breadboard rozloženia](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/nepajive-pole) alebo [schémy](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury).
+3. **Zapoj obvod** podľa [breadboard rozloženia](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/nepajive-pole) alebo [schémy](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury).
    ✅ Dvakrát skontroluj polaritu článku, C1 a orientáciu Q1 (G–D–S).
 4. **Zmeraj napätia pred článkom** (z laboratórneho zdroja 3,7 V alebo z nabitého článku cez poistku): VSW pri stlačenom tlačidle ≈ 3,7 V, za U3 3,3 V, MICPWR 3,2 V pri počúvaní.
 5. **Prvý test.** Drž tlačidlo, počkaj ≈ 0,5 s, zapískaj. Do ≈ 2 s má zaznieť vrčanie (6 s), potom ticho a počúvanie znova.
-   ❌ Nehrá? → [Troubleshooting](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/).
+   ❌ Nehrá? → [Troubleshooting](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/).
 6. **Test falošného spustenia:** reč, tlieskanie, hudba bez pískania → nič. (Stály tón 2 kHz spustí – známe obmedzenie.)
 7. **Test pustenia:** počas vrčania pusti tlačidlo → zvuk okamžite zmĺkne; multimetrom over, že za tlačidlom nie je napätie.
 
@@ -80,7 +80,7 @@ Podrobné rozmery a súradnice krytu sú v `enclosure/NIGHTJAR_V2_GUIDE.pdf`.
 1. Zmeraj skutočné diely (ESP32-S3 doska, výšky nad doskou, LiPo, nabíjačka, reproduktor, mikrofón) a porovnaj s tabuľkou v návode krytu. Ak je diel väčší, uprav čísla na začiatku `nightjar_v2.py`.
 2. Spusti `python3 nightjar_v2.py` (≈ 2,5 min) a skontroluj `report_v2.json`: `min_wall_ok` musí byť true a prekrytie dielov 0.
 3. V Autodesk Fusion: *Insert Mesh* (mm), skontroluj dĺžku 313,2 mm; polotovar 333,3 × 120 × 60 mm na X −10, Y −10, Z 0.
-4. CAM operácie podľa [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu#cam--autodesk-fusion); simuluj dráhy.
+4. CAM operácie podľa [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu#cam--autodesk-fusion); simuluj dráhy.
 
 ![Polotovar a polovica vtáka](../../img/stock_drawing.png)
 
@@ -128,6 +128,6 @@ Podrobné rozmery a súradnice krytu sú v `enclosure/NIGHTJAR_V2_GUIDE.pdf`.
 
 1. Nabi článok cez micro-USB pod chvostom, **s pusteným tlačidlom** (nabíjací prúd 0,36 A).
 2. Drž tlačidlo a zapískaj. 🐦
-3. Vykonaj [testy T-01 až T-08](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/testovacie-pripady) a zapíš výsledky.
+3. Vykonaj [testy T-01 až T-08](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/testovacie-pripady) a zapíš výsledky.
 
 **Navigation:** [⬆️ Implementation](./index.md) · [⬆️ SDLC](../index.md) · [⬅️ Projekt](../../index.md)

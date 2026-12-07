@@ -138,7 +138,7 @@ fm_reserved2: ""
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/pitch-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/pitch-prezentacia/).
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/pitch-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/pitch-prezentacia/).
 
 ## 🐦 Prezentácia stavu – „Wooden Nightjar with Churr on Whistle“ (november 2026)
 
@@ -262,7 +262,7 @@ Odkazy: [nightjar.gift](https://nightjar.gift) · [knifes.nightjar.gift](https:/
 
 ### Súčiastky v13 (rozpočet na slajd 4)
 
-*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/pitch-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/pitch-prezentacia/).*
+*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/pitch-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/pitch-prezentacia/).*
 
 ---
 

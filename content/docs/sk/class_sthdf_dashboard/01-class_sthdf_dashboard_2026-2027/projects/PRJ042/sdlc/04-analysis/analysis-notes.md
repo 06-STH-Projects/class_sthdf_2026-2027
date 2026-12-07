@@ -42,19 +42,19 @@ sidebar_position: 3
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/zdroje/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/zdroje/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/zdroje/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/zdroje/)
 
 ## D3 – Analysis
 
 Zdroje, analýzy a vstupy projektu **LELEK**.
 
-- [01 Resources](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/zdroje/) – ľudia, čas, financie, dielňa, znalosti
-- [02 Market Analysis](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/) – cieľový trh, konkurencia, jednotková ekonomika, prienik
+- [01 Resources](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/zdroje/) – ľudia, čas, financie, dielňa, znalosti
+- [02 Market Analysis](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/) – cieľový trh, konkurencia, jednotková ekonomika, prienik
 
 ### Kľúčové analýzy (podrobne v SDLC)
-- [Prúdová bilancia a nabíjanie](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti) – LiPo 500 mAh, ESP32-S3 + prehrávač, C1, R_PROG.
-- [Drevo a veľkosť vtáka](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti#drevo-a-cnc) – hranoly v OBI / Hornbachu.
-- [Analýza dopadov zmien](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/riadenie-zmien/analyza-dopadov).
+- [Prúdová bilancia a nabíjanie](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti) – LiPo 500 mAh, ESP32-S3 + prehrávač, C1, R_PROG.
+- [Drevo a veľkosť vtáka](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti#drevo-a-cnc) – hranoly v OBI / Hornbachu.
+- [Analýza dopadov zmien](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/riadenie-zmien/analyza-dopadov).
 - **Bezpečnostná analýza Li-ion v dreve** – čo sa môže pokaziť a čo tomu bráni:
 
 | Príčina | Následok | Bariéra 1 | Bariéra 2 | Bariéra 3 |
@@ -94,7 +94,7 @@ Zdroj: balík **7D – Nightjar** v modeli Enterprise Architect, podrobne v [KNI
 |---|---|---|---|
 | **Ľudia** | ja (1 osoba); konzultácie vyučujúci, obsluha CNC | ~90 h práce | – |
 | **Čas** | 6–8 h / týždeň, 13 týždňov | 90 h | rezerva 1 týždeň; minimum = funkčná elektronika + jeden vyfrézovaný kus |
-| **Financie** | vlastné, limit 70 € | ≈ 55–60 € ([kusovník](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/pouzite-technologie)) | elektronika v13 ≈ 35,77 € + U3, C3; drevo ≈ 6,56 € |
+| **Financie** | vlastné, limit 70 € | ≈ 55–60 € ([kusovník](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/pouzite-technologie)) | elektronika v13 ≈ 35,77 € + U3, C3; drevo ≈ 6,56 € |
 | **Dielňa** | CNC fréza (rezervácie), obsluha | 2 upnutia × 2 polovice | rezervovať vopred; záložná dielňa |
 | **Nástroje** | PC, USB káble | + spájkovačka, multimeter; frézy Ø 8, Ø 3 guľová, vrtáky Ø 8,2 a Ø 3,5 | spájkovačku a multimeter kúpiť / požičať; frézy overiť v dielni |
 | **Znalosti** | Arduino / ESP32, Git, Docusaurus, Python | CAM vo Fusion, CNC obsluha, dokončovanie dreva, Li-ion bezpečnosť | konzultácia v dielni; tutoriály Fusion Manufacture; KNIFE komunity |

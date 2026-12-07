@@ -42,7 +42,7 @@ sidebar_position: 5
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/dalsie-kroky/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/dalsie-kroky/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/navrhy/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/navrhy/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/dalsie-kroky/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/dalsie-kroky/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/navrhy/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/navrhy/)
 
 ## Next Steps
 

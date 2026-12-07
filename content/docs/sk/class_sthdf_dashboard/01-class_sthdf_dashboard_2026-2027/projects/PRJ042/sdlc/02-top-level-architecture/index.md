@@ -102,3 +102,15 @@ flowchart LR
 
 Podrobný rozpis riešenia je v [03-Solution Architecture](../03-solution-architecture/index.md), firmvér v
 [06-Implementation](../06-implementation/index.md).
+
+## Vyplnená šablóna 7Ds v Enterprise Architect
+
+Export z balíka **PRJ-042 / NightJar** v triednom modeli Enterprise Architect (úplná šablóna 7Ds, D1–D7), vyplnený podľa dokumentácie projektu v decembri 2026. Všetky diagramy: [KNIFE-022](https://knifes.nightjar.gift/sk/knifes/knife-022/).
+
+![D4 – Architektonické stavebné bloky (ABB)](../../img/ea/nightjar_ea_d4_abb.png)
+
+*D4 – Architektonické stavebné bloky (ABB)*
+
+![D4 – Stavebné bloky riešenia (SBB): súčiastky dosky v13 a prototyp micro:bit V2](../../img/ea/nightjar_ea_d4_sbb.png)
+
+*D4 – Stavebné bloky riešenia (SBB): súčiastky dosky v13 a prototyp micro:bit V2*

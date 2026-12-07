@@ -42,7 +42,7 @@ sidebar_position: 1
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 ## Bloková schéma (v13)
@@ -102,6 +102,6 @@ sidebar_position: 1
 | SETTLE | – | mikrofón zapnúť, 200 ms | LISTEN |
 | (ktorýkoľvek) | tlačidlo pustené | všetko bez napätia do 0,2 ms (v13L: reset do 1,6 ms) | OFF |
 
-Firmvér: [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu). Časy sú odhady, nie merania ([KNIFE-013](https://knifes.nightjar.gift/sk/knifes/knife-013/)).
+Firmvér: [Code Structure](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/struktura-kodu). Časy sú odhady, nie merania ([KNIFE-013](https://knifes.nightjar.gift/sk/knifes/knife-013/)).
 
 **Navigation:** [⬆️ Solution Architecture](./index.md) · [⬆️ SDLC](../index.md) · [⬅️ Projekt](../../index.md)

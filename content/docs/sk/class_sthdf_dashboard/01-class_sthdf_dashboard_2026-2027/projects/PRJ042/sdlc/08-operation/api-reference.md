@@ -42,12 +42,12 @@ sidebar_position: 5
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/referencia-api](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/referencia-api)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/dokumentacia/referencia-api](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/dokumentacia/referencia-api)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 Hardvérové „API“ lelka – všetko, čo potrebuješ na úpravu správania bez čítania celého firmvéru (`firmware/whistle/whistle.ino`).
 
-## Piny ESP32-S3 (viď [schéma](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury))
+## Piny ESP32-S3 (viď [schéma](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury))
 
 | Konštanta | Pin | Smer | Aktívna úroveň | Význam |
 |---|---|---|---|---|
@@ -76,7 +76,7 @@ Hardvérové „API“ lelka – všetko, čo potrebuješ na úpravu správania 
 - Jednorazové nastavenie cez AT príkazy (115200 Bd, RX/TX modulu, uloží sa): `AT+PROMPT=OFF` vypne hlasový oznam pri štarte; hlasitosť `AT+VOL=` podľa potreby.
 - Zosilňovač L+ / L− cez R1 ∥ R2 (5 Ω; v13L 10 Ω) na reproduktor 8 Ω 0,5 W.
 
-## Rozšírenia (nápady, viď [Improvement Log](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/udrzba/zaznam-zlepseni))
+## Rozšírenia (nápady, viď [Improvement Log](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/udrzba/zaznam-zlepseni))
 - **Iná citlivosť:** `TONAL` (vyššie = prísnejšie), `HOLD` (dlhšie pískanie), `LEVEL` (hlasnejšie pískanie).
 - **CNN namiesto Goertzela:** [KNIFE-009](https://knifes.nightjar.gift/sk/knifes/knife-009/) – odolnosť voči stálemu tónu.
 - **Senzor pohybu:** PIR namiesto mikrofónu pre náučný chodník.

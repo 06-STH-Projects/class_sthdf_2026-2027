@@ -42,7 +42,7 @@ sidebar_position: 3
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/kontrolny-zoznam-qa](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/kontrolny-zoznam-qa)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/kontrolny-zoznam-qa](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/kontrolny-zoznam-qa)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 ## Pred každým frézovaním (bezpečnosť + kvalita)
@@ -65,12 +65,12 @@ sidebar_position: 3
 - [ ] Kolíky lepené **len do jednej polovice**; polovice sa zatvoria bez škáry
 
 ## Pred odovzdaním
-- [ ] Všetky testy T-01 … T-11 vykonané a zapísané v [Test Results](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov)
+- [ ] Všetky testy T-01 … T-11 vykonané a zapísané v [Test Results](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov)
 - [ ] Moridlo, vosk a lak vytvrdnuté; mriežka a otvor mikrofónu priechodné
 - [ ] Článok nabitý
 - [ ] Nahrávka: XC číslo, autor, licencia v dokumentácii aj v `audio/LICENSE.txt`
 - [ ] Repozitáre: model, STL, CAM, dosky, firmvér, fotky – všetko pushnuté; web nasadený
-- [ ] Návod na použitie ([User Guide](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka)) hotový
+- [ ] Návod na použitie ([User Guide](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka)) hotový
 
 ## Kód (firmvér)
 - [ ] Kompiluje bez varovaní (ESP32S3 Dev Module, `LELEK_BOARD 13`)

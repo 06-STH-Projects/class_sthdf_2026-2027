@@ -136,7 +136,7 @@ fm_reserved2: ""
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
 # 🪞 ST017 — Reflexia a spätná väzba
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/reflexia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/reflexia/).
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/reflexia/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/reflexia/).
 
 *(Priebežné poznámky – finálnu verziu doplním po odovzdaní v januári 2027.)*
 

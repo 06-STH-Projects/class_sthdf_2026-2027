@@ -42,7 +42,7 @@ sidebar_position: 6
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/nepajive-pole](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/nepajive-pole)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/nepajive-pole](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/nepajive-pole)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 Obrázok, podľa ktorého sa dá celý prototyp zostaviť bez čítania schémy: **60-stĺpcový breadboard** (rady A–E a F–J,
@@ -94,7 +94,7 @@ Lišta − berie všetky zeme: − článku, C1, U3 / C3, mikrofón, ESP32-S3, s
 Zvuk sa do modulu nahráva raz cez jeho USB-C (`/lelek.mp3`), **s odpojeným článkom**. Nabíjať sa smie len cez micro-USB na TP4056.
 
 ## Rozdiel oproti finálnemu kusu
-- Tlačidlo SW1 stláča na finálnom kuse drevená hlavica so štvorcovým driekom (viď [UI mockupy](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania)).
+- Tlačidlo SW1 stláča na finálnom kuse drevená hlavica so štvorcovým driekom (viď [UI mockupy](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania)).
 - Breadboard nahradí doska LELEK v13 (89,4 × 27,9 mm), ktorá leží na rímsach v kapse polovíc; ESP32-S3 je pod ňou.
 
 ## Súvisiace pohľady

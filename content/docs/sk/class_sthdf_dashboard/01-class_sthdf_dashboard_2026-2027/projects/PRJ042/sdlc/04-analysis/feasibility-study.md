@@ -42,7 +42,7 @@ sidebar_position: 2
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 ## 02 Analysis
@@ -52,7 +52,7 @@ sidebar_position: 2
 Analýza uskutočniteľnosti, rizík a alternatív riešenia projektu **LELEK**.
 
 ### Kľúčové otázky, ktoré analýza zodpovedá
-1. Aký zdroj zvládne zosilňovač aj mikrokontrolér? → **LiPo 503035 500 mAh** s ochranou, C1 470 µF na špičky. Pozri [prúdovú bilanciu](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti#prúdová-bilancia).
+1. Aký zdroj zvládne zosilňovač aj mikrokontrolér? → **LiPo 503035 500 mAh** s ochranou, C1 470 µF na špičky. Pozri [prúdovú bilanciu](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti#prúdová-bilancia).
 2. Ktorý zvukový modul? → **DFPlayer Pro** – 128 MB flash, zosilňovač, hrá hneď po zapnutí (stačí mu spínať zem).
 3. Ako dosiahnuť nulu v pokoji? → **Tlačidlo v batériovej vetve** pred všetkým ostatným.
 4. Ako reagovať na pískanie bez ďalšieho čipu? → **ESP32-S3** s mikrofónom MAX9814 a Goertzelovým detektorom; prehrávač spína MOSFET Q1.
@@ -60,7 +60,7 @@ Analýza uskutočniteľnosti, rizík a alternatív riešenia projektu **LELEK**.
 
 
 ### Riziká identifikované v analýze
-Pozri [7Ds → Risks](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/) a [Impact Analysis](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/riadenie-zmien/analyza-dopadov).
+Pozri [7Ds → Risks](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/) a [Impact Analysis](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/riadenie-zmien/analyza-dopadov).
 
 ## 📈 Feasibility Study
 
@@ -109,7 +109,7 @@ Gombíkové články ani AAA by zosilňovač a ESP32-S3 neutiahli.
 - Pracovná plocha CNC v dielni 2500 × 1250 × 150 mm; polotovar 333,3 × 120 × 60 mm.
 
 ### Ekonomická uskutočniteľnosť
-Odhad nákladov (podrobný kusovník v [Used Technologies](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/pouzite-technologie)):
+Odhad nákladov (podrobný kusovník v [Used Technologies](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/implementacia/pouzite-technologie)):
 
 | Skupina | Suma |
 |---|---|

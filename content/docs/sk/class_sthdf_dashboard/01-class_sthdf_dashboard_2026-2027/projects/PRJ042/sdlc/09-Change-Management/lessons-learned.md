@@ -42,19 +42,19 @@ sidebar_position: 4
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/dobra-prax/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/dobra-prax/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/zla-prax/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/zla-prax/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/dobra-prax/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/dobra-prax/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/zla-prax/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/zla-prax/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/)
 
 ## D7 – Lessons Learned
 
 Získané poznatky a odporúčania – dopĺňam priebežne.
 
-- [01 Best Practice](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/dobra-prax/)
-- [02 Bad Practice](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/zla-prax/)
-- [03 Questions](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/otazky/)
-- [04 Proposals](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/navrhy/)
-- [05 Next Steps](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/dalsie-kroky/)
-- [06 How To](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/navody/)
-- [07 Troubleshooting](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/)
+- [01 Best Practice](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/dobra-prax/)
+- [02 Bad Practice](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/zla-prax/)
+- [03 Questions](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/otazky/)
+- [04 Proposals](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/navrhy/)
+- [05 Next Steps](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/dalsie-kroky/)
+- [06 How To](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/navody/)
+- [07 Troubleshooting](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d7-poucenia/riesenie-problemov/)
 - Aktualizované 2026-10-15: poučenia z dosiek v1 až v13 a krytu v2 sú v Best/Bad Practice, Troubleshooting a v [KNIFE blogu](https://knifes.nightjar.gift/sk/knifes/).
 
 ### Model v Enterprise Architect

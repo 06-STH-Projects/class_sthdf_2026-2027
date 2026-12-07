@@ -138,28 +138,28 @@ fm_reserved2: ""
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zhrnutie-projektu/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zhrnutie-projektu/).
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zhrnutie-projektu/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zhrnutie-projektu/).
 
 > **Aktualizácia 2026-11-25 – prezentácia stavu.**
 > - **Tím:** Ondrej Špánik a Aymeric Portal.
 > - **Elektronika:** breadboard s ESP32-S3 ([KNIFE-018](https://knifes.nightjar.gift/sk/knifes/knife-018/)) nahrádza **micro:bit V2**, logisticky lacnejší, so zabudovaným mikrofónom a reproduktorom ([KNIFE-019](https://knifes.nightjar.gift/sk/knifes/knife-019/), [KNIFE-020](https://knifes.nightjar.gift/sk/knifes/knife-020/), [KNIFE-021](https://knifes.nightjar.gift/sk/knifes/knife-021/)).
 > - **Kryt:** 3D tlač v 1,2× skutočnej veľkosti s otvorom na USB nabíjanie + dáta, kolíkom tlačidla napájania a otvormi na reproduktor a mikrofón.
 > - **Drevo:** frézujú zamestnanci SmartLabu z vlastného dreva z OBI / Hornbachu; povrch na záverečnom slajde: lazúra Slovlux, orech.
-> - Slajdy: [Pitch Presentation](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/pitch-prezentacia/). Časti nižšie opisujú októbrový plán v13.
+> - Slajdy: [Pitch Presentation](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/pitch-prezentacia/). Časti nižšie opisujú októbrový plán v13.
 
 > **Aktualizácia 2026-10-15 – zmeny voči schválenému zadaniu.**
 > - **Elektronika:** doska **v13**: tlačidlo v napájaní, ESP32-S3 rozpozná pískanie cez mikrofón MAX9814 a MOSFETom zapne DFPlayer Pro; LiPo 500 mAh s TP4056 a tepelnou poistkou. Variant **v13L** napája USB vývojovej dosky.
 > - **Rozpočet:** elektronika v13 ≈ 35,77 € (+ U3 a C3), v13L ≈ 30,34 € (plán 40–55 €); drevo ≈ 6,56 € na vtáka.
 > - **Drevo:** namiesto dvoch zlepených bukových dosiek **hobľovaný smrekový KVH hranol 60 × 120 mm** z Hornbachu – OBI ani Hornbach nemajú hrubé tvrdé drevo.
 > - **Kryt:** Nightjar v2, 313 × 113 × 100 mm, dve polovice spojené bukovými kolíkmi (dajú sa rozobrať); dokončenie moridlo + vosk + lak podľa obsluhy CNC.
-> - **Batéria:** nabíjanie v tele cez micro-USB pod chvostom namiesto výmeny článku poklopom – CR-04 sa nerieši, otvorené v [Change Request](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/riadenie-zmien/poziadavka-na-zmenu) (CR-05).
+> - **Batéria:** nabíjanie v tele cez micro-USB pod chvostom namiesto výmeny článku poklopom – CR-04 sa nerieši, otvorené v [Change Request](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/riadenie-zmien/poziadavka-na-zmenu) (CR-05).
 > - Vývoj krok za krokom: [KNIFE blog](https://knifes.nightjar.gift/sk/knifes/).
 
 
 ## 🔖 Identifikácia
 ## 1️⃣ Názov projektu
 *(Jasný, výstižný, inšpiratívny – ako by sa mal objaviť na plagáte.)*
-- **Názov projektu:** `PRJ_016_Lelek_ST016` – **LELEK: drevený vták, ktorý spieva**
+- **Názov projektu:** `PRJ_016_Lelek_ST017` – **LELEK: drevený vták, ktorý spieva**
 - **Stručný popis:** Z dvoch kusov smrekového hranola vyfrézujem na CNC lelka lesného (313 × 113 × 100 mm).
   V tele má reproduktor, MP3 prehrávač, mikrofón s ESP32-S3 a nabíjateľný LiPo článok (micro-USB pod chvostom).
   Keď držíš drevené tlačidlo na chrbte a zapískaš, zahrá svoje typické nočné vrčanie.
@@ -240,14 +240,14 @@ Konzultácie s vyučujúcim a obsluhou CNC dielne.
 - **Artefakty:** Blender model a STL polovíc v machine pose + polotovary (`stl_v2/`), návod krytu (`NIGHTJAR_V2_GUIDE.pdf`), CAM súbory, schéma, breadboard a PCB v13 / v13L (Fritzing), firmvér `whistle.ino`, kusovník s cenami a dodávateľmi, finálny lelek, drevené tlačidlo.
 
 ## 📚 Kontext
-- KNIFE: [Zvuk v dreve](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/prinos-znalosti/), [KNIFE blog](https://knifes.nightjar.gift/sk/knifes/)
+- KNIFE: [Zvuk v dreve](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/prinos-znalosti/), [KNIFE blog](https://knifes.nightjar.gift/sk/knifes/)
 - DFPlayer Pro (DFR0768), ESP32-S3, MAX9814, TP4056; xeno-canto – nahrávky lelka lesného
 - Inšpirácie: drevené „singing bird“ hračky, exponáty s tlačidlom v múzeách prírody
 
 ## 🧭 Riziká a závislosti
-- **Riziká:** vytrhané vlákna smreka pri 3D frézovaní; zubový spoj alebo hrča v polotovare; rozmery ESP32-S3 dosky a výšky dielov sa líšia od predpokladov (kapsy); rozpoznávanie pískania reaguje na stály tón 2 kHz (rúra, telefón); firmvér ešte neskompilovaný; **Li-ion incident v drevenom tele** (vrstvy ochrany – viď [D4 Design](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d4-navrh/)).
+- **Riziká:** vytrhané vlákna smreka pri 3D frézovaní; zubový spoj alebo hrča v polotovare; rozmery ESP32-S3 dosky a výšky dielov sa líšia od predpokladov (kapsy); rozpoznávanie pískania reaguje na stály tón 2 kHz (rúra, telefón); firmvér ešte neskompilovaný; **Li-ion incident v drevenom tele** (vrstvy ochrany – viď [D4 Design](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d4-navrh/)).
 - **Na čom závisí:** dostupnosť CNC frézy v dielni (rezervácie), spájkovačka a multimeter (KNIFE-007), nákup hranola, kvalitná nahrávka s CC licenciou.
-- Podrobnejšie: [7Ds → D1 → Decisions → Risks](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/)
+- Podrobnejšie: [7Ds → D1 → Decisions → Risks](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/rizika/)
 
 ## 9️⃣ Reflexia a ďalšie kroky
 - **Čo očakávam, že sa naučím:** CAM stratégie pre mäkké drevo, morenie a lakovanie, návrh batériového zariadenia, ktoré v pokoji nič neodoberá, rozpoznávanie zvuku na mikrokontroléri, disciplínu dokumentovať priebežne.
@@ -255,7 +255,7 @@ Konzultácie s vyučujúcim a obsluhou CNC dielne.
 
 ## 🔌 Súčiastky v13 (batéria)
 
-*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zhrnutie-projektu/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zhrnutie-projektu/).*
+*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zhrnutie-projektu/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/student/zhrnutie-projektu/).*
 
 ---
 

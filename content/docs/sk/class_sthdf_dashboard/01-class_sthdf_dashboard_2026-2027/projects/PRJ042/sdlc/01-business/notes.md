@@ -42,7 +42,7 @@ sidebar_position: 1
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d2-motivacia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d2-motivacia/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d2-motivacia/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d2-motivacia/)
 
 ## Prečo práve lelek
 Lelek lesný (*Caprimulgus europaeus*) je nočný vták s dokonalým maskovaním – cez deň sedí pozdĺž konára a splýva s kôrou.
@@ -58,7 +58,7 @@ Lelek lesný (*Caprimulgus europaeus*) je nočný vták s dokonalým maskovaním
 - Pre komunitu STHDF: KNIFE „zvuk + batéria v dreve“ a bezpečnostný checklist pre Li-ion v drevených objektoch.
 - Pre osvetu: exponát, ktorý dá ľuďom počuť vzácny druh.
 
-- [01 Stakeholder Analysis](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d2-motivacia/analyza-zainteresovanych-stran/)
+- [01 Stakeholder Analysis](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d2-motivacia/analyza-zainteresovanych-stran/)
 
 ## Ako sa návrh vyvíjal
 Pôvodná motivácia (zvuk, batéria, drevo) ostáva. Najväčší prínos pre komunitu sa ukázal v **rozhodovaní, ktoré súčiastky vynechať, ktoré lacnejšie nahradiť a kedy pridať funkciu** (pískanie cez ESP32-S3), a v tom, že **veľkosť vtáka určí drevo, ktoré sa dá kúpiť**. Pozri [KNIFE blog](https://knifes.nightjar.gift/sk/knifes/).

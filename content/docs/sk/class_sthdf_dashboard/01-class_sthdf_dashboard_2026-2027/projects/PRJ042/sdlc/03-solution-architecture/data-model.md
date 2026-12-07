@@ -42,7 +42,7 @@ sidebar_position: 2
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/datovy-model](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/datovy-model)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/datovy-model](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/datovy-model)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 V hardvérovom projekte je „dátový model“ súbor **rozmerov, súborov a parametrov**, na ktorých všetko ostatné stojí.
@@ -79,7 +79,7 @@ Plus kanály pre vodiče, zárezy na páčenie na spodku, mriežka 19 × Ø 3,5 
 
 ![Ľavá polovica – kapsy](../../img/inside_left_parts.png)
 
-## Súbory projektu (repozitár ST-016-MOTHERBOARD)
+## Súbory projektu (repozitár ST-017-MOTHERBOARD)
 
 | Cesta | Obsah |
 |---|---|

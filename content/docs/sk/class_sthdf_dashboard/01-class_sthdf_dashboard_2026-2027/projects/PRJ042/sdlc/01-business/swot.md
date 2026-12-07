@@ -42,7 +42,7 @@ sidebar_position: 5
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/swot/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/swot/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/swot/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d1-riadenie/rozhodnutia/swot/)
 
 ![SWOT](../../img/swot.svg)
 
@@ -66,6 +66,6 @@ SWOT vyššie sa týka vývoja a výroby kusu. Pre produkt NightJar ako celok (z
 | **Vnútorné** | **S:** interaktívna vložená AI; dekoratívny dizajn; nízke výrobné náklady; koncept šetrný k zvieratám | **W:** obmedzené interné úložisko; predindustriálny prototyp; citlivosť na akustické prostredie |
 | **Vonkajšie** | **O:** etablovaný trh pozorovania vtákov; trh darčekov a dekorácií; expanzia do Európy; rozšíriteľná knižnica zvukov | **T:** etablovaná konkurencia; bezplatné mobilné aplikácie; licenčné obmedzenia na nahrávky |
 
-Súvisí s [analýzou trhu](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/).
+Súvisí s [analýzou trhu](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d3-analyza/analyza-trhu/).
 
 **Navigation:** [⬆️ Business](./index.md) · [⬆️ SDLC](../index.md) · [⬅️ Projekt](../../index.md)

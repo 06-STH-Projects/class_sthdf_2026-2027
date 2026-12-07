@@ -42,7 +42,7 @@ sidebar_position: 1
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/navrh/navrhy-rozhrania)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 ## 03 Design
@@ -61,7 +61,7 @@ Návrh architektúry, „dátového modelu“ (tu: rozmery, kapsy, súbory) a po
 3. **Nula v pokoji** – pustené tlačidlo odpojí všetko; ESP32-S3 navyše drží prehrávač vypnutý, kým nepočuje pískanie.
 4. **Servis** – polovice na bukových kolíkoch lepených len do jednej polovice, nabíjanie cez micro-USB pod chvostom.
 5. **Drevo je rozhranie** – drevená hlavica tlačidla na chrbte, mriežka a otvor mikrofónu vyvŕtané v dreve; žiadna elektronika navonok.
-6. **Vrstvy bezpečnosti** – chránený článok, tepelná poistka 77 °C, nabíjanie 0,36 A, steny ≥ 6 mm; výstelka kapsy otvorená (CR-05). Podrobne v [7Ds → D4](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d4-navrh/).
+6. **Vrstvy bezpečnosti** – chránený článok, tepelná poistka 77 °C, nabíjanie 0,36 A, steny ≥ 6 mm; výstelka kapsy otvorená (CR-05). Podrobne v [7Ds → D4](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d4-navrh/).
 
 ## 🎨 UI Mockups
 

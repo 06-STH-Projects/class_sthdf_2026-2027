@@ -42,7 +42,7 @@ sidebar_position: 3
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d2-motivacia/analyza-zainteresovanych-stran/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/7ds/d2-motivacia/analyza-zainteresovanych-stran/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d2-motivacia/analyza-zainteresovanych-stran/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/7ds/d2-motivacia/analyza-zainteresovanych-stran/)
 
 ![Mapa stakeholderov](../../img/stakeholders.svg)
 

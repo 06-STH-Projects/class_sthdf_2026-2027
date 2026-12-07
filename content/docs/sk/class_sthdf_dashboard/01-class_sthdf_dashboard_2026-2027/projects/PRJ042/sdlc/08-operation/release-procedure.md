@@ -42,7 +42,7 @@ sidebar_position: 4
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/nasadenie/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/nasadenie/) · [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/nasadenie/postup-vydania](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/nasadenie/postup-vydania)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/nasadenie/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/nasadenie/) · [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/nasadenie/postup-vydania](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/nasadenie/postup-vydania)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 ## 06 Deployment
@@ -69,12 +69,12 @@ sidebar_position: 4
 - **Dokumentácia:** release tag v pätičke webu (Makefile `RELEASE_TAG`).
 
 ### Kroky release finálneho kusu
-1. QA checklist „pred odovzdaním“ splnený ([QA](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/kontrolny-zoznam-qa)).
+1. QA checklist „pred odovzdaním“ splnený ([QA](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/kontrolny-zoznam-qa)).
 2. Firmvér `fw-v1.0` nahratý; tag v gite: `git tag fw-v1.0 && git push --tags`.
-3. Testy T-01 … T-11 zapísané v [Test Results](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov).
-4. Fotky z výroby a video, odkazy v [Demo Links](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/nasadenie/demo-odkazy).
+3. Testy T-01 … T-11 zapísané v [Test Results](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/testovanie/vysledky-testov).
+4. Fotky z výroby a video, odkazy v [Demo Links](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/nasadenie/demo-odkazy).
 5. Dokumentácia: `make build` prejde bez chýb; push do `main` → Vercel nasadí.
-6. Fyzické odovzdanie: nabitý lelek + micro-USB kábel + vytlačený [User Guide](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka).
+6. Fyzické odovzdanie: nabitý lelek + micro-USB kábel + vytlačený [User Guide](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka).
 
 ### Rollback plán
 - **Firmvér:** polovice sa dajú rozobrať (kolíky lepené len v jednej) – firmvér sa nahrá cez USB-C ESP32-S3 aj po dokončení.

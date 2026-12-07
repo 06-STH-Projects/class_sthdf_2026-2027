@@ -73,7 +73,7 @@ pískania beží priamo v zariadení na malej neurónovej sieti (TinyML), bez pr
 | Záverečná prezentácia (interaktívne slajdy) | [slides.nightjar.gift](https://slides.nightjar.gift) |
 | Dokumentácia, 7Ds, SDLC a KNIFE blog | [knifes.nightjar.gift](https://knifes.nightjar.gift) |
 | Promo web produktu | [nightjar.gift](https://nightjar.gift) |
-| Repozitár dosiek, firmvéru a krytu | [github.com/iairu/ST-016-MOTHERBOARD](https://github.com/iairu/ST-016-MOTHERBOARD) |
+| Repozitár dosiek, firmvéru a krytu | [github.com/iairu/ST-017-MOTHERBOARD](https://github.com/iairu/ST-017-MOTHERBOARD) |
 | Repozitár dokumentácie | [github.com/iairu/PRJ-042-Documentation](https://github.com/iairu/PRJ-042-Documentation) |
 | Repozitár prezentácie | [github.com/iairu/PRJ-042-FinalPresentation](https://github.com/iairu/PRJ-042-FinalPresentation) |
 | Študent ST017 v dashboarde | [ST017](../../students/ST017/index.md) |

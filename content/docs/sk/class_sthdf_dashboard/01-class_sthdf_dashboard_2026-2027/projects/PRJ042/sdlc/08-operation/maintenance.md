@@ -42,7 +42,7 @@ sidebar_position: 2
 
 **Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
 
-> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/udrzba/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/udrzba/)
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/udrzba/](https://knifes.nightjar.gift/sk/sthdf/ST017-OndrejSpanik/projekty/sdlc/udrzba/)
 > Stránka opisuje návrh s vlastnou doskou (stav október 2026); aktuálny prototyp beží na micro:bite V2 – pozri [06-Implementation](../06-implementation/index.md).
 
 > **Stav 2026-10-15 – doska v13, kryt Nightjar v2.** Článok sa nabíja cez micro-USB pod chvostom; nahrávka a firmvér sa menia po rozobratí polovíc. História: [KNIFE blog](https://knifes.nightjar.gift/sk/knifes/).

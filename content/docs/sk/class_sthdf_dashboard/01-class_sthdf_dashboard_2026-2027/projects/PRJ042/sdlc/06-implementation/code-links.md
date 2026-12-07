@@ -44,7 +44,7 @@ sidebar_position: 1
 
 | Čo | Odkaz | Obsah |
 |---|---|---|
-| Dosky, firmvér a kryt | [github.com/iairu/ST-016-MOTHERBOARD](https://github.com/iairu/ST-016-MOTHERBOARD) | Fritzing súbory dosiek, `firmware/`, modely krytu (STL), návod krytu (PDF), nahrávka lelka |
+| Dosky, firmvér a kryt | [github.com/iairu/ST-017-MOTHERBOARD](https://github.com/iairu/ST-017-MOTHERBOARD) | Fritzing súbory dosiek, `firmware/`, modely krytu (STL), návod krytu (PDF), nahrávka lelka |
 | Dokumentácia | [github.com/iairu/PRJ-042-Documentation](https://github.com/iairu/PRJ-042-Documentation) | Docusaurus web: 7Ds, SDLC, KNIFE blog, karty súčiastok |
 | Záverečná prezentácia | [github.com/iairu/PRJ-042-FinalPresentation](https://github.com/iairu/PRJ-042-FinalPresentation) | interaktívne slajdy (jeden HTML súbor), brand book |
 | Nasadená dokumentácia | [knifes.nightjar.gift](https://knifes.nightjar.gift) | Vercel, nasadzuje sa z `main` |

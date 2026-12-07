@@ -138,3 +138,11 @@ Povrchová úprava: lazúra Slovlux orech.
 | ![CNC frézy – detail](../../img/cnc_router_bits_closeup.jpg) | ![Polotovar a polovica vtáka](../../img/stock_drawing.png) |
 
 Podrobný postup: [Postup výroby](./setup-instructions.md), kusovník a dodávatelia: [Použité technológie](./used-technologies.md).
+
+## Vyplnená šablóna 7Ds v Enterprise Architect
+
+Export z balíka **PRJ-042 / NightJar** v triednom modeli Enterprise Architect (úplná šablóna 7Ds, D1–D7), vyplnený podľa dokumentácie projektu v decembri 2026. Všetky diagramy: [KNIFE-022](https://knifes.nightjar.gift/sk/knifes/knife-022/).
+
+![D5 – Fázy implementácie A–I](../../img/ea/nightjar_ea_d5_implementation.png)
+
+*D5 – Fázy implementácie A–I*
