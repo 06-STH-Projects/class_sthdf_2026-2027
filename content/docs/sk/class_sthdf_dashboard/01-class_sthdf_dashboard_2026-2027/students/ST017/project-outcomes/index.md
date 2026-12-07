@@ -26,17 +26,18 @@ dao: "class_sthdf_dashboard"
 title: "project outcomes"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST017 Ondrej Špánik – projekt PRJ042 Nightjar"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Ondrej Špánik"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Ondrej Špánik"
+  - "Aymeric Portal"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +72,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-07 14:45"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -130,31 +131,79 @@ origin_import_date: ""
 fm_reserved1: ""
 fm_reserved2: ""
 ---
-
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
 # 📦 ST017 — Project Outcomes
 
+**Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
+
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/vystupy-projektu/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/vystupy-projektu/).
+
 ## 🔖 Stav projektu
-- Stručný update (čo funguje, čo nie)
+*(Stránka sa priebežne aktualizuje – posledná úprava 25. 11. 2026.)*
+
+| Oblasť | Stav | Poznámka |
+|---|---|---|
+| Návrh krytu (3D model) | 🟢 3D vytlačený | 1,2× skutočná veľkosť, otvor na USB nabíjanie + dáta, kolík tlačidla napájania, otvory na reproduktor a mikrofón; CNC model z [KNIFE-014](https://knifes.nightjar.gift/sk/knifes/knife-014/) |
+| Drevo | 🟢 vlastné drevo | smrekový KVH 60 × 120 mm, OBI / Hornbach |
+| Elektronika | 🟢 micro:bit V2 | nahrádza breadboard s ESP32-S3 ([KNIFE-018](https://knifes.nightjar.gift/sk/knifes/knife-018/)): logisticky lacnejší, mikrofón a reproduktor na doske ([KNIFE-019](https://knifes.nightjar.gift/sk/knifes/knife-019/)) |
+| Firmvér | 🟢 živé demo | rozpoznávanie pískania na micro:bite V2 ([KNIFE-020](https://knifes.nightjar.gift/sk/knifes/knife-020/), [KNIFE-021](https://knifes.nightjar.gift/sk/knifes/knife-021/)) |
+| CNC výroba | 🟡 prebieha | frézujú zamestnanci SmartLabu |
+| Dokončenie | ⚪ neprebehlo | povrch na záverečnom slajde: lazúra Slovlux s ľanovým olejom a voskom, orech |
+| Dokumentácia | 🟢 funguje | tento web, KNIFE blog (KNIFE-000 až 021), [prezentácia](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/pitch-prezentacia/) |
+
+- **Čo funguje:** rozpoznávanie pískania na micro:bite V2 a 3D vytlačený lelek (oboje v živom deme), dokumentačný pipeline (Docusaurus + Vercel).
+- **Čo nie:** drevený lelek – frézovanie prebieha v SmartLabe.
+
+![Lelek – model krytu v2](../img/side_left.png)
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. Business požiadavky
-2. Top Level Architecture
-3. Solution Architecture
-4. Analysis
-5. Design
-6. Implementation
-7. Verification & Testing
-8. Operation
+
+![V-model projektu](../img/v-model.svg)
+
+1. **Business požiadavky** – [SDLC 01 Requirements](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/): drevený lelek, ktorý na tlačidlo + pískanie zavrčí; v pokoji nič neodoberá; nabíja sa bez rozoberania.
+2. **Top Level Architecture** – [Architecture Diagram](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury): tlačidlo v napájaní → ESP32-S3 + MAX9814 → Q1 → DFPlayer Pro → R1 ∥ R2 → reproduktor; LiPo 500 mAh + TP4056 + F1 (v13).
+3. **Solution Architecture** – dve polovice z hranola, kapsy pre dosku, ESP32-S3, LiPo, nabíjačku, reproduktor a mikrofón; USB kanál pod chvostom; hlavica tlačidla na švíku.
+4. **Analysis** – [Feasibility Study](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti): výber dreva podľa dostupných hranolov, prúdová bilancia, výber batérie.
+5. **Design** – [SDLC 03 Design](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/): rozmery, kapsy, mriežka, schéma v13 / v13L.
+6. **Implementation** – [SDLC 04 Implementation](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/): CAM, postup výroby, kusovník v13.
+7. **Verification & Testing** – [SDLC 05 Testing](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/): pískanie, zvuk, nabíjanie, rozobratie, mechanika.
+8. **Operation** – [User Guide](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka): používanie, nabíjanie micro-USB, výmena nahrávky.
 
 ## 🏆 Finálny produkt
-- Čo tím reálne dodal
-- Ako to vyzerá (screenshoty, demo, repo link)
+- **Čo reálne dodám:** finálny lelek zo smreka + drevená hlavica tlačidla + tento web + KNIFE + repozitár s modelom, CAM, doskami a firmvérom.
+- **Ako to vyzerá zatiaľ:** model a dielňa (fotky z výroby doplním priebežne):
+
+| | |
+|---|---|
+| ![Model – pravý bok, vrch a spodok](../img/bird_v2_colored_sides_top_base.jpg) | ![Model – vnútro pravej polovice s dielmi](../img/bird_v2_colored_inside_right_half.jpg) |
+| ![CNC fréza v dielni](../img/cnc_machine.jpg) | ![CNC frézy – detail](../img/cnc_router_bits_closeup.jpg) |
+
+- **Repo:** [github.com/iairu/ST-016-SMVIT](https://github.com/iairu/ST-016-SMVIT)
+- **Demo video:** *(doplním po M6 – odkaz na YouTube / repozitár)*
+- **Web:** táto dokumentácia (Vercel)
 
 ## 🧭 Porovnanie s Project Summary
-- Čo sme plánovali vs. čo sme naozaj dodali
+
+| Plánované (Project Summary) | Skutočnosť | Komentár |
+|---|---|---|
+| Finálny kus do 7. 12. 2026 | model v2 hotový 14. 10. | drevo: smrek namiesto buka (dostupnosť) |
+| V pokoji nič pod napätím | v13: tlačidlo v batériovej vetve; po pustení všetko vypnuté do 0,2 ms (simulácia) | zmerať na postavenom kuse |
+| Zvuk do 3 s po pískaní, počuteľný na 5 m | odhad ≈ 1,8 s od stlačenia | test T-01 |
+| Nabíjanie bez rozoberania | micro-USB pod chvostom, 0,36 A | test |
+| Bezpečnostný checklist pred vložením článku | F1, ochrana článku, steny ≥ 6,4 mm v návrhu; výstelka otvorená | fáza E |
+| KNIFE publikovaný | KNIFE článok + KNIFE blog 000–014 | |
+
+## 🔌 Súčiastky v13 (batéria)
+
+*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/vystupy-projektu/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/vystupy-projektu/).*
+
+## 🔌 Súčiastky v13L (napájanie z USB)
+
+*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/vystupy-projektu/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/vystupy-projektu/).*
+
+Celý vývoj dosky (v1 až v13), opravy a ceny jednotlivých verzií sú v [KNIFE blogu](https://knifes.nightjar.gift/sk/knifes/).
 
 ---
 

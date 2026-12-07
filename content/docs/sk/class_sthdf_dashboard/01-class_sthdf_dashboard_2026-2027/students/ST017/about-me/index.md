@@ -26,17 +26,18 @@ dao: "class_sthdf_dashboard"
 title: "about me"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST017 Ondrej Špánik – projekt PRJ042 Nightjar"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Ondrej Špánik"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Ondrej Špánik"
+  - "Aymeric Portal"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +72,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-07 14:45"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -130,28 +131,55 @@ origin_import_date: ""
 fm_reserved1: ""
 fm_reserved2: ""
 ---
-
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
 # ST017 — About Me
 
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/o-mne/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/o-mne/).
+
 ## 🔖 Základné informácie
-- Meno a priezvisko
-- Študentský GitHub profil (link)
-- Kontaktný e-mail
+- **Meno a priezvisko:** Ondrej Špánik
+- **Študentské ID v predmete:** ST017
+- **Štúdium:** inžinierske štúdium, posledný (2.) ročník, akademický rok 2026/2027
+- **Fakulta:** Fakulta informatiky a informačných technológií (FIIT), Slovenská technická univerzita v Bratislave, Ilkovičova 2, 842 16 Bratislava – [fiit.stuba.sk](https://www.fiit.stuba.sk)
+- **Predmet:** Systémové myslenie v IT a digitálna fabrikácia (STHDF)
+- **Študentský GitHub profil:** [github.com/iairu](https://github.com/iairu)
+- **Repozitár projektu:** [github.com/iairu/ST-016-SMVIT](https://github.com/iairu/ST-016-SMVIT)
+- **Kontaktný e-mail:** spanik11@gmail.com
 
 ## 🎯 Profesijné záujmy
-- Oblasti, ktoré ma bavia (IT, dizajn, podnikanie, …)
-- Aké skúsenosti by som chcel získať
+- Softvérové inžinierstvo a systémový návrh – rád vidím, ako do seba zapadajú vrstvy od hardvéru po používateľa.
+- Embedded a „malé“ počítače (ESP32-S3, Arduino) – tam, kde sa kód dotýka fyzického sveta.
+- Digitálna fabrikácia: CNC frézovanie, 3D tlač, laser – chcem vedieť premeniť model na obrazovke na vec, ktorú držím v ruke.
+- Skúsenosti, ktoré chcem získať: celý reťazec **CAD → CAM → CNC → hotový výrobok** na vlastnom projekte, plus disciplínu dokumentovať priebežne, nie na konci.
 
 ## 💡 Moje hobby / záujmy
-- Šport, hudba, varenie, cestovanie …
-- Čokoľvek, čo odhaľuje „ľudskú stránku"
+- Príroda a vtáky – lelek lesný je vták, ktorého skôr počuť než vidieť; presne preto som si ho vybral ako tému.
+- Práca s drevom – doteraz skôr ručná (nôž, dláto), CNC bude pre mňa nová skúsenosť.
+- Hudba a zvuk – zaujíma ma, ako z malého reproduktora dostať slušný zvuk.
+- Turistika, bicykel, občas foto.
 
 ## 🚀 Očakávania od predmetu
-- Čo chcem dosiahnuť v rámci kurzu
-- Čo očakávam od spolupráce s tímom a komunitou
+- Dotiahnuť jeden hmatateľný projekt od nápadu po hotový kus – nie len prototyp na breadboarde.
+- Naučiť sa pracovať s CNC frézou bezpečne a s rozumom (rýchlosti, posuvy, upínanie, nástroje).
+- Vyskúšať si 7Ds / SDLC ako reálny rámec, nie ako formalitu – a zistiť, čo z toho mi naozaj pomáha.
+- Od tímu a komunity: úprimný feedback, výmenu skúseností s frézovaním dreva a s DFPlayerom.
 
 ## 🚀 Čo viem ponúknuť
-- Čo chcem ponúknuť v rámci kurzu
+- Pomoc s Arduino / ESP32 firmvérom (zvuk z mikrofónu, spínanie záťaže MOSFETom, napájanie z pinov).
+- Skúsenosť s Docusaurusom, Gitom a automatizáciou dokumentácie (Makefile, CI).
+- Hotový návod ([KNIFE](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/prinos-znalosti/)), ako do CNC frézovaného dreveného vtáka zabudovať reproduktor, mikrofón a nabíjateľnú batériu – využiteľný pre ktorýkoľvek podobný projekt (sova, dudok, kukučka…).
+- Ochotu podeliť sa o CNC nastavenia, ktoré na smreku fungovali (a o tie, ktoré nefungovali).
+
+## 🛠️ Čo pribudlo od začiatku projektu
+- Návrh PCB vo Fritzingu (schéma, breadboard, PCB, Gerbery, SPICE simulácia) a generovanie dosiek skriptami v Pythone.
+- Práca s asistentom Claude Code pri generovaní a kontrole dosiek a krytu; nezávislé kontroly Gerberov a breadboardu vždy spúšťam sám.
+- Nákup dielov u viacerých dodávateľov (techfun.sk, LaskaKit, HESTORE, Hadex) a porovnávanie ceny a dostupnosti; doska v14 používa len slovenské a české obchody ([KNIFE-015](https://knifes.nightjar.gift/sk/knifes/knife-015/)).
+- Výber dreva podľa hranolov dostupných v OBI / Hornbachu a úprava sochárskeho modelu z Blendera skriptom pre CNC (KNIFE-014).
+- Konzultácia s obsluhou CNC: prídavky materiálu, zaoblenie vnútorných hrán, vhodné dreviny a povrchová úprava.
+
+---
+
+## Navigácia
+- [↩️ Späť](../index.md)

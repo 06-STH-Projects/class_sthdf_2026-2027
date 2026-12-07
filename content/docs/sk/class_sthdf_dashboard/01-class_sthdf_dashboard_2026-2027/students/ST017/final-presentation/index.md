@@ -26,17 +26,18 @@ dao: "class_sthdf_dashboard"
 title: "final presentation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST017 Ondrej Špánik – projekt PRJ042 Nightjar"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Ondrej Špánik"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Ondrej Špánik"
+  - "Aymeric Portal"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +72,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-07 14:45"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -130,34 +131,67 @@ origin_import_date: ""
 fm_reserved1: ""
 fm_reserved2: ""
 ---
-
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
 # 🎬 ST017 — Final Presentation
 
+**Autori:** Ondrej Špánik (ST017), Aymeric Portal (ST042)
+
+> Prevzaté z dokumentácie projektu: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/).
+
 ## 🔖 Stav projektu
-- Stručný update (čo funguje, čo nie)
+*(doplním pred finálnou prezentáciou v januári 2027)*
+- Čo funguje: …
+- Čo nie / čo som zjednodušil: …
+- Najväčšie prekvapenie počas výroby: …
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. Business požiadavky
-2. Top Level Architecture
-3. Solution Architecture
-4. Analysis
-5. Design
-6. Implementation
-7. Verification & Testing
-8. Operation
+1. **Business požiadavky** – lelek, ktorý zavrčí, keď držíš tlačidlo a zapískaš; v pokoji nič neodoberá; nabíja sa bez rozoberania ([Requirements](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/poziadavky/))
+2. **Top Level Architecture** – tlačidlo v napájaní → ESP32-S3 + MAX9814 → Q1 → DFPlayer Pro → R1 ∥ R2 → reproduktor; LiPo + TP4056 + F1 (v13) ([Architecture](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/diagram-architektury))
+3. **Solution Architecture** – dve polovice zo smrekového hranola, kapsy pre všetky diely, USB kanál pod chvostom, hlavica tlačidla na švíku, bukové kolíky
+4. **Analysis** – výber dreva podľa dostupných hranolov, prúdová bilancia, výber batérie a modulov ([Feasibility](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/analyza/studia-realizovatelnosti))
+5. **Design** – rozmery, kapsy, mriežka, schéma v13 / v13L ([Design](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/navrh/))
+6. **Implementation** – CAM, výroba, firmvér `whistle.ino`, kusovník v13 ([Implementation](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/implementacia/))
+7. **Verification & Testing** – testy T-01 … T-08 a ich výsledky ([Testing](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/testovanie/))
+8. **Operation** – návod na používanie a nabíjanie ([User Guide](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/projekty/sdlc/dokumentacia/pouzivatelska-prirucka))
+
+![V-model projektu](../img/v-model.svg)
 
 ## 🏆 Finálny produkt
-- Čo tím reálne dodal
-- Ako to vyzerá (screenshoty, demo, repo link)
+- **Čo som reálne dodal:** *(doplním)* – finálny lelek zo smreka, drevená hlavica tlačidla, doska v13, model + CAM, firmvér, dokumentácia, KNIFE.
+- **Ako to vyzerá:** *(fotky doplním)*; zatiaľ model:
+
+![Lelek – model krytu v2](../img/iso_front_left.png)
+
+- Demo naživo: držať tlačidlo, zapískať, lelek zavrčí; ukázať, že bez pískania a po pustení je ticho.
+- Repo: [github.com/iairu/ST-016-SMVIT](https://github.com/iairu/ST-016-SMVIT)
 
 ## 🧭 Porovnanie s Project Summary
-- Čo sme plánovali vs. čo sme naozaj dodali
+| Plán | Skutočnosť | Odchýlka a dôvod |
+|---|---|---|
+| finálny kus zo smreka do 7. 12. 2026 | … | … |
+| v pokoji nič pod napätím | … | … |
+| zvuk do 3 s po pískaní (odhad ≈ 1,8 s) | … | … |
+| nabitie cez micro-USB pod chvostom | … | … |
+| rozpočet do 70 € (elektronika v13 ≈ 35,77 €, drevo ≈ 6,56 €) | … | … |
+| KNIFE publikovaný | … | … |
 
 ## ⏱️ Časovanie
 - 10–12 minút prezentácia + Q&A
+- Návrh rozloženia: 1 min zvuk + motivácia · 3 min výroba (hranol, CNC, dokončenie) · 3 min elektronika v13 (pískanie, všetko vypnuté po pustení) · 2 min testy a čísla · 2 min poučenia · Q&A
+
+### Súčiastky v13
+
+*Interaktívne karty súčiastok sú v pôvodnej dokumentácii: [knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/student/zaverecna-prezentacia/).*
+
+## 🎞️ Podklady na slajdy (aktualizované 2026-10-15)
+- Vývoj dosky v1 → v13 a krytu v1 → v2 v skratke ([KNIFE blog](https://knifes.nightjar.gift/sk/knifes/)).
+- „Čo som sa naučil“: zásoby obchodov riadia návrh (diely aj drevo); najprv odstrániť súčiastky, potom hľadať lacnejšie; spýtať sa obsluhy CNC skôr, než sa model dokončí.
+- Namerané hodnoty z postaveného v13 (doplním): čas od stlačenia po zvuk, hlasitosť, úspešnosť rozpoznania pískania, nabíjací prúd a teplota.
+- Otvorená bezpečnostná téma: nehorľavá výstelka kapsy článku (CR-05, R12).
+
+---
 
 ## Navigácia
 - [↩️ Späť](../index.md)

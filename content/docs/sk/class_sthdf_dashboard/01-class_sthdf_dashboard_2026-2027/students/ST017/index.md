@@ -26,17 +26,18 @@ dao: "class_sthdf_dashboard"
 title: "ST017"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST017 Ondrej Špánik – projekt PRJ042 Nightjar"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Ondrej Špánik"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Ondrej Špánik"
+  - "Aymeric Portal"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +72,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-07 14:45"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -130,11 +131,17 @@ origin_import_date: ""
 fm_reserved1: ""
 fm_reserved2: ""
 ---
-
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
 # ST017
+
+**Ondrej Špánik** · projekt [PRJ042 — Nightjar](../../projects/PRJ042/index.md) (tím: Ondrej Špánik ST017, Aymeric Portal ST042)
+
+![Nightjar – model krytu](./img/iso_front_left.png)
+
+Nightjar (lelek) je dekoratívny vták, ktorý počúva: zapískaš a odpovie hlasom skutočného vtáka.
+Obsah tejto sekcie je prevzatý z dokumentácie projektu na [knifes.nightjar.gift](https://knifes.nightjar.gift/sk/sthdf/ST-016-OndrejSpanik/).
 
 ## Navigácia
 - 🧑‍🎓 [About Me](./about-me/index.md)
@@ -145,21 +152,18 @@ fm_reserved2: ""
 - 🎬 [Final Presentation](./final-presentation/index.md)
 - 🪞 [Reflexia](./reflexia/index.md)
 
-## Rýchly checklist
-- [ ] About Me vyplnené
-- [ ] Knowledge Contribution (KNIFE) publikované / referencované
-- [ ] Project Summary schválené vyučujúcim
-- [ ] Project Outcomes doplnené o odkazy (repo, video, demo)
-- [ ] Pitch hotový (5–7 min)
-- [ ] Finálna prezentácia hotová (10–12 min)
-- [ ] Reflexia pridaná
+## Odkazy
+- 🛠️ Projekt v dashboarde: [PRJ042 — Nightjar](../../projects/PRJ042/index.md) ([slajdy](../../projects/PRJ042/presentation/slides.md), [SDLC](../../projects/PRJ042/sdlc/index.md))
+- 🎞️ Záverečná prezentácia: [slides.nightjar.gift](https://slides.nightjar.gift)
+- 📚 Dokumentácia a KNIFE blog: [knifes.nightjar.gift](https://knifes.nightjar.gift)
+- 🌐 Promo web: [nightjar.gift](https://nightjar.gift)
+- 💻 Repozitár dosiek, firmvéru a krytu: [github.com/iairu/ST-016-MOTHERBOARD](https://github.com/iairu/ST-016-MOTHERBOARD)
 
-## Ako odovzdávať (mini-návod)
-1. Otvor príslušnú stránku vyššie a doplň obsah.
-2. Pridaj odkazy na repozitár, video a demo (ak máš).
-3. Ulož zmeny, commitni a pushni:
-   ```bash
-   git add .
-   git commit -m "Update deliverables"
-   git push
-   ```
+## Rýchly checklist
+- [x] About Me vyplnené
+- [x] Knowledge Contribution (KNIFE) publikované / referencované
+- [x] Project Summary schválené vyučujúcim
+- [x] Project Outcomes doplnené o odkazy (repo, video, demo)
+- [x] Pitch hotový (5–7 min)
+- [x] Finálna prezentácia hotová (10–12 min)
+- [x] Reflexia pridaná (priebežná verzia; finálna po odovzdaní)
