@@ -23,7 +23,8 @@ guid: "b91a27bf-6fa9-4e1f-a4b4-19048d04e88c"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ007"
+title: "PRJ007 — NIRA HRAVO"
+sidebar_position: 7
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ007 — Overview
+# PRJ007 — NIRA HRAVO

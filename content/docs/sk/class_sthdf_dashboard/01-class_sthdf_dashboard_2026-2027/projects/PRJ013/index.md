@@ -23,7 +23,8 @@ guid: "830180f5-0c04-4865-8316-013e2fdf89bf"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ013"
+title: "PRJ013 — HomeStore"
+sidebar_position: 13
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ013 — Overview
+# PRJ013 — HomeStore

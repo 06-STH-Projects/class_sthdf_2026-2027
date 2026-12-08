@@ -23,7 +23,8 @@ guid: "db7d2302-8afd-48d3-9a9a-c1677cbc9d22"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ005"
+title: "PRJ005 — Study Buddy"
+sidebar_position: 5
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ005 — Overview
+# PRJ005 — Study Buddy

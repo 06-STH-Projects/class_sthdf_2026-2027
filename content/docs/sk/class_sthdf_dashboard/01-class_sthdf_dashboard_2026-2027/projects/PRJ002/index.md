@@ -23,7 +23,8 @@ guid: "bf6de9ab-34bf-4d85-b8a4-31250250badb"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ002"
+title: "PRJ002 — digitálna vodováha"
+sidebar_position: 2
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ002 — Overview
+# PRJ002 — digitálna vodováha

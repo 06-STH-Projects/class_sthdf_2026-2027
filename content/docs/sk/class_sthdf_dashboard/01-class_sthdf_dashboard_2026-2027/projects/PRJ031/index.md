@@ -23,7 +23,8 @@ guid: "bba4d329-47b8-4282-b07d-7ec345e6e960"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ031"
+title: "PRJ031 — FieldPin"
+sidebar_position: 31
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ031 — Overview
+# PRJ031 — FieldPin

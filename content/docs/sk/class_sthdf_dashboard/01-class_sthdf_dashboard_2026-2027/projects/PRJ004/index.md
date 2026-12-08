@@ -23,7 +23,8 @@ guid: "b8f5d12b-2136-48ed-83f6-4c9d0daaea2f"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ004"
+title: "PRJ004 — OtakuPlanter: Anime Smart Planter"
+sidebar_position: 4
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ004 — Overview
+# PRJ004 — OtakuPlanter: Anime Smart Planter

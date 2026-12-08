@@ -4,7 +4,7 @@ fm_build: "2026-12-07T13:45:00+00:00"
 fm_version_comment: ""
 guid: "f3258743-0419-4765-bdd5-15d99c59ea90"
 dao: "class_sthdf_dashboard"
-title: "PRJ042"
+title: "PRJ042 — NightJar.gift"
 description: "PRJ042 Nightjar – interaktívny vták bez klietky, ktorý odpovedá na pískanie"
 author: "Ondrej Špánik"
 authors:
@@ -38,7 +38,7 @@ sidebar_position: 42
 ---
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-# PRJ042 — Overview
+# PRJ042 — NightJar.gift
 
 **Nightjar** – *One bird. A thousand voices. No cages.*
 

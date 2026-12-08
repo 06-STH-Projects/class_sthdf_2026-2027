@@ -23,7 +23,8 @@ guid: "cfe94570-dd98-4eb1-9b18-06ae1887c6d9"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ033"
+title: "PRJ033 — re:Frame"
+sidebar_position: 33
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ033 — Overview
+# PRJ033 — re:Frame

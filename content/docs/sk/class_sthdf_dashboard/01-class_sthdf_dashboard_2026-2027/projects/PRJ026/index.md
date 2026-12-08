@@ -23,7 +23,8 @@ guid: "8bf6db7b-e45d-4d52-8d13-1b0c2c1482cd"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "PRJ026"
+title: "PRJ026 — AutomaticPeeler"
+sidebar_position: 26
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "{{DESCRIPTION}}"
@@ -134,4 +135,4 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ026 — Overview
+# PRJ026 — AutomaticPeeler
