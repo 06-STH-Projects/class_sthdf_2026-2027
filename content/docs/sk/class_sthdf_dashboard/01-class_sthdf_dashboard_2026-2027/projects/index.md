@@ -173,3 +173,4 @@ fm_reserved2: ""
 - [PRJ038](./PRJ038/index.md)
 - [PRJ039](./PRJ039/index.md)
 - [PRJ040](./PRJ040/index.md)
+- [PRJ042 — Nightjar](./PRJ042/index.md)
