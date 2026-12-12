@@ -26,17 +26,19 @@ dao: "class_sthdf_dashboard"
 title: "notes"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "PRJ711 HackLock – vzdelávací kódový zámok s ESP32, ktorý prezradí PIN cez čas odpovede"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viktor Hutsuliak"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viktor Hutsuliak"
+  - "Nazar Bohach"
+  - "Mykola Malesh"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +73,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 16:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +103,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "shot0071/brake-password"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/shot0071/brake-password"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -133,4 +135,22 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ711 / 01-business / notes.md
+[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../)
+# Zámer a kritériá úspechu
+
+**Autori:** Viktor Hutsuliak (ST005) – dokumentácia, Nazar Bohach (ST003) – firmvér a bezpečnosť, Mykola Malesh (ST028) – výroba
+
+> Prevzaté z dokumentácie projektu: [`docs/scope.md`](https://github.com/shot0071/brake-password/blob/main/docs/scope.md)
+
+**Zámer:** vzdelávací zámok s ESP32 v dvoch variantoch firmvéru – učebnom s časovým únikom a zabezpečenom s porovnaním v konštantnom čase – spolu s emulátorom a nástrojmi na meranie, aby sa dal koncept ukázať, zmerať a opraviť na skutočnom hardvéri.
+
+**Mimo rozsahu:** nie je to skutočný bezpečnostný produkt, neútočíme na cudzie zariadenia, žiadna zložitá mechanika ani sieť.
+
+## Kritériá úspechu (stav december 2026)
+
+| Kritérium | Stav |
+|---|---|
+| Na učebnom firmvéri je rozdiel v čase odpovede merateľný a opakovateľný | ✅ [`measurements/RESULTS.md`](https://github.com/shot0071/brake-password/blob/main/measurements/RESULTS.md) |
+| Nástroj zistí 4-ciferný PIN oveľa rýchlejšie ako hrubá sila | ✅ `1379` po 601 požiadavkách, [`run-recover.log`](https://github.com/shot0071/brake-password/blob/main/measurements/run-recover.log) |
+| Na zabezpečenom firmvéri rozdiel nie je merateľný a ten istý nástroj zlyhá | ✅ rovné časy v [`board-hardened.csv`](https://github.com/shot0071/brake-password/blob/main/measurements/board-hardened.csv); útok zlyhal na prezentácii, záznam útoku zatiaľ nie je uložený |
+| Človek mimo tímu zostaví súpravu len z repozitára | ⏳ neoverené |
