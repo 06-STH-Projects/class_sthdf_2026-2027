@@ -26,17 +26,17 @@ dao: "class_sthdf_dashboard"
 title: "about me"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST003 Nazar Bohach – projekt PRJ711 HackLock"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Nazar Bohach"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Nazar Bohach"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +101,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "devNazarBohach/ST-003-NazarBohach"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/devNazarBohach/ST-003-NazarBohach"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -136,22 +136,52 @@ fm_reserved2: ""
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
 # ST003 — About Me
 
-## 🔖 Základné informácie
-- Meno a priezvisko
-- Študentský GitHub profil (link)
-- Kontaktný e-mail
+> Prevzaté z dokumentácie projektu: [github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/about-me/index.md](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/about-me/index.md).
 
-## 🎯 Profesijné záujmy
-- Oblasti, ktoré ma bavia (IT, dizajn, podnikanie, …)
-- Aké skúsenosti by som chcel získať
+## 🔖 Basic information
 
-## 💡 Moje hobby / záujmy
-- Šport, hudba, varenie, cestovanie …
-- Čokoľvek, čo odhaľuje „ľudskú stránku"
+| | |
+|---|---|
+| **Name** | Nazar Bohach |
+| **Student ID** | ST003 (personal repository `ST-003-NazarBohach`) |
+| **Project** | `PRJ_711_ST003_ST005_ST028` – HackLock |
+| **Study** | Master's programme, STU FIIT Bratislava (1st year) |
+| **GitHub** | [devNazarBohach](https://github.com/devNazarBohach) |
+| **E-mail** | bohachnazar@gmail.com |
+| **Languages** | Ukrainian, Slovak, English |
 
-## 🚀 Očakávania od predmetu
-- Čo chcem dosiahnuť v rámci kurzu
-- Čo očakávam od spolupráce s tímom a komunitou
+## 🎯 Professional interests
 
-## 🚀 Čo viem ponúknuť
-- Čo chcem ponúknuť v rámci kurzu
+I am interested in the place where software meets physical hardware, and in what happens when that boundary is attacked.
+
+- **Hardware security**: side-channel analysis (timing, power) and fault injection attacks on embedded devices
+- **Embedded systems**: microcontrollers, firmware in C, working close to the metal
+- **Databases and backend**: PostgreSQL, Python, Docker
+
+What I want to gain: hands-on experience turning a security concept into a working physical prototype, and practice in documenting a project well enough that someone else can rebuild it.
+
+## 💡 Hobbies / interests
+
+- Tinkering with hardware and building small devices
+- Side projects with an entrepreneurial angle
+- Anime and AI-generated video
+
+## 🚀 Expectations from the course
+
+- Take an idea from a sketch to a real, working object using the SMARTLAB tools (3D printing, laser cutting, parametric design)
+- Learn to work in a structured way (7Ds, SDLC) instead of "coding until it works"
+- Work in a team where everyone owns a clear part and progress is visible every week
+
+## 🧰 What I can offer
+
+- **Embedded C and firmware** for ESP32 / Arduino-class boards
+- **Security background**: I know how timing and side-channel attacks work and how to defend against them, which is the core of our project HackLock
+- **Python** for tooling, data collection and analysis (attack scripts, measurements, plots)
+- **Git / Docker** basics for keeping the team's work reproducible
+
+## 🔗 My project
+
+- **HackLock**: an educational keypad lock that can be broken by a timing attack, and then fixed. See [Project Summary](../project-summary/index.md).
+- Team repository: [shot0071/brake-password](https://github.com/shot0071/brake-password) (to be renamed `PRJ-711-HackLock`)
+- My role in the team: **firmware & security**
+- My knowledge contribution: [K003001 – Timing side channel](../knowledge-contribution/KC001.md)

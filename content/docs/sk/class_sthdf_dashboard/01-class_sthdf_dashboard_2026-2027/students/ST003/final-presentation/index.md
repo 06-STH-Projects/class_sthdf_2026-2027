@@ -26,17 +26,17 @@ dao: "class_sthdf_dashboard"
 title: "final presentation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST003 Nazar Bohach – projekt PRJ711 HackLock"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Nazar Bohach"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Nazar Bohach"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +101,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "devNazarBohach/ST-003-NazarBohach"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/devNazarBohach/ST-003-NazarBohach"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -134,30 +134,45 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
-# 🎬 ST003 — Final Presentation
+# ST003 — Final Presentation
+
+> Prevzaté z dokumentácie projektu: [github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/final-presentation/index.md](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/final-presentation/index.md).
+
+*Osnova (10–12 min). Slajdy: 3D prezentácia tímu, celá verzia (18 slajdov), prezentované v decembri 2026, odkaz a spustenie na stránke [Pitch](../pitch-presentation/index.md). Demo naživo na skutočnej doske.*
 
 ## 🔖 Stav projektu
-- Stručný update (čo funguje, čo nie)
+- See [Project Outcomes](../project-outcomes/index.md) (single source of the current status).
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. Business požiadavky
-2. Top Level Architecture
-3. Solution Architecture
-4. Analysis
-5. Design
-6. Implementation
-7. Verification & Testing
-8. Operation
+1. Business požiadavky – scope and success criteria S1–S4
+2. Top Level Architecture – system picture
+3. Solution Architecture – one sketch, two variants, one protocol
+4. Analysis – context (D3), why ESP32, why `LEAK_US`; causal loops R1 from the EA model ([Systems thinking](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/projects/7ds/03.D3-Analysis/02.SystemsThinking-TimingLeak/index.md))
+5. Design – pinout; PIN check before/after as EA activity diagrams and the LemonTree diff ([before/after](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/projects/7ds/04.D4-Design/01.PinCheck-BeforeAfter/index.md))
+6. Implementation – firmware, emulator, attack tool
+7. Verification & Testing – T1–T10, emulator vs. real board
+8. Operation – live demo; rebuild test by someone outside the team not done (T9)
 
 ## 🏆 Finálny produkt
-- Čo tím reálne dodal
-- Ako to vyzerá (screenshoty, demo, repo link)
+- Live demo: attack succeeds on learning, fails on hardened
+- Plot from the real board (`measurements/board-leak.png`, run of 16 Nov; metadata per R2)
+- Repository and photos (links in [Project Outcomes](../project-outcomes/index.md)); live demo instead of a video
 
 ## 🧭 Porovnanie s Project Summary
-- Čo sme plánovali vs. čo sme naozaj dodali
+- Planned vs. delivered table from [Project Outcomes](../project-outcomes/index.md)
+- Lessons learned: 3 best and 3 bad practices from [D7](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/projects/7ds/07.D7-LessonLearned/index.md)
 
 ## ⏱️ Časovanie
 - 10–12 minút prezentácia + Q&A
 
-## Navigácia
-- [↩️ Späť](../index.md)
+| Min | Slides | Part |
+|---|---|---|
+| 0:00–0:30 | 1 | title, team |
+| 0:30–2:30 | 2–4 | business: who HackLock is for, why, how it reaches classrooms |
+| 2:30–2:50 | 5 | plan |
+| 2:50–6:20 | 6–9 | two wrong PINs with different times, where the PIN is checked, byte-by-byte compare, the fix |
+| 6:20–7:50 | 10–11 | the same bug in real systems (Xbox 360, Keyczar, OpenID) and related attacks |
+| 7:50–10:50 | 12–14 | HackLock live: the box, correct and wrong PIN, attack in mode `A` finds the PIN, in mode `B` it fails |
+| 10:50–12:10 | 15–16 | measured on the real board, honest limits |
+| 12:10–12:55 | 17–18 | team, sources |
+| after | – | Q&A |

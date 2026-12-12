@@ -26,17 +26,17 @@ dao: "class_sthdf_dashboard"
 title: "reflexia"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST003 Nazar Bohach – projekt PRJ711 HackLock"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Nazar Bohach"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Nazar Bohach"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +101,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "devNazarBohach/ST-003-NazarBohach"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/devNazarBohach/ST-003-NazarBohach"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -134,15 +134,21 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
-# 🪞 ST003 — Reflexia a spätná väzba
+# ST003 — Reflexia
 
-1. Čo bolo pre teba v tomto predmete/úlohe najľahšie?
-2. Čo bolo najťažšie a prečo?
-3. Čo nové si sa naučil?
-4. Ako by si postupoval inak, keby si mal začať odznova?
-5. Ako to súvisí s tvojím projektom alebo budúcou praxou?
-6. Akú jednu vetu by si chcel, aby si z tohto zapamätali tvoji spolužiaci?
-7. Čo by si odporučil na zlepšenie predmetu?
+> Prevzaté z dokumentácie projektu: [github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/reflexia/index.md](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/reflexia/index.md).
 
-## Navigácia
-- [↩️ Späť](../index.md)
+1. **Čo bolo pre teba v tomto predmete/úlohe najľahšie?**
+   Najľahšie pre mňa bolo pracovať v tíme, pretože moji kolegovia sú veľmi zodpovední, a aj samotná práca na projekte bola ľahká, keďže ide o tému, ktorá ma naozaj zaujíma.
+2. **Čo bolo najťažšie a prečo?**
+   Nemôžem vyzdvihnúť niečo konkrétne a označiť to za najťažšie, ale písanie a vypĺňanie dokumentácie bolo jednou z najnudnejších činností, ale chápem, aké dôležité je to      robiť.
+3. **Čo nové si sa naučil?**
+   7Ds, V-model, SSOT/TSSOT, APV, QRM lead time.
+4. **Ako by si postupoval inak, keby si mal začať odznova?**
+   merania hneď do datovaných priečinkov.
+5. **Ako to súvisí s tvojím projektom alebo budúcou praxou?**
+   Táto téma je pre mňa osobne veľmi zaujímavá, keďže moja bakalárska práca aj diplomová práca sa týkali kyberbezpečnosti a hardvéru; dá sa tiež povedať, že aj v práci sa      venujem podobnej oblasti.
+6. **Akú jednu vetu by si chcel, aby si z tohto zapamätali tvoji spolužiaci?**
+   Je to pekný predmet, v ktorom sa dá veľa naučiť
+7. **Čo by si odporučil na zlepšenie predmetu?**
+   nič zásadné, snáď len to, aby bola dokumentácia lepšie štruktúrovaná a aby bolo jasné, čo treba vyplniť

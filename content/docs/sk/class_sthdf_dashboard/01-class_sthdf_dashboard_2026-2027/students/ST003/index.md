@@ -26,17 +26,17 @@ dao: "class_sthdf_dashboard"
 title: "ST003"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST003 Nazar Bohach – projekt PRJ711 HackLock"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Nazar Bohach"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Nazar Bohach"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +101,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "devNazarBohach/ST-003-NazarBohach"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/devNazarBohach/ST-003-NazarBohach"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -134,32 +134,28 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# ST003
+# ST003 — Nazar Bohach
+
+> Prevzaté z dokumentácie projektu: [github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/index.md](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/index.md).
+
+Rozcestník k povinným výstupom predmetu. Projekt: **HackLock** – `PRJ_711_ST003_ST005_ST028`.
 
 ## Navigácia
 - 🧑‍🎓 [About Me](./about-me/index.md)
-- 🧩 [Knowledge Contribution](./knowledge-contribution/index.md)
+- 🧩 [Knowledge Contribution](./knowledge-contribution/index.md) → KNIFE [K003001](./knowledge-contribution/KC001.md)
 - 🧭 [Project Summary](./project-summary/index.md)
 - 🏁 [Project Outcomes](./project-outcomes/index.md)
 - 🎤 [Pitch Presentation](./pitch-presentation/index.md)
 - 🎬 [Final Presentation](./final-presentation/index.md)
 - 🪞 [Reflexia](./reflexia/index.md)
 
-## Rýchly checklist
-- [ ] About Me vyplnené
-- [ ] Knowledge Contribution (KNIFE) publikované / referencované
-- [ ] Project Summary schválené vyučujúcim
-- [ ] Project Outcomes doplnené o odkazy (repo, video, demo)
-- [ ] Pitch hotový (5–7 min)
-- [ ] Finálna prezentácia hotová (10–12 min)
-- [ ] Reflexia pridaná
+Projektová dokumentácia (7Ds): [projects/7ds](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/projects/7ds/index.md) · Model v Sparx EA: [Systems thinking](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/projects/7ds/03.D3-Analysis/02.SystemsThinking-TimingLeak/index.md), [PIN check before/after](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/projects/7ds/04.D4-Design/01.PinCheck-BeforeAfter/index.md)
 
-## Ako odovzdávať (mini-návod)
-1. Otvor príslušnú stránku vyššie a doplň obsah.
-2. Pridaj odkazy na repozitár, video a demo (ak máš).
-3. Ulož zmeny, commitni a pushni:
-   ```bash
-   git add .
-   git commit -m "Update deliverables"
-   git push
-   ```
+## Rýchly checklist
+- [x] About Me vyplnené
+- [ ] Knowledge Contribution (KNIFE) publikované / referencované – KC001 (pracovné ID K003001)
+- [ ] Project Summary schválené vyučujúcim – vyplnené, čaká na schválenie
+- [x] Project Outcomes doplnené o odkazy (repo, demo) – namiesto videa živá ukážka na prezentácii
+- [x] Pitch hotový (5–7 min) – slajdy v 3D prezentácii tímu
+- [x] Finálna prezentácia hotová (10–12 min) – slajdy v 3D prezentácii tímu
+- [x] Reflexia pridaná
