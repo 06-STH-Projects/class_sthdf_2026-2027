@@ -26,17 +26,17 @@ dao: "class_sthdf_dashboard"
 title: "pitch presentation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST003 Nazar Bohach – projekt PRJ711 HackLock"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Nazar Bohach"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Nazar Bohach"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +101,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "devNazarBohach/ST-003-NazarBohach"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/devNazarBohach/ST-003-NazarBohach"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -134,44 +134,51 @@ fm_reserved2: ""
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
-# 🎤 ST003 — Pitch Presentation
+# ST003 — Pitch Presentation
+
+> Prevzaté z dokumentácie projektu: [github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/pitch-presentation/index.md](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/pitch-presentation/index.md).
+
+*Osnova pitchu (5–7 min). Slajdy: 3D prezentácia v tímovom repozitári, [tools/web3d/site](https://github.com/shot0071/brake-password/tree/main/tools/web3d/site) (spustenie: `python -m http.server -d tools/web3d/site 8000`, potom `http://localhost:8000/#/talk`).*
 
 ## 1. Problém
-- aký problém riešime
+One early `return` in a PIN or password check leaks the secret through timing. It is invisible in the code and students usually never see it happen.
 
 ## 2. Riešenie
-- čo ponúkame
+HackLock: a keypad lock you can break with a stopwatch – and then fix. Learning firmware leaks, hardened firmware does not; a laptop tool shows the difference live.
 
 ## 3. Hodnota
-- kto z toho profituje a ako
+- Teachers get a 10-minute hands-on demo of a real vulnerability class.
+- Students learn to *measure* a security claim, not only read about it.
+- The kit costs about €25–30 and can be rebuilt from the repository.
 
 ## 4. Biznis model
-- ako by sme to monetizovali (aj v hypotéze)
+Hypothesis: open-source kit + paid workshops / ready-made kits for schools and security meetups.
 
 ## 5. Tím
-- prečo sme my tí správni ľudia
+- Nazar Bohach (ST003) – firmware & security
+- Mykola Malesh (ST028) – fabrication & enclosure
+- Viktor Hutsuliak (ST005) – documentation, 7Ds, diagrams & 3D web viewer
 
 ## 6. Call to action
-- čo potrebujeme od investorov (čas, peniaze, feedback)
+Feedback on the demo scenario; FabLab time for the enclosure; classmates to try the rebuild test.
 
-## 🛠️ Štruktúra pitchu
-1. **Problém** – aký problém riešime?
-2. **Riešenie** – čo sme vyvinuli?
-3. **Trh / Kontext** – pre koho to je, aký má dopad?
-4. **Tím** – kto sme, aké máme roly?
-5. **Výzva** – čo potrebujeme (čas, ľudí, investíciu)?
+## 🛠️ Štruktúra pitchu (slajdy)
+Pitch path of the team deck (12 slides, about 6:50), presented in December 2026:
+1. **HackLock** – what it is, the same bug in Xbox 360 (2007) and Google Keyczar (2009)
+2. **Who it is for** – secondary schools, universities, self-learners and communities, companies
+3. **Why HackLock** – today vs. with HackLock, a proposed 45-minute lesson
+4. **How it reaches classrooms** – open project, kit (parts about 25–30 €), workshop
+5. **Two tries, two NOs** – `0000` and `1000` are both wrong, but `1000` answers about 1 ms later (measured on the board)
+6. **Where the PIN is checked** – keypad → ESP32 → chip → four bytes in memory
+7. **It happened outside school** – timeline 2003–2024
+8. **This is HackLock** – the box in 3D, modes `A` and `B`
+9. **Try it** – wrong PIN → red LED, right PIN → the lid opens
+10. **40 tries instead of 10 000** – the attack finds the PIN in mode `A`, fails in mode `B`
+11. **Team and what next** – roles, a kit for school labs
+12. **Sources**
 
 ## ⏱️ Časovanie
-- Max 5–7 minút na prezentáciu
-- 2–3 minúty Q&A
+- 5–7 min + 2–3 min Q&A
 
 ## 📊 Podklady
-- 3–5 slajdov (stručné, vizuálne)
-- 1 demo / ukážka výsledku
-
-## 🧭 Tipy
-- Menej textu, viac vizualizácií
-- Jedna hlavná myšlienka na slide
-
-## Navigácia
-- [↩️ Späť](../index.md)
+- 12 slides, live demo on the board with the offline dashboard; backup: the simulation built into the slides

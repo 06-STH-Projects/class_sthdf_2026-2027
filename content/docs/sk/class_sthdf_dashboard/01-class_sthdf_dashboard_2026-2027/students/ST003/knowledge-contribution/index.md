@@ -26,17 +26,17 @@ dao: "class_sthdf_dashboard"
 title: "knowledge contribution"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "ST003 Nazar Bohach – projekt PRJ711 HackLock"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Nazar Bohach"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Nazar Bohach"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 15:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +101,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "devNazarBohach/ST-003-NazarBohach"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/devNazarBohach/ST-003-NazarBohach"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -136,11 +136,44 @@ fm_reserved2: ""
 [🏠 Domov](../../../index.md) · [⬅️ Nahor](../)
 # ST003 — Knowledge Contribution
 
-Toto deliverable je v systéme reprezentované ako **KNIFE** — samostatný
-príspevok so štandardnou KNIFE štruktúrou (účel, princíp, aplikácia,
-detailný článok, tipy, hodnota).
+> Prevzaté z dokumentácie projektu: [github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/knowledge-contribution/index.md](https://github.com/devNazarBohach/ST-003-NazarBohach/blob/main/content/docs/sk/sthdf/ST-003-NazarBohach/students/knowledge-contribution/index.md).
 
-- [KC001](./KC001.md) — prvý príspevok
+Toto deliverable je v systéme reprezentované ako **KNIFE**. Celý článok je tu:
+**[K003001 – Timing side channel: measuring and fixing an early-exit PIN check](./KC001.md)**
 
-> Ak prispievaš viackrát počas semestra, pridaj `KC002.md`, `KC003.md`
-> atď. do tohto priečinka a odkaz sem doplň.
+- [KC001](./KC001.md) — K003001 Timing side channel: measuring and fixing an early-exit PIN check
+
+## 🔖 Názov a stručný popis
+- **Téma:** how a single early `return` in a PIN comparison leaks the PIN through response time, how to measure it, and how to fix it with a constant-time check.
+- **Prečo je dôležitá:** the same bug appears in passwords, API tokens and MAC checks; it is invisible in code review unless you know what to look for.
+
+## 🎯 Čo rieši (účel, cieľ)
+Makes an invisible class of security bug visible and measurable, so a student can see it, reproduce it and fix it.
+
+## 🧩 Ako to rieši (princíp)
+If the check time depends on how many leading characters are correct, an attacker can guess one character at a time: 4 × 10 tries instead of 10 000. Constant-time comparison plus a fixed total response time removes the dependency.
+
+## 🧪 Ako to použiť (aplikácia)
+A checklist for any secret comparison and a step-by-step lab with the HackLock emulator or board – see the KNIFE.
+
+## ⚡ Rýchly návod (Top)
+On the board (or the emulator) in the learning variant `attack.py recover` finds the PIN → press `B` (hardened) → the same attack fails. On the real ESP32 the PIN `1379` was recovered in 601 attempts (16 Nov 2026).
+
+## 📜 Detailný článok
+In the KNIFE [K003001](./KC001.md).
+
+## 💡 Tipy a poznámky
+Measure on the attacker's side; median, not mean; check the input length first; one switch between variants.
+
+## ✅ Hodnota / Zhrnutie
+A reusable, measured example of a timing side channel and its fix, tied to KNIFE K000103 (context) and K000106 (trusted measurements).
+
+## 🗂️ Taxonómia KNIFE
+- **Kategória:** IT Security / Embedded
+- **Typ:** tutorial, case study
+- **Tagy:** knife, security, side-channel, embedded, esp32, tutorial
+
+## 🌍 Referencie
+- P. Kocher, *Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems*, CRYPTO 1996
+- Python `hmac.compare_digest` documentation
+- HackLock team repository: [shot0071/brake-password](https://github.com/shot0071/brake-password)
