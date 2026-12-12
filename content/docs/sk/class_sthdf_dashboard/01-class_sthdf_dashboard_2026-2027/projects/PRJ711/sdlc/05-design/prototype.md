@@ -26,17 +26,19 @@ dao: "class_sthdf_dashboard"
 title: "prototype"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "PRJ711 HackLock – vzdelávací kódový zámok s ESP32, ktorý prezradí PIN cez čas odpovede"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viktor Hutsuliak"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viktor Hutsuliak"
+  - "Nazar Bohach"
+  - "Mykola Malesh"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -71,10 +73,10 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-09-17 11:24"
+modified: "2026-12-12 16:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "published"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -101,16 +103,16 @@ copyright: "© 2025 Roman Kazicka"
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
 
 # Repozitár pôvodu
-origin_repo: ""
+origin_repo: "shot0071/brake-password"
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/shot0071/brake-password"
 
 # Commit pôvodu
 origin_commit: ""
 
 # Branch pôvodu
-origin_branch: ""
+origin_branch: "main"
 
 # Systém pôvodu (CAA/KNIFE/STHDF…)
 origin_system: "CAA"
@@ -133,4 +135,18 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ711 / 05-design / prototype.md
+[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../)
+# Prototyp
+
+**Autori:** Viktor Hutsuliak (ST005) – dokumentácia, Nazar Bohach (ST003) – firmvér a bezpečnosť, Mykola Malesh (ST028) – výroba
+
+Prototyp má dve podoby: najprv zapojenie na doske s kontaktným poľom, potom krabička vytlačená vo FabLabe.
+
+![Zapojenie na doske s kontaktným poľom](../../img/04-Implementation/breadboard.jpg)
+
+| Časť | Kde |
+|---|---|
+| Zapojenie (piny ESP32, klávesnica, servo, LED) | [`docs/WIRING.md`](https://github.com/shot0071/brake-password/blob/main/docs/WIRING.md) |
+| Krabička (OpenSCAD, 3D tlač vo FabLabe) | [`hardware/enclosure`](https://github.com/shot0071/brake-password/tree/main/hardware/enclosure) |
+| Súčiastky a odhad ceny | [README – Hardware](https://github.com/shot0071/brake-password#hardware) |
+| Návrh obrazoviek dashboardu a 3D stránky | [Design](../03-solution-architecture/design.md) |
