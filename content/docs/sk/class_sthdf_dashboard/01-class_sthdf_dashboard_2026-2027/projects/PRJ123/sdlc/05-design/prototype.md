@@ -26,17 +26,18 @@ dao: "class_sthdf_dashboard"
 title: "prototype"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Blotly — prototype"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viliam Vachan"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viliam Vachan"
+  - "Tomáš Majerník"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -62,7 +63,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -74,7 +75,7 @@ created: "2026-09-17 11:24"
 modified: "2026-09-17 11:24"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -83,7 +84,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Viliam Vachan, Tomáš Majerník"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +96,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Viliam Vachan, Tomáš Majerník"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -104,7 +105,7 @@ copyright: "© 2025 Roman Kazicka"
 origin_repo: ""
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/Vilvac003/PRJ-123-Blotly"
 
 # Commit pôvodu
 origin_commit: ""
@@ -116,7 +117,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Viliam Vachan"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,4 +134,28 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ123 / 05-design / prototype.md
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
+
+# 🖼️ UI – display screens
+
+The user interface is one button, an OLED display and a two-colour status LED. Screens from the real prototype:
+
+[![Prototype screens](../../img/demo-strip.jpg)](../../img/blotly-demo.mp4)
+
+| State | Text on the display |
+|------|------------------|
+| Start | Sebum meter test / Insert CLEAN strip and press button |
+| Reference saved | Reference saved / 841 lx / Now insert a sample |
+| Result | 142.7 % / dark 78 lit 1278 |
+| Sensor error | BH1750 not found / Check SDA=6 SCL=7 / VCC=3V3, GND |
+
+All firmware messages:
+
+| Message on the display | Meaning |
+|----------------------|--------|
+| `BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND` | the sensor was not found at start-up, the firmware stops |
+| `Sensor error` | the sensor could not be read |
+| `Too dark – Is the white LED on?` | the reference is too dark (difference under 20 lx), check the white LED and the transistor |
+| `SATURATED – Too much light` | the sensor is overexposed, use a larger resistor (220 to 470 Ω) for the LED |
+
+![Sensor error](../../img/real-bh1750-not-found.jpg)

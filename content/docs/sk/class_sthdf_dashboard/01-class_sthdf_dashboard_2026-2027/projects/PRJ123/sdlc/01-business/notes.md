@@ -26,17 +26,18 @@ dao: "class_sthdf_dashboard"
 title: "notes"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Blotly — notes"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viliam Vachan"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viliam Vachan"
+  - "Tomáš Majerník"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -62,7 +63,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -74,7 +75,7 @@ created: "2026-09-17 11:24"
 modified: "2026-09-17 11:24"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -83,7 +84,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Viliam Vachan, Tomáš Majerník"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +96,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Viliam Vachan, Tomáš Majerník"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -104,7 +105,7 @@ copyright: "© 2025 Roman Kazicka"
 origin_repo: ""
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/Vilvac003/PRJ-123-Blotly"
 
 # Commit pôvodu
 origin_commit: ""
@@ -116,7 +117,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Viliam Vachan"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,4 +134,16 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ123 / 01-business / notes.md
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
+
+# 💡 Business notes
+
+**Problem:** we wash our hair out of habit and judge oiliness by eye; professional instruments are expensive.
+
+**Solution:** a low-cost meter that shows a number instead of a guess.
+
+**Target group:** everyday people, people with a sensitive scalp, hairdressers, makers and students.
+
+![Business diagram](../../img/ea-business.png)
+
+Prices and a comparison with other solutions are in the [presentation](../../presentation/slides.md).
