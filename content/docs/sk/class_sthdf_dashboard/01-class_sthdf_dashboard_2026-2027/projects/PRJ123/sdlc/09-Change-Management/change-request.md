@@ -23,11 +23,11 @@ guid: "3550f336-d675-58b9-93bd-5bc9b5718e81"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Žiadosti o zmenu"
+title: "change requests"
 sidebar_position: 31
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Žiadosti o zmenu"
+description: "Blotly — change requests"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,8 +135,8 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/09-Change-Management/change-request.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 🔄 Change Request
 
-Zmeny riešime v dvojčlennom tíme neformálne. Navrhované úpravy sú v [zozname vylepšení](../04-analysis/backlog.md).
+In a two-person team we handle changes informally. Proposed changes are in the [improvement log](../04-analysis/backlog.md).

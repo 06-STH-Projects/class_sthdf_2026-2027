@@ -23,11 +23,11 @@ guid: "68ed3a88-30d4-48b3-b76c-a55f79e1c17d"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Diagramy z Enterprise Architect"
+title: "design"
 sidebar_position: 9
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Diagramy z Enterprise Architect"
+description: "Blotly — design"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,62 +135,62 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/03-solution-architecture/design.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# 🧩 Diagramy z Enterprise Architect
+# 🧩 Diagrams from Enterprise Architect
 
-Všetky diagramy sú vytvorené v Enterprise Architect. Pri každom je jedna veta o tom, čo ukazuje.
+All diagrams were made in Enterprise Architect. Each one comes with a sentence about what it shows.
 
 ## 1. Business diagram (ArchiMate)
 
-Kto Blotly potrebuje a prečo: zainteresované strany, motivačné faktory, cieľ, požiadavky a business proces.
+Who needs Blotly and why: stakeholders, drivers, goal, requirements and the business process.
 
 ![Business diagram (ArchiMate)](../../img/ea-business.png)
 
 ## 2. Business class diagram (UML)
 
-Základné pojmy systému a ich vzťahy: používateľ, meranie, papierik, kazeta a zariadenie.
+The basic concepts of the system and their relations: user, measurement, paper, cassette and device.
 
 ![Business class diagram (UML)](../../img/ea-business-class.png)
 
-## 3. Digitálne dvojča (UML)
+## 3. Digital twin (UML)
 
-Virtuálna kópia zariadenia: 3D model, konfigurácia a namerané údaje.
+A virtual copy of the device: 3D model, configuration and measured data.
 
-![Digitálne dvojča (UML)](../../img/ea-digital-twin.png)
+![Digital twin (UML)](../../img/ea-digital-twin.png)
 
-## 4. Technologický diagram (ArchiMate)
+## 4. Technology diagram (ArchiMate)
 
-Technické súčasti a ich prepojenie: ESP32-C3, I²C zbernica, senzor, displej, LED, tlačidlo a skrinka.
+The technical parts and how they connect: ESP32-C3, I²C bus, sensor, display, LEDs, button and case.
 
-![Technologický diagram (ArchiMate)](../../img/ea-technology.png)
+![Technology diagram (ArchiMate)](../../img/ea-technology.png)
 
-## 5. Architektúra – komponenty (UML)
+## 5. Architecture – components (UML)
 
-Časti firmvéru a hardvéru, ktoré spolu komunikujú.
+The parts of the firmware and hardware that talk to each other.
 
-![Architektúra – komponenty (UML)](../../img/ea-architecture.png)
+![Architecture – components (UML)](../../img/ea-architecture.png)
 
-## 6. Aktivitný diagram (UML)
+## 6. Activity diagram (UML)
 
-Postup merania krok za krokom, od zapnutia po výsledok.
+The measurement procedure step by step, from switching on to the result.
 
-![Aktivitný diagram (UML)](../../img/ea-activity.png)
+![Activity diagram (UML)](../../img/ea-activity.png)
 
-## 7. Sekvenčný diagram (UML)
+## 7. Sequence diagram (UML)
 
-Kto s kým komunikuje počas jedného merania: tlačidlo, firmvér, LED, senzor a displej.
+Who talks to whom during one measurement: button, firmware, LED, sensor and display.
 
-![Sekvenčný diagram (UML)](../../img/ea-sequence.png)
+![Sequence diagram (UML)](../../img/ea-sequence.png)
 
-## 8. Stavový diagram (UML)
+## 8. State diagram (UML)
 
-V akých stavoch sa firmvér nachádza a čo ho medzi nimi prepína.
+Which states the firmware can be in and what switches between them.
 
-![Stavový diagram (UML)](../../img/ea-state.png)
+![State diagram (UML)](../../img/ea-state.png)
 
-## 9. Prípady použitia (UML)
+## 9. Use cases (UML)
 
-Čo môže používateľ s Blotly robiť.
+What the user can do with Blotly.
 
-![Prípady použitia (UML)](../../img/ea-usecase.png)
+![Use cases (UML)](../../img/ea-usecase.png)

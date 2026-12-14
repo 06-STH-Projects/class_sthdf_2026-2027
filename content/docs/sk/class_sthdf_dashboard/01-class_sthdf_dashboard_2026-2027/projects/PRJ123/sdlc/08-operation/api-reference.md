@@ -23,11 +23,11 @@ guid: "5015a360-2171-58d8-921f-ef39210620cb"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "API reference"
+title: "api reference"
 sidebar_position: 28
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — API reference"
+description: "Blotly — api reference"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,17 +135,17 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/08-operation/api-reference.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 🔌 API Reference
 
-Blotly nemá sieťové API. Jediným dátovým výstupom je sériový port (115200 baud), ktorým zariadenie posiela každé meranie ako riadok vo formáte CSV:
+Blotly has no network API. The only data output is the serial port (115200 baud), over which the device sends every measurement as a line in CSV format:
 
 `time_ms,type,dark_lx,lit_lx,net_lx,transmittance_pct`
 
-| Typ riadku | Význam |
+| Line type | Meaning |
 |------------|--------|
-| `ref` | referencia čistého papierika (100 %) |
-| `sample` | vzorka, posledný stĺpec je výsledok v % |
-| `sat` | senzor bol presvietený, výsledok sa nepočíta |
-| `dark` | príliš tmavá referencia, výsledok sa nepočíta |
+| `ref` | reference of the clean paper (100%) |
+| `sample` | sample, the last column is the result in % |
+| `sat` | the sensor was overexposed, no result is calculated |
+| `dark` | reference too dark, no result is calculated |

@@ -182,7 +182,7 @@ fm_reserved2: ""
 - [PRJ072 — Light Potion](./PRJ072/index.md)
 - [PRJ111 — Lantern](./PRJ111/index.md)
 - [PRJ112 — SmartVend](./PRJ112/index.md)
-- [PRJ123 — Analyzátor mastnoty vlasov](./PRJ123/index.md)
+- [PRJ123 — Blotly](./PRJ123/index.md)
 - [PRJ129 — Sea Your Turtle](./PRJ129/index.md)
 - [PRJ158 — Zasadackovy Infostojan](./PRJ158/index.md)
 - [PRJ228 — Gatekeeper](./PRJ228/index.md)

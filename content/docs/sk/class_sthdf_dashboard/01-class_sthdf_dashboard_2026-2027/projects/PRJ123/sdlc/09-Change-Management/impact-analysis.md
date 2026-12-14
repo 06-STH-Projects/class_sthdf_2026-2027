@@ -23,11 +23,11 @@ guid: "483ad5c9-5fa9-5512-921f-aa79d2db3cc4"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Analýza dopadov"
+title: "impact analysis"
 sidebar_position: 32
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Analýza dopadov"
+description: "Blotly — impact analysis"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,8 +135,8 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/09-Change-Management/impact-analysis.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 📐 Impact Analysis
 
-Najväčšia plánovaná zmena je osadenie prototypu do 3D skrinky. Vyžaduje úpravu 3D modelu pre senzor BH1750 a znova overiť svetlotesnosť a opakovateľnosť merania.
+The biggest planned change is fitting the prototype into the 3D case. It requires adapting the 3D model to the BH1750 sensor and verifying light-tightness and measurement repeatability again.

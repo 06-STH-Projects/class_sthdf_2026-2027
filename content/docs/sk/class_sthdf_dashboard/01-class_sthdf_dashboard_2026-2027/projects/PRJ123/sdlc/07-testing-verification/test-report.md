@@ -23,11 +23,11 @@ guid: "08bd0317-925c-4cbd-bbd5-427359fa6731"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Výsledky testov"
+title: "test report"
 sidebar_position: 22
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Výsledky testov"
+description: "Blotly — test report"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,30 +135,30 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/07-testing-verification/test-report.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 📊 Test Results
 
-## Ukážkové meranie (T1, T2)
+## Demonstration measurement (T1, T2)
 
-[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+[![Measurement demo](../../img/demo-strip.jpg)](../../img/blotly-demo.mp4)
 
-▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
+▶ [Video: the whole measurement (22 s)](../../img/blotly-demo.mp4) · [Video: start screen (3 s)](../../img/blotly-start.mp4)
 
-| Veličina | Hodnota v ukážke |
+| Quantity | Value in the demo |
 |----------|------------------|
-| Referencia čistého papierika | 841 lx |
-| Vzorka – dark (LED vypnutá) | 78 |
-| Vzorka – lit (LED zapnutá) | 1278 |
-| Výsledok (priepustnosť) | **142,7 %** (= 100 × (1278 − 78) / 841) |
+| Reference of the clean paper | 841 lx |
+| Sample – dark (LED off) | 78 |
+| Sample – lit (LED on) | 1278 |
+| Result (transmittance) | **142.7%** (= 100 × (1278 − 78) / 841) |
 
-Čistý papierik je referencia (100 %). Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
+The clean paper is the reference (100%). A higher result means the paper lets more light through, so it soaked up more sebum.
 
-## Diagnostika chýbajúceho senzora (T3)
+## Diagnosis of a missing sensor (T3)
 
-Pri odpojenom alebo zle zapojenom BH1750 firmvér vypíše výzvu na kontrolu zapojenia:
+With the BH1750 disconnected or wired incorrectly, the firmware asks you to check the wiring:
 
 ![BH1750 not found](../../img/real-bh1750-not-found.jpg)
 
-## Ďalšie testy
-Opakovateľnosť (T4), svetlotesnosť skrinky (T5) a rozlíšenie čistých a mastných vlasov (T6) sa vykonajú po osadení do skrinky. Výsledky sa doplnia sem.
+## Further tests
+Repeatability (T4), light-tightness of the case (T5) and telling clean from oily hair (T6) will be done after fitting into the case. The results will be added here.

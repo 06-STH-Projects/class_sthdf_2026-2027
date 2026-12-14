@@ -23,11 +23,11 @@ guid: "dd4111df-8536-4211-965d-ece57b63482f"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Prototyp a obrazovky"
+title: "prototype"
 sidebar_position: 14
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Prototyp a obrazovky"
+description: "Blotly — prototype"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,28 +135,28 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/05-design/prototype.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# 🖼️ UI – obrazovky displeja
+# 🖼️ UI – display screens
 
-Používateľské rozhranie tvorí jedno tlačidlo, OLED displej a dvojfarebná stavová LED. Obrazovky z reálneho prototypu:
+The user interface is one button, an OLED display and a two-colour status LED. Screens from the real prototype:
 
-[![Obrazovky prototypu](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+[![Prototype screens](../../img/demo-strip.jpg)](../../img/blotly-demo.mp4)
 
-| Stav | Text na displeji |
+| State | Text on the display |
 |------|------------------|
-| Úvod | Sebum meter test / Insert CLEAN strip and press button |
-| Referencia uložená | Reference saved / 841 lx / Now insert a sample |
-| Výsledok | 142.7 % / dark 78 lit 1278 |
-| Chyba senzora | BH1750 not found / Check SDA=6 SCL=7 / VCC=3V3, GND |
+| Start | Sebum meter test / Insert CLEAN strip and press button |
+| Reference saved | Reference saved / 841 lx / Now insert a sample |
+| Result | 142.7 % / dark 78 lit 1278 |
+| Sensor error | BH1750 not found / Check SDA=6 SCL=7 / VCC=3V3, GND |
 
-Všetky hlásenia firmvéru:
+All firmware messages:
 
-| Hlásenie na displeji | Význam |
+| Message on the display | Meaning |
 |----------------------|--------|
-| `BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND` | senzor sa pri štarte nenašiel, firmvér sa zastaví |
-| `Sensor error` | chyba čítania senzora |
-| `Too dark – Is the white LED on?` | referencia je príliš tmavá (rozdiel pod 20 lx), skontrolujte bielu LED a tranzistor |
-| `SATURATED – Too much light` | senzor je presvietený, použite väčší rezistor (220 až 470 Ω) k LED |
+| `BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND` | the sensor was not found at start-up, the firmware stops |
+| `Sensor error` | the sensor could not be read |
+| `Too dark – Is the white LED on?` | the reference is too dark (difference under 20 lx), check the white LED and the transistor |
+| `SATURATED – Too much light` | the sensor is overexposed, use a larger resistor (220 to 470 Ω) for the LED |
 
-![Chyba senzora](../../img/real-bh1750-not-found.jpg)
+![Sensor error](../../img/real-bh1750-not-found.jpg)

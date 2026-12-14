@@ -23,11 +23,11 @@ guid: "adb7363e-83e7-5f0f-b841-94a551bfd870"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Testovacie prípady"
+title: "test cases"
 sidebar_position: 20
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Testovacie prípady"
+description: "Blotly — test cases"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,15 +135,15 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/07-testing-verification/test-cases.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 🧪 Test Cases
 
-| ID | Test | Očakávanie | Stav |
+| ID | Test | Expected | Status |
 |----|------|------------|------|
-| T1 | Referencia čistého papierika | stabilná hodnota referencie | ✅ 841 lx |
-| T2 | Meranie vzorky | výsledok v % voči referencii | ✅ 142,7 % |
-| T3 | Diagnostika chýbajúceho senzora | firmvér ohlási chybu a zapojenie | ✅ „BH1750 not found“ |
-| T4 | Opakovanie merania (aspoň 5×) | malý rozptyl hodnôt | ⏳ plánované |
-| T5 | Svetlotesnosť (skrinka) | rovnaké hodnoty pri zhasnutej aj rozsvietenej miestnosti | ⏳ po osadení do skrinky |
-| T6 | Čisté vs. mastné vlasy | rozlíšiteľné hodnoty | ⏳ plánované |
+| T1 | Reference of a clean paper | a stable reference value | ✅ 841 lx |
+| T2 | Sample measurement | result in % of the reference | ✅ 142.7% |
+| T3 | Diagnosis of a missing sensor | the firmware reports the error and the wiring | ✅ "BH1750 not found" |
+| T4 | Repeated measurement (at least 5×) | small spread of values | ⏳ planned |
+| T5 | Light-tightness (case) | same values with the room light off and on | ⏳ after fitting into the case |
+| T6 | Clean vs. oily hair | distinguishable values | ⏳ planned |

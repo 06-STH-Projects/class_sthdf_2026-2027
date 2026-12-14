@@ -23,11 +23,11 @@ guid: "8ce8b75b-6fe3-405f-8220-e04c9be9581f"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Prezentácia"
+title: "slides"
 sidebar_position: 2
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Prezentácia"
+description: "Blotly — slides"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,330 +135,330 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../en/presentation/slides.md)
+[🏠 Home](../../../index.md) · [⬅️ Up](../index.md)
 
-# PRJ123 — Prezentácia
+# PRJ123 — Presentation
 
-## Blotly — domáci merač mastnoty vlasov
+## Blotly — a home meter of hair oiliness
 
-![Odber vzorky papierikom pri koreňoch vlasov](../img/titulka.jpg)
+![Taking a sample with blotting paper at the hair roots](../img/titulka.jpg)
 
-## Zdravé vlasy začínajú pri pokožke hlavy
+## Healthy hair starts at the scalp
 
-Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, iní zasa čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
+All hair is different. Some gets greasy by the second day, some lasts a whole week. So many of us wash it every day "just in case", while others wait too long. Your scalp knows best what it needs – we just have no way of finding out.
 
-**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu sa z vlasov a pokožky hlavy dostane na papierik. Podľa čísla si nastavíš rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú tvoje vlasy.
+**Blotly** is a small helper for hair care. With a simple measurement it shows how much sebum ends up on a paper strip from your hair and scalp. The number helps you set your routine: when to wash, which shampoo to try and how changes affect your hair.
 
-- **Poznaj svoje vlasy.** Číslo namiesto odhadu.
-- **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
-- **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
+- **Know your hair.** A number instead of a guess.
+- **Set your routine.** Watch how your hair reacts to a shampoo and to changes in care.
+- **Give it exactly what it needs.** No unnecessary washing and no unnecessary waiting.
 
-**Blotly — Umyť dnes? Zmeraj, nehádaj.**
+**Blotly — Wash today? Measure, don't guess.**
 
 | | |
 |---|---|
-| ![Blotly zostava](../img/blotly-assembled.png) | ![Prototyp](../img/real-breadboard-overview.jpg) |
+| ![Blotly assembly](../img/blotly-assembled.png) | ![Prototype](../img/real-breadboard-overview.jpg) |
 
 *Viliam Vachan (ST048), Tomáš Majerník (ST039)*
 
-**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu.
+**In short:** Blotly is a low-cost meter of hair oiliness. A blotting paper soaks up sebum from the hair, an LED shines through it and a light sensor measures how much light got through. More sebum means more light. The display shows the number. **The prototype works** – you can watch it in the video.
 
-My sme sa rozhodli zistiť, či sa dá mastnota vlasov zmerať lacno a doma. Výsledkom je malé zariadenie, ktoré namiesto odhadu ukáže číslo.
+We set out to find out whether hair oiliness can be measured cheaply at home. The result is a small device that shows a number instead of a guess.
 
-▶ [Video merania (22 s)](../video/blotly-demo.mp4)
+▶ [Measurement video (22 s)](../img/blotly-demo.mp4)
 
-## Problém: umývame podľa zvyku
+## The problem: we wash out of habit
 
-![Umývanie vlasov príliš často alebo príliš zriedka](../img/dve-krajnosti.jpg)
+![Washing hair too often or too rarely](../img/dve-krajnosti.jpg)
 
-Jeden správny počet umytí neexistuje, každé vlasy potrebujú niečo iné. Keď sa umýva zriedka, maz zostáva na pokožke dlhšie a môže ju dráždiť. Keď sa umýva častejšie, než treba, stojí to čas aj peniaze a ostrý šampón môže vysušovať. Blotly ti k rozhodnutiu dá číslo namiesto odhadu.
+There is no single correct number of washes – all hair needs something different. When you wash rarely, sebum stays on the scalp longer and can irritate it. When you wash more often than needed, it costs time and money, and a harsh shampoo can dry your skin. Blotly gives you a number instead of a guess.
 
-## Čo hovoria prieskumy a štúdie
+## What surveys and studies say
 
-| Zistenie | Zdroj |
+| Finding | Source |
 |----------|-------|
-| Ľudia umývajú vlasy veľmi rozdielne: z vyše 2 000 opýtaných žien 45 % 2 až 3-krát týždenne, 21 % každý druhý deň a len asi 1 z 10 denne. | [prieskum Philip Kingsley, 2025](https://www.saloninternational.co.za/post/how-often-do-women-wash-their-hair-every-week) |
-| Lupiny trápia približne polovicu dospelých. | [Borda a Wikramanayake, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/) |
-| Frekvencia umývania súvisí so stavom pokožky hlavy a so spokojnosťou s vlasmi. V skúmanej ázijskej populácii vyšlo častejšie umývanie lepšie ako raz týždenne. | [Punyani a kol., 2021](https://karger.com/sad/article/7/3/183/295193/) |
-| Trh so starostlivosťou o vlasy a pokožku hlavy má podľa odhadu do roku 2033 dosiahnuť asi 150 miliárd USD. | [Grand View Research](https://www.grandviewresearch.com/press-release/global-hair-care-market) |
+| Washing habits differ a lot: of more than 2,000 women asked, 45% washed 2–3 times a week, 21% every other day and only about 1 in 10 daily. | [Philip Kingsley survey, 2025](https://www.saloninternational.co.za/post/how-often-do-women-wash-their-hair-every-week) |
+| Dandruff affects roughly half of adults. | [Borda and Wikramanayake, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4852869/) |
+| Wash frequency is linked to scalp condition and satisfaction with hair. In the Asian population studied, washing more often did better than once a week. | [Punyani et al., 2021](https://karger.com/sad/article/7/3/183/295193/) |
+| The hair and scalp care market is estimated to reach about USD 150 billion by 2033. | [Grand View Research](https://www.grandviewresearch.com/press-release/global-hair-care-market) |
 
-Z toho nám vychádza: ľudia sa starajú o vlasy rôzne, na starostlivosť míňajú veľa peňazí a rozhodujú sa najmä podľa pocitu.
+Our conclusion: people care for their hair in very different ways, spend a lot of money on it and mostly decide by feel.
 
-## Na čo sa Blotly používa
+## What Blotly is used for
 
-- **Rozhodnúť, či už vlasy umyť.** Zmeraj ráno a podľa čísla zistíš, či môžeš s umytím ešte počkať.
-- **Nastaviť si vlastnú rutinu.** Meraj v pravidelných dňoch a uvidíš, ako rýchlo sa tvoje vlasy mastia.
-- **Porovnať šampóny a starostlivosť.** Po zmene šampónu alebo spôsobu umývania sleduj, či sa vlasy mastia pomalšie alebo rýchlejšie.
-- **Všímať si zmeny pokožky hlavy.** Ak sa čísla dlhodobo výrazne menia, môže to byť podnet porozprávať sa s odborníkom.
-- **Ukázať klientovi stav vlasov.** Kaderníctva a štúdiá majú lacnú pomôcku do rozhovoru s klientom.
-- **Učiť sa a stavať.** Kutilovia a študenti sa pri stavbe naučia, ako spolu fungujú senzor, mikrokontrolér a 3D tlač.
+- **Deciding whether to wash.** Measure in the morning and see from the number whether washing can wait.
+- **Finding your routine.** Measure on regular days and see how fast your hair gets oily.
+- **Comparing shampoos and care.** After changing shampoo or washing habits, watch whether your hair gets oily more slowly or faster.
+- **Noticing scalp changes.** If the numbers change a lot over a longer time, it may be a reason to talk to a specialist.
+- **Showing a client the state of their hair.** Hairdressers and salons get an inexpensive aid for consultations.
+- **Learning and building.** Makers and students learn how a sensor, a microcontroller and 3D printing work together.
 
-Hodnota na displeji je **relatívna**: porovnáva papierik so vzorkou s čistým papierikom, ktorý si zmeral predtým. Zatiaľ nie je kalibrovaná voči profesionálnemu prístroju, preto merania porovnávaj len medzi sebou.
+The value on the display is **relative**: it compares the sample strip with a clean strip you measured before. It is not yet calibrated against a professional instrument, so only compare your own measurements with each other.
 
-*Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
+*Blotly is an educational prototype and does not replace a doctor or a medical device.*
 
-## Pre koho je
+## Who it is for
 
-- **Bežní ľudia**, ktorí chcú vedieť, kedy vlasy naozaj umyť.
-- **Ľudia s citlivou alebo rýchlo sa mastiacou pokožkou**, ktorí skúšajú šampóny a chcú vidieť rozdiel.
-- **Kaderníctva a vlasové štúdiá** ako pomôcka pri poradenstve.
-- **Kutilovia, študenti a školy** ako stavebnica na učenie.
+- **Everyday people** who want to know when their hair really needs washing.
+- **People with a sensitive or quickly oiling scalp** who try shampoos and want to see the difference.
+- **Hairdressers and hair studios** as an aid for consultations.
+- **Makers, students and schools** as a learning kit.
 
-## Ako to funguje v skratke
+## How it works in short
 
-Blotly meria, koľko svetla prejde zmatňujúcim papierikom. Čistý papierik je takmer nepriehľadný, ale keď nasaje maz, stane sa priesvitným. Používanie je jednoduché:
+Blotly measures how much light passes through a blotting paper. A clean paper is almost opaque, but once it soaks up sebum it becomes translucent. Using it is simple:
 
-- Do zariadenia vložíme **čistý papierik** a stlačíme tlačidlo. Zariadenie si zapamätá základnú hodnotu (referenciu).
-- Papierikom odoberieme **vzorku z vlasov** alebo pokožky hlavy, vložíme ho a znova stlačíme tlačidlo.
-- Displej ukáže, koľko svetla prešlo oproti čistému papieriku, v **percentách**. Vyššie číslo znamená viac mazu.
-- Dlhým stlačením tlačidla referenciu zmažeme a môžeme začať odznova.
+- Put a **clean paper** into the device and press the button. The device remembers the baseline value (the reference).
+- Take a **sample from your hair** or scalp with a paper, insert it and press the button again.
+- The display shows how much light passed compared with the clean paper, in **percent**. A higher number means more sebum.
+- Hold the button to delete the reference and start over.
 
-![Princíp merania](../img/principle.svg)
+![Measurement principle](../img/principle.svg)
 
-## Aplikácia v mobile
+## The mobile app
 
-K zariadeniu patrí **hotová webová aplikácia**. S meračom sa spája cez **Bluetooth** a netreba nič inštalovať.
+The device comes with a **finished web app**. It connects to the meter over **Bluetooth** and nothing needs to be installed.
 
-![Aplikácia Sebum Meter: výsledok merania a graf podľa dní od umytia](../img/app.jpg)
+![Sebum Meter app: measurement result and chart by days since washing](../img/app.jpg)
 
-*Ukážka je z demo režimu, údaje sú simulované.*
+*Shown in demo mode; the data is simulated.*
 
-- **Vedie meraním v troch krokoch:** priložiť papierik k pokožke, počkať, kým sa odparí pot, a zmerať.
-- **Ukáže výsledok slovom:** suché, normálne alebo mastné.
-- **Pamätá si históriu:** kto meral, koľko dní po umytí a na ktorom mieste hlavy.
-- **Kreslí graf**, ako mastnota rastie s dňami od umytia, a údaje sa dajú stiahnuť do tabuľky (CSV).
+- **Guides the measurement in three steps:** press the paper on the scalp, wait for sweat to evaporate, then measure.
+- **Puts the result into words:** dry, normal or oily.
+- **Keeps a history:** who measured, how many days after washing and which spot on the head.
+- **Draws a chart** of how oiliness grows with days since washing, and the data can be downloaded as a table (CSV).
 
-Hodnoty v mikrogramoch (µg) a hranice medzi suchými, normálnymi a mastnými vlasmi sú zatiaľ **odhad**: kalibrácia je simulovaná z jedného nameraného bodu.
+Values in micrograms (µg) and the limits between dry, normal and oily hair are still an **estimate**: the calibration is simulated from a single measured point.
 
-## Komu a za koľko
+## Who would buy it and for how much
 
-| Riešenie | Orientačná cena | Poznámka |
+| Solution | Approximate price | Note |
 |----------|-----------------|----------|
-| [Profesionálny Sebumeter SM 815](https://www.courage-khazaka.com/en/scientific-products/occupational-health/occupational-health/151-sebumeter-e) | na vyžiadanie u predajcu | laboratórny prístroj |
-| Kamerový analyzátor pokožky hlavy | okolo 160 € | ukazuje obraz pokožky |
-| Lacné testery z internetových trhovísk | asi 15 až 50 € | väčšinou na pleť tváre, presnosť sa neuvádza |
-| **Blotly, súčiastky** | **približne 30 €** | náš prototyp |
+| [Professional Sebumeter SM 815](https://www.courage-khazaka.com/en/scientific-products/occupational-health/occupational-health/151-sebumeter-e) | on request from the vendor | laboratory instrument |
+| Camera scalp analyser | around €160 | shows an image of the skin |
+| Cheap testers from online marketplaces | about €15 to €50 | mostly for facial skin, accuracy not stated |
+| **Blotly, parts** | **about €30** | our prototype |
 
-Náš návrh, ako by sa Blotly mohlo predávať (nie je overený prieskumom trhu):
+Our proposal for selling Blotly (not verified by market research):
 
-- **Stavebnica** za 39 € pre kutilov a školy.
-- **Zložené zariadenie** za 59 € pre domácnosti.
-- **Balenie pre salón** za 89 € so zásobou papierikov.
-- Opakovaný predaj **náhradných papierikov**.
+- A **kit** for €39 for makers and schools.
+- An **assembled device** for €59 for households.
+- A **salon pack** for €89 with a supply of papers.
+- Repeat sales of **refill papers**.
 
-## Súčiastky
+## Parts
 
 | | | |
 |---|---|---|
-| ![ESP32-C3](../img/real-esp32-soldered.jpg) | ![Všetky súčiastky](../img/real-components.jpg) | ![3D diely](../img/blotly-exploded.png) |
-| ESP32-C3 SuperMini s prispájkovanými pinmi | Súčiastky z objednávky | 3D diely skrinky |
+| ![ESP32-C3](../img/real-esp32-soldered.jpg) | ![All parts](../img/real-components.jpg) | ![3D parts](../img/blotly-exploded.png) |
+| ESP32-C3 SuperMini with soldered pins | The parts we ordered | 3D parts of the case |
 
-- ESP32-C3 SuperMini: „mozog“ zariadenia
-- Senzor BH1750: meria, koľko svetla prešlo papierikom
-- Biela LED a tranzistor 2N2222: presvecujú papierik
-- OLED displej 0,96″ (LaskaKit): 5,25 €
-- Tlačidlo (0,08 €) a dvojfarebná stavová LED: ovládanie a hlásenie stavu
-- Sada rezistorov 2,90 €, breadboard 1,60 €, prepojovacie káble 2,20 €, tranzistory 2N2222 0,05 €/ks
-- Tlačná pružina do odberníka 1,08 € a zmatňujúce papieriky 2,40 €
-- Čierny filament na 3D tlač skrinky
+- ESP32-C3 SuperMini: the "brain" of the device
+- BH1750 sensor: measures how much light passed through the paper
+- White LED and 2N2222 transistor: shine through the paper
+- 0.96″ OLED display (LaskaKit): €5.25
+- Button (€0.08) and a two-colour status LED: control and status
+- Resistor set €2.90, breadboard €1.60, jumper wires €2.20, 2N2222 transistors €0.05 each
+- Compression spring for the sampler €1.08 and blotting papers €2.40
+- Black filament for 3D printing the case
 
-Orientačne vychádza zariadenie na približne **30 €**. Na meranie nepotrebujeme počítač, výsledok ukáže displej.
+The device comes to roughly **€30**. No computer is needed to measure; the display shows the result.
 
-## Použité technológie v skratke
+## Technologies in short
 
-- **ESP32-C3:** malý mikrokontrolér (počítač na čipe), ktorý spúšťa náš program, číta tlačidlo a ovláda LED a displej.
-- **Senzor BH1750:** meria osvetlenie v luxoch (lx). My ním meriame, koľko svetla prešlo papierikom.
-- **I²C:** komunikácia cez dva vodiče (SDA a SCL), na ktoré sa dá pripojiť viac zariadení naraz. Používa ju senzor aj displej.
-- **Tranzistor 2N2222:** elektronický spínač. Cez neho ESP32 zapína a vypína bielu LED, ktorá tak svieti zo 5 V stabilne a dosť jasne.
-- **OLED displej:** malý displej, na ktorom vidno hlásenia a výsledok.
-- **3D tlač (PLA alebo PETG):** z plastu vytlačíme skrinku, kazetu a odberník.
+- **ESP32-C3:** a small microcontroller (a computer on a chip) that runs our program, reads the button and controls the LEDs and display.
+- **BH1750 sensor:** measures illuminance in lux (lx). We use it to measure how much light passed through the paper.
+- **I²C:** communication over two wires (SDA and SCL) that several devices can share. Both the sensor and the display use it.
+- **2N2222 transistor:** an electronic switch. Through it the ESP32 turns the white LED on and off, so the LED shines steadily and brightly enough from 5 V.
+- **OLED display:** a small display showing messages and the result.
+- **3D printing (PLA or PETG):** we print the case, the cassette and the sampler from plastic.
 
-## Analýza a úvodný návrh
+## Analysis and initial design
 
-Na začiatku sme porovnali tri spôsoby, ako mastnotu zmerať:
+At the start we compared three ways of measuring oiliness:
 
-| Princíp | Náročnosť | Presnosť | Spotrebný materiál |
+| Principle | Difficulty | Accuracy | Consumables |
 |---------|-----------|----------|--------------------|
-| **Optický** (papierik + LED + senzor) | stredná | vysoká, najspoľahlivejší na tuk | áno (papieriky) |
-| Kapacitný (elektródy na pokožke) | nízka | nízka až stredná, ruší ho pot | nie |
-| Kamerový (mikroskop a softvér) | vysoká | stredná | nie |
+| **Optical** (paper + LED + sensor) | medium | high, the most reliable for fat | yes (papers) |
+| Capacitive (electrodes on the skin) | low | low to medium, disturbed by sweat | no |
+| Camera (microscope and software) | high | medium | no |
 
-Vybrali sme **optický princíp**, lebo používa rovnaký nápad ako profesionálne prístroje a vieme ho postaviť lacno.
+We chose the **optical principle** because it uses the same idea as professional instruments and we can build it cheaply.
 
-Zapájali sme postupne, aby sme vedeli, kde je prípadná chyba. Najprv sme rozbehli len ESP32 a displej, potom sme pridali senzor:
+We wired it step by step so that we knew where a fault was. First we got only the ESP32 and the display running, then we added the sensor:
 
 | | |
 |---|---|
-| ![Prvý test](../img/wiring-first-test.jpg) | ![Druhý test](../img/wiring-second-test.jpg) |
-| Prvý test: ESP32 a displej | Druhý test: pribudol senzor BH1750 |
+| ![First test](../img/wiring-first-test.jpg) | ![Second test](../img/wiring-second-test.jpg) |
+| First test: ESP32 and display | Second test: the BH1750 sensor added |
 
-Pri jednom z testov firmvér ohlásil, že nenašiel senzor („BH1750 not found“) a vypísal, čo treba skontrolovať. Takto vyzerá chyba na displeji:
+In one of the tests the firmware reported that it could not find the sensor ("BH1750 not found") and listed what to check. This is what the error looks like on the display:
 
-![Chyba senzora](../img/real-bh1750-not-found.jpg)
+![Sensor error](../img/real-bh1750-not-found.jpg)
 
-## Návrh
+## Design
 
-Ako sme zariadenie navrhli, ukazuje niekoľko diagramov. Zložitejšie diagramy (sekvenčný, stavový a prípady použitia) sú v časti [SDLC](../sdlc/03-solution-architecture/design.md).
+Several diagrams show how we designed the device. The more complex ones (sequence, state and use case) are in the [SDLC](../sdlc/03-solution-architecture/design.md) section.
 
-### Motivácia a business diagram
+### Motivation and business diagram
 
-Nápad vznikol z jednoduchej otázky: prečo sú prístroje na meranie mastnoty také drahé a prečo si ich nemôžeme postaviť sami? Zistili sme, že princíp je jednoduchý a súčiastky lacné.
+The idea started with a simple question: why are oiliness meters so expensive and why can't we build one ourselves? We found that the principle is simple and the parts are cheap.
 
 ![Business diagram](../img/ea-business.png)
 
 ![Business class diagram](../img/ea-business-class.png)
 
-Cieľová skupina: bežní ľudia, ktorí chcú vedieť, kedy umyť vlasy, ľudia s citlivou pokožkou hlavy, kaderníctva a kutilovia.
+Target group: everyday people who want to know when to wash their hair, people with a sensitive scalp, hairdressers and makers.
 
-### Digitálne dvojča
+### Digital twin
 
-Digitálne dvojča je virtuálna kópia zariadenia. Tvoria ju 3D model, jeho rozmery a namerané údaje. Podľa 3D modelu sa vyrába skutočná skrinka.
+A digital twin is a virtual copy of the device. It consists of the 3D model, its dimensions and the measured data. The real case is manufactured from the 3D model.
 
-![Digitálne dvojča](../img/ea-digital-twin.png)
+![Digital twin](../img/ea-digital-twin.png)
 
-### Technologický diagram
+### Technology diagram
 
-Diagram ukazuje, ako spolu súvisia súčasti. ESP32-C3 komunikuje so senzorom a displejom cez zbernicu I²C, bielu LED a tlačidlo ovláda cez svoje piny (GPIO) a napája sa cez USB-C.
+The diagram shows how the parts relate. The ESP32-C3 talks to the sensor and the display over the I²C bus, controls the white LED and the button through its pins (GPIO) and is powered over USB-C.
 
-![Technologický diagram](../img/ea-technology.png)
+![Technology diagram](../img/ea-technology.png)
 
-### Architektúra
+### Architecture
 
-Elektronika je zapojená na breadboarde. Senzor a displej zdieľajú dva vodiče (SDA a SCL), bielu LED spína tranzistor, aby svietila stabilne.
+The electronics are wired on a breadboard. The sensor and the display share two wires (SDA and SCL); a transistor switches the white LED so that it shines steadily.
 
-![Zjednodušená architektúra](../img/architecture.svg)
+![Simplified architecture](../img/architecture.svg)
 
-![Zapojenie na breadboarde](../img/wiring-breadboard-layout.jpg)
+![Breadboard wiring](../img/wiring-breadboard-layout.jpg)
 
-| Funkcia | Pin ESP32-C3 |
+| Function | ESP32-C3 pin |
 |---------|--------------|
 | I²C SDA (BH1750, OLED) | GPIO6 |
 | I²C SCL (BH1750, OLED) | GPIO7 |
-| Biela LED (cez 2N2222) | GPIO4 |
-| Stavová LED – červená | GPIO3 |
-| Stavová LED – zelená | GPIO0 |
-| Tlačidlo | GPIO1 |
+| White LED (via 2N2222) | GPIO4 |
+| Status LED – red | GPIO3 |
+| Status LED – green | GPIO0 |
+| Button | GPIO1 |
 
-OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
+The OLED and the BH1750 are powered from 3.3 V. The 5 V pin goes only through a 100 Ω resistor to the white LED (switched by the 2N2222 transistor). The two-colour status LED has a 330 Ω resistor for each colour.
 
-Program v ESP32-C3 sme napísali v prostredí Arduino a používa dve hotové knižnice: jednu na čítanie senzora BH1750 a jednu na kreslenie na displej (U8g2). Vedie používateľa pomocou displeja a jedného tlačidla:
+We wrote the ESP32-C3 program in the Arduino environment. It uses two ready-made libraries: one for reading the BH1750 sensor and one for drawing on the display (U8g2). It guides the user with the display and a single button:
 
-- **Prvé stlačenie** zmeria čistý papierik (referencia).
-- **Každé ďalšie stlačenie** zmeria vzorku a ukáže výsledok v % voči čistému papieriku.
-- **Dlhé stlačenie** referenciu zmaže.
-- Pri každom meraní program päťkrát odčíta svetlo pri zhasnutej LED a päťkrát pri svietiacej a použije rozdiel. Odčítanie je tak stabilnejšie a okolité svetlo ho ovplyvňuje menej.
-- Program upozorní, keď je niečo zle:
+- **The first press** measures the clean paper (the reference).
+- **Every further press** measures a sample and shows the result in % of the clean paper.
+- **A long press** deletes the reference.
+- In each measurement the program reads the light five times with the LED off and five times with it on and uses the difference. The reading is steadier and ambient light affects it less.
+- The program warns when something is wrong:
 
-| Hlásenie na displeji | Význam |
+| Message on the display | Meaning |
 |----------------------|--------|
-| `BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND` | senzor sa pri štarte nenašiel, firmvér sa zastaví |
-| `Sensor error` | chyba čítania senzora |
-| `Too dark – Is the white LED on?` | referencia je príliš tmavá (rozdiel pod 20 lx), skontrolujte bielu LED a tranzistor |
-| `SATURATED – Too much light` | senzor je presvietený, použite väčší rezistor (220 až 470 Ω) k LED |
+| `BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND` | the sensor was not found at start-up, the firmware stops |
+| `Sensor error` | the sensor could not be read |
+| `Too dark – Is the white LED on?` | the reference is too dark (difference under 20 lx), check the white LED and the transistor |
+| `SATURATED – Too much light` | the sensor is overexposed, use a larger resistor (220 to 470 Ω) for the LED |
 
-Komponenty firmvéru a hardvéru ukazuje tento diagram:
+This diagram shows the firmware and hardware components:
 
-![Architektúra – komponenty](../img/ea-architecture.png)
+![Architecture – components](../img/ea-architecture.png)
 
-### Konštrukcia
+### Construction
 
-Skrinku, kazetu a odberník vzorky sme navrhli na 3D tlač. Tlačí sa z čierneho PLA alebo PETG, aby do senzora nešlo cudzie svetlo.
+We designed the case, the cassette and the sampler for 3D printing. They are printed in black PLA or PETG so that no stray light reaches the sensor.
 
 | | |
 |---|---|
-| ![Zostavený model](../img/blotly-assembled.png) | ![Rozložený model](../img/blotly-exploded.png) |
-| Zostavený model | Rozložené diely |
+| ![Assembled model](../img/blotly-assembled.png) | ![Exploded model](../img/blotly-exploded.png) |
+| Assembled model | Exploded parts |
 
-| Diel | Účel |
+| Part | Purpose |
 |------|------|
-| Skrinka (95×60×34 mm) | optický tunel, otvory pre displej, tlačidlo a USB-C |
-| Spodné veko | uzatvára skrinku štyrmi skrutkami |
-| Kazeta | nosič papierika s oknom 12×12 mm |
-| Odberník s pružinou | pritlačí kazetu vždy rovnakou silou |
+| Case (95×60×34 mm) | optical tunnel, openings for the display, button and USB-C |
+| Bottom lid | closes the case with four screws |
+| Cassette | paper carrier with a 12×12 mm window |
+| Sampler with spring | presses the cassette with the same force every time |
 
-![Diely](../img/explode-annotated.png)
+![Parts](../img/explode-annotated.png)
 
-## Verzovanie a workflow
+## Versioning and workflow
 
-Pracovali sme s verzovacím nástrojom Git. Dokumentáciu sme písali v Markdowne a zobrazujeme ju cez Docusaurus. Diagramy sme kreslili v Enterprise Architect.
+We used the Git version control system. We wrote the documentation in Markdown and display it with Docusaurus. We drew the diagrams in Enterprise Architect.
 
 ### LemonTree
 
-Model diagramov je jeden súbor Enterprise Architect (`.qea`). Git s takýmto súborom nevie sám zlúčiť zmeny dvoch ľudí, takže pri úprave naraz by jedna verzia prepísala druhú. Preto sme vyskúšali nástroj **LemonTree** od firmy LieberLieber, ktorý porovnáva a zlučuje modely Enterprise Architect.
+The diagram model is a single Enterprise Architect file (`.qea`). Git cannot merge two people's changes to such a file on its own, so parallel edits would overwrite one version with the other. That is why we tried **LemonTree** by LieberLieber, which compares and merges Enterprise Architect models.
 
-**Ako sme ho otestovali:** z nášho modelu sme spravili tri kópie: základ a dve upravené verzie. V prvej sme premenovali triedu „Zariadenie Blotly“ a pridali atribút, v druhej sme premenovali „Používateľ“ a pridali novú triedu „Senzor BH1750“. LemonTree v režime *3-way merge* našiel všetky štyri zmeny bez konfliktu a zlúčil ich do nového modelu.
+**How we tested it:** we made three copies of our model: a base and two edited versions. In the first we renamed the class "Blotly device" and added an attribute, in the second we renamed "User" and added a new class "BH1750 sensor". In *3-way merge* mode LemonTree found all four changes without a conflict and merged them into a new model.
 
-![Zlučovanie modelu v LemonTree](../img/lemontree-merge.png)
+![Merging the model in LemonTree](../img/lemontree-merge.png)
 
-**Čo to znamená pre nás:** obaja môžeme upravovať diagramy a zmeny potom zlúčiť. Test sme robili na kópiách, v reálnej práci sme ho zatiaľ nepoužili. Používame 30-dňovú skúšobnú licenciu. Po jej skončení zostáva model bežným súborom `.qea`, ktorý sa dá otvoriť v Enterprise Architect, a diagramy máme aj ako obrázky.
+**What it means for us:** we can both edit the diagrams and merge the changes afterwards. We tested on copies and have not used it in real work yet. We use a 30-day trial licence. After it ends the model stays an ordinary `.qea` file that opens in Enterprise Architect, and we also keep the diagrams as images.
 
-## Používateľská príručka
+## User manual
 
-![Postup používania](../img/workflow.svg)
+![How to use it](../img/workflow.svg)
 
-1. Zapni zariadenie. Displej ukáže „Insert CLEAN strip and press button“ a stavová LED svieti na červeno.
-2. Vlož čistý papierik a stlač tlačidlo. Zariadenie zmeria referenciu a ukáže ju na displeji (u nás 841 lx). LED sa rozsvieti na zeleno.
-3. Odober vzorku: papierik pritlač odberníkom na vlasy alebo pokožku hlavy.
-4. Vlož papierik so vzorkou a stlač tlačidlo. Displej ukáže výsledok v %.
-   - Každé ďalšie stlačenie je ďalšia vzorka.
-   - Podržaním tlačidla (asi 1,5 s) referenciu zmažeš.
-   - Ak svieti oranžová LED a displej hlási „SATURATED“, senzor je presvietený.
+1. Switch the device on. The display shows "Insert CLEAN strip and press button" and the status LED is red.
+2. Insert a clean paper and press the button. The device measures the reference and shows it on the display (841 lx in our case). The LED turns green.
+3. Take a sample: press the paper onto your hair or scalp with the sampler.
+4. Insert the sample paper and press the button. The display shows the result in %.
+   - Every further press is another sample.
+   - Holding the button (about 1.5 s) deletes the reference.
+   - If the LED is orange and the display says "SATURATED", the sensor is overexposed.
 
-Postup merania ako aktivitný diagram:
+The measurement procedure as an activity diagram:
 
-![Aktivitný diagram](../img/ea-activity.png)
+![Activity diagram](../img/ea-activity.png)
 
-Ako vyzerá meranie v skutočnosti:
+What a real measurement looks like:
 
-[![Ukážka merania](../img/demo-strip.jpg)](../video/blotly-demo.mp4)
+[![Measurement demo](../img/demo-strip.jpg)](../img/blotly-demo.mp4)
 
-▶ [Video: celý postup merania (22 s)](../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../video/blotly-start.mp4)
+▶ [Video: the whole measurement (22 s)](../img/blotly-demo.mp4) · [Video: start screen (3 s)](../img/blotly-start.mp4)
 
-| Veličina | Hodnota v ukážke |
+| Quantity | Value in the demo |
 |----------|------------------|
-| Referencia čistého papierika | 841 lx |
-| Vzorka – dark (LED vypnutá) | 78 |
-| Vzorka – lit (LED zapnutá) | 1278 |
-| Výsledok (priepustnosť) | **142,7 %** (= 100 × (1278 − 78) / 841) |
+| Reference of the clean paper | 841 lx |
+| Sample – dark (LED off) | 78 |
+| Sample – lit (LED on) | 1278 |
+| Result (transmittance) | **142.7%** (= 100 × (1278 − 78) / 841) |
 
-Čistý papierik je referencia (100 %). Vyšší výsledok znamená, že papierik prepúšťa viac svetla, teda nasiakol viac mazu.
+The clean paper is the reference (100%). A higher result means the paper lets more light through, so it soaked up more sebum.
 
-## Finálny prototyp
+## Final prototype
 
 | | |
 |---|---|
-| ![Prototyp](../img/real-breadboard-overview.jpg) | ![Detail zapojenia](../img/real-breadboard-detail.jpg) |
+| ![Prototype](../img/real-breadboard-overview.jpg) | ![Wiring detail](../img/real-breadboard-detail.jpg) |
 
-Prototyp zatiaľ beží na breadboarde, bez 3D skrinky.
+The prototype still runs on a breadboard, without the 3D case.
 
-## Testovanie so vzorkami
+## Testing with samples
 
 | | | |
 |---|---|---|
-| ![Argánový olej a technický acetón](../img/test-pomocky.jpg) | ![Uloženie referencie v tme](../img/test-referencia.jpg) | ![Zmatňujúci papierik a výsledok na displeji](../img/test-papierik.jpg) |
-| Pomôcky na skúšobné vzorky: argánový olej a technický acetón | Uložená referencia čistého papierika (26 115 lx) | Zmatňujúci papierik a výsledok vzorky na displeji |
+| ![Argan oil and technical acetone](../img/test-pomocky.jpg) | ![Storing the reference in the dark](../img/test-referencia.jpg) | ![Blotting paper and result on the display](../img/test-papierik.jpg) |
+| Supplies for test samples: argan oil and technical acetone | Stored reference of a clean paper (26,115 lx) | Blotting paper and the sample result on the display |
 
-## V čom je Blotly iný
+## How Blotly differs
 
-| | Profesionálny prístroj | Lacný tester | Blotly |
+| | Professional instrument | Cheap tester | Blotly |
 |---|---|---|---|
-| Cena | vysoká | nízka | nízka (súčiastky asi 30 €) |
-| Vzorka z pokožky hlavy a vlasov | áno | väčšinou určený na tvár | áno, papierikom |
-| Princíp merania je opísaný | áno | väčšinou nie | áno, celý |
-| Dá sa opraviť a upraviť | obmedzene | nie | áno |
-| Kalibrované hodnoty | áno | neznáme | zatiaľ nie |
+| Price | high | low | low (parts about €30) |
+| Sample from scalp and hair | yes | mostly made for the face | yes, with a paper |
+| Measurement principle described | yes | mostly not | yes, completely |
+| Can be repaired and modified | to a limited extent | no | yes |
+| Calibrated values | yes | unknown | not yet |
 
-## Závery a budúci vývoj
+## Conclusions and future work
 
-Blotly je zatiaľ prototyp, ale funguje. Čo by sme chceli ešte urobiť:
+Blotly is still a prototype, but it works. What we would like to do next:
 
-- **Skrinka:** vytlačiť a osadiť zariadenie do skrinky, aby bolo svetlotesné a prenosné.
-- **Opakovateľnosť:** urobiť viac meraní a skontrolovať, či dáva zariadenie rovnaké hodnoty.
-- **Porovnanie s referenčným prístrojom:** zistiť, ako dobre naše percentá zodpovedajú profesionálnemu sebumetru.
-- **Úrovne mastnoty:** predbežné hranice pre suché, normálne a mastné vlasy overiť na viacerých ľuďoch.
-- **Aplikácia:** je hotová, ďalej ju chceme doplniť o presnejšiu kalibráciu.
-- **Rôzne vlasy a papieriky:** otestovať ďalšie typy vlasov a papierikov.
+- **Case:** print it and fit the device into it so that it is light-tight and portable.
+- **Repeatability:** take more measurements and check that the device gives the same values.
+- **Comparison with a reference instrument:** find out how well our percentages match a professional sebumeter.
+- **Oiliness levels:** verify the preliminary limits for dry, normal and oily hair on more people.
+- **App:** it is finished; next we want to add a more accurate calibration.
+- **Different hair and papers:** test more hair types and papers.
 
-![Plagát Blotly](../img/poster-preview.png)
+![Blotly poster](../img/poster-preview.png)
 
-[Stiahnuť plagát (PDF)](../files/blotly-poster.pdf)
+[Download the poster (PDF)](../img/blotly-poster.pdf)

@@ -23,11 +23,11 @@ guid: "2e57f1c5-e8fb-594d-ab27-2c3169ca81c0"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "02 Architektúra a zapojenie"
+title: "02 top level architecture"
 sidebar_position: 7
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 02 Architektúra a zapojenie"
+description: "Blotly — 02 top level architecture"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,45 +135,45 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/02-top-level-architecture/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 02 Top-level architecture
 
-![Architektúra](../../img/architecture.svg)
+![Architecture](../../img/architecture.svg)
 
-## Komponenty
+## Components
 
-![Komponenty](../../img/ea-architecture.png)
+![Components](../../img/ea-architecture.png)
 
-## Sekvencia jedného merania
+## Sequence of one measurement
 
-![Sekvenčný diagram](../../img/ea-sequence.png)
+![Sequence diagram](../../img/ea-sequence.png)
 
-## Stavy firmvéru
+## Firmware states
 
-![Stavový diagram](../../img/ea-state.png)
+![State diagram](../../img/ea-state.png)
 
-## Zapojenie bielej LED
+## Wiring of the white LED
 
-![Spínanie LED](../../img/led-driver.svg)
+![LED switching](../../img/led-driver.svg)
 
-Svetelný senzor a OLED zdieľajú rovnakú I²C zbernicu (SDA/SCL).
+The light sensor and the OLED share the same I²C bus (SDA/SCL).
 
-## Zapojenie pinov a breadboard
+## Pin wiring and breadboard
 
-| Funkcia | Pin ESP32-C3 |
+| Function | ESP32-C3 pin |
 |---------|--------------|
 | I²C SDA (BH1750, OLED) | GPIO6 |
 | I²C SCL (BH1750, OLED) | GPIO7 |
-| Biela LED (cez 2N2222) | GPIO4 |
-| Stavová LED – červená | GPIO3 |
-| Stavová LED – zelená | GPIO0 |
-| Tlačidlo | GPIO1 |
+| White LED (via 2N2222) | GPIO4 |
+| Status LED – red | GPIO3 |
+| Status LED – green | GPIO0 |
+| Button | GPIO1 |
 
-OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
+The OLED and the BH1750 are powered from 3.3 V. The 5 V pin goes only through a 100 Ω resistor to the white LED (switched by the 2N2222 transistor). The two-colour status LED has a 330 Ω resistor for each colour.
 
-![Úplné zapojenie](../../img/wiring-breadboard-layout.jpg)
+![Complete wiring](../../img/wiring-breadboard-layout.jpg)
 
-![Prvý test](../../img/wiring-first-test.jpg)
+![First test](../../img/wiring-first-test.jpg)
 
-![Druhý test](../../img/wiring-second-test.jpg)
+![Second test](../../img/wiring-second-test.jpg)

@@ -23,11 +23,11 @@ guid: "4b016007-571d-4591-8a0d-7836d908c4dd"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Odkazy na zdrojové súbory"
+title: "code links"
 sidebar_position: 42
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Odkazy na zdrojové súbory"
+description: "Blotly — code links"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,10 +135,10 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/06-implementation/code-links.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# 🔗 Odkazy na zdrojové súbory
+# 🔗 Links to source files
 
-Firmvér, 3D modely, model Enterprise Architect a dokumentácia sú v repozitári projektu:
+The firmware, 3D models, Enterprise Architect model and documentation are in the project repository:
 
 - [github.com/Vilvac003/PRJ-123-Blotly](https://github.com/Vilvac003/PRJ-123-Blotly)

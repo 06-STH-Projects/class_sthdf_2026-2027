@@ -23,11 +23,11 @@ guid: "c2f78d44-48f9-565d-8cd3-33da89cf8958"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Použité technológie"
+title: "technologies used"
 sidebar_position: 18
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Použité technológie"
+description: "Blotly — technologies used"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,14 +135,14 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/06-implementation/used-technologies.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 🧰 Used Technologies
 
-- **Hardvér:** ESP32-C3 SuperMini, svetelný senzor BH1750 (I²C), biela LED, dvojfarebná stavová LED, OLED 0,96″ (I²C), tranzistor 2N2222
-- **Firmvér:** Arduino pre ESP32-C3 s knižnicami BH1750 (Christopher Laws) a U8g2 (olikraus)
-- **3D modelovanie a tlač:** parametrický model, FDM tlač z PLA alebo PETG, vrstva 0,2 mm
-- **Diagramy:** Enterprise Architect (ArchiMate, UML)
-- **Zlučovanie modelov:** LemonTree (porovnanie a zlúčenie verzií modelu Enterprise Architect)
-- **Dokumentácia:** Markdown, Docusaurus
-- **Verzovanie:** Git
+- **Hardware:** ESP32-C3 SuperMini, BH1750 light sensor (I²C), white LED, two-colour status LED, 0.96″ OLED (I²C), 2N2222 transistor
+- **Firmware:** Arduino for ESP32-C3 with the BH1750 (Christopher Laws) and U8g2 (olikraus) libraries
+- **3D modelling and printing:** parametric model, FDM printing from PLA or PETG, 0.2 mm layers
+- **Diagrams:** Enterprise Architect (ArchiMate, UML)
+- **Model merging:** LemonTree (comparing and merging versions of an Enterprise Architect model)
+- **Documentation:** Markdown, Docusaurus
+- **Version control:** Git

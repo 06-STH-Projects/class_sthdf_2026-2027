@@ -23,11 +23,11 @@ guid: "b8e5524f-0b39-5378-9b11-d403ecb53ce6"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Záznam zmien"
+title: "change log"
 sidebar_position: 30
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Záznam zmien"
+description: "Blotly — change log"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,16 +135,16 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/09-Change-Management/change-log.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 📝 Change Log
 
-| Dátum | Zmena |
+| Date | Change |
 |-------|-------|
-| 2026-09-20 | Prieskum princípov, výber optického merania |
-| 2026-09-28 | Prvá verzia 3D modelu (STL, GLB) |
-| 2026-10 | Výber súčiastok a dodávateľov |
-| 2026-11-02 | Založený repozitár, dokumentácia, plagát Blotly |
-| 2026-11-09 | Zapojenie elektroniky na breadboarde, fotky a schémy |
-| 2026-11-16 | Funkčný prototyp s firmvérom, ukážkové meranie (video), diagramy upravené podľa skutočného správania, nový plagát |
-| 2026-12-13 | Hotová mobilná webová aplikácia (Bluetooth, história a graf), fotky z testovania |
+| 2026-09-20 | Research of principles, choice of optical measurement |
+| 2026-09-28 | First version of the 3D model (STL, GLB) |
+| 2026-10 | Selection of parts and suppliers |
+| 2026-11-02 | Repository set up, documentation, Blotly poster |
+| 2026-11-09 | Electronics wired on a breadboard, photos and schematics |
+| 2026-11-16 | Working prototype with firmware, demonstration measurement (video), diagrams adjusted to real behaviour, new poster |
+| 2026-12-13 | Finished mobile web app (Bluetooth, history and chart), photos from testing |

@@ -23,11 +23,11 @@ guid: "db5340ec-b50a-575c-8845-c00f189c23c5"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Údržba"
+title: "maintenance"
 sidebar_position: 26
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Údržba"
+description: "Blotly — maintenance"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,8 +135,8 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/08-operation/maintenance.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# Údržba
+# Maintenance
 
-Plán údržby a vylepšení je v [zozname vylepšení](../04-analysis/backlog.md).
+The maintenance and improvement plan is in the [improvement log](../04-analysis/backlog.md).

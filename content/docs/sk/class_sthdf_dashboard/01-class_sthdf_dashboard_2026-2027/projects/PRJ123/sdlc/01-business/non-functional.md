@@ -23,11 +23,11 @@ guid: "fa17c555-ce23-5083-b7e6-61de4c27b272"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Nefunkčné požiadavky"
+title: "non-functional requirements"
 sidebar_position: 6
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Nefunkčné požiadavky"
+description: "Blotly — non-functional requirements"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,16 +135,16 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/01-business/non-functional.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # ⚙️ Non-functional Requirements
 
-- **Cena:** diely orientačne do ~30 €.
-- **Dostupnosť:** súčiastky z bežných e-shopov (Techfun, LaskaKit, Ložiská ELM).
-- **Výroba:** skrinka sa dá vytlačiť na bežnej FDM tlačiarni z PLA alebo PETG.
-- **Svetlotesnosť:** okolité svetlo nesmie skresľovať meranie.
-- **Opakovateľnosť:** konštantný tlak odberníka a stabilný prúd LED.
-- **Napájanie:** USB-C.
-- **Otvorenosť:** návod, 3D model a zdrojové súbory sú otvorené a dostupné každému.
-- **Bezpečnosť:** s pokožkou prichádza do styku len papierik, nie elektronika.
-- **Obmedzenie:** nejde o zdravotnícky prístroj a nenahrádza klinické meranie.
+- **Price:** parts up to about €30.
+- **Availability:** parts from common online shops (Techfun, LaskaKit, Ložiská ELM).
+- **Manufacturing:** the case can be printed on an ordinary FDM printer from PLA or PETG.
+- **Light-tightness:** ambient light must not distort the measurement.
+- **Repeatability:** constant sampler pressure and stable LED current.
+- **Power:** USB-C.
+- **Openness:** the guide, 3D model and source files are open and available to everyone.
+- **Safety:** only the paper touches the skin, not the electronics.
+- **Limitation:** it is not a medical device and does not replace a clinical measurement.

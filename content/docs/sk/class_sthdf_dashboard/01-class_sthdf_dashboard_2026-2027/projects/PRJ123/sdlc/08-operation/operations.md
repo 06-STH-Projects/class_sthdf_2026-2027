@@ -23,11 +23,11 @@ guid: "0da2ae4e-bfe4-4e04-a452-ad9306096336"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Používateľská príručka"
+title: "operations"
 sidebar_position: 27
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Používateľská príručka"
+description: "Blotly — operations"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,22 +135,22 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/08-operation/operations.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 📘 User Guide
 
-![Postup](../../img/workflow.svg)
+![Procedure](../../img/workflow.svg)
 
-1. **Referencia.** Vlož čistý papierik pod LED a stlač tlačidlo. Displej potvrdí „Reference saved“ a ukáže hodnotu referencie.
-2. **Odber vzorky.** Odberníkom pritlač papierik na vlasy alebo pokožku hlavy.
-3. **Meranie.** Vlož papierik so vzorkou a stlač tlačidlo. LED ho presvieti a senzor zmeria svetlo. Každé ďalšie stlačenie je ďalšia vzorka.
-4. **Výsledok.** Displej ukáže priepustnosť v % voči čistému papieriku. Vyššie číslo znamená viac mazu.
-5. **Nová referencia.** Podrž tlačidlo 1,5 s, referencia sa zmaže.
+1. **Reference.** Put a clean paper under the LED and press the button. The display confirms "Reference saved" and shows the reference value.
+2. **Sampling.** Press the paper onto your hair or scalp with the sampler.
+3. **Measurement.** Insert the sample paper and press the button. The LED shines through it and the sensor measures the light. Every further press is another sample.
+4. **Result.** The display shows the transmittance in % of the clean paper. A higher number means more sebum.
+5. **New reference.** Hold the button for 1.5 s to delete the reference.
 
-[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+[![Measurement demo](../../img/demo-strip.jpg)](../../img/blotly-demo.mp4)
 
-▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
+▶ [Video: the whole measurement (22 s)](../../img/blotly-demo.mp4) · [Video: start screen (3 s)](../../img/blotly-start.mp4)
 
-![Aktivitný diagram](../../img/ea-activity.png)
+![Activity diagram](../../img/ea-activity.png)
 
-**Upozornenie:** Blotly je učebný prototyp a nenahrádza zdravotnícky prístroj.
+**Note:** Blotly is an educational prototype and does not replace a medical device.

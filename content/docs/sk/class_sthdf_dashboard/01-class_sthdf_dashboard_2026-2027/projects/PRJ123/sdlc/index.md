@@ -23,11 +23,11 @@ guid: "689272f3-687b-548d-ada1-2a04e6a3bda4"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "SDLC"
+title: "sdlc"
 sidebar_position: 3
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — SDLC"
+description: "Blotly — sdlc"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,26 +135,26 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../en/sdlc/index.md)
+[🏠 Home](../../../index.md) · [⬅️ Up](../index.md)
 
 # 🧭 Project Summary – SDLC v9 (Full Lifecycle)
 
-**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu.
+**In short:** Blotly is a low-cost meter of hair oiliness. A blotting paper soaks up sebum from the hair, an LED shines through it and a light sensor measures how much light got through. More sebum means more light. The display shows the number. **The prototype works** – you can watch it in the video.
 
-Táto časť je **technická dokumentácia**: požiadavky, analýza, návrh vrátane diagramov z Enterprise Architect, implementácia, testy a nasadenie. Jednoduché vysvetlenie s obrázkami je v [prezentácii](../presentation/slides.md).
+This section is the **technical documentation**: requirements, analysis, design including the Enterprise Architect diagrams, implementation, tests and deployment. A simple explanation with pictures is in the [presentation](../presentation/slides.md).
 
-| Etapa | Stav |
+| Stage | Status |
 |---|---|
-| 1️⃣ [Business](./01-business/index.md) | ✅ hotové |
-| 2️⃣ [Top-level architecture](./02-top-level-architecture/index.md) | ✅ hotové |
-| 3️⃣ [Solution architecture](./03-solution-architecture/index.md) | ✅ hotové |
-| 4️⃣ [Analysis](./04-analysis/index.md) | ✅ hotové (porovnanie princípov) |
-| 5️⃣ [Design](./05-design/index.md) | ✅ hotové |
-| 6️⃣ [Implementation](./06-implementation/index.md) | ✅ funkčný prototyp |
-| 7️⃣ [Testing & verification](./07-testing-verification/index.md) | ✅ základný funkčný test |
-| 8️⃣ [Operation](./08-operation/index.md) | ✅ video, plagát |
-| 9️⃣ [Change management](./09-Change-Management/index.md) | ✅ záznam zmien |
+| 1️⃣ [Business](./01-business/index.md) | ✅ done |
+| 2️⃣ [Top-level architecture](./02-top-level-architecture/index.md) | ✅ done |
+| 3️⃣ [Solution architecture](./03-solution-architecture/index.md) | ✅ done |
+| 4️⃣ [Analysis](./04-analysis/index.md) | ✅ done (comparison of principles) |
+| 5️⃣ [Design](./05-design/index.md) | ✅ done |
+| 6️⃣ [Implementation](./06-implementation/index.md) | ✅ working prototype |
+| 7️⃣ [Testing & verification](./07-testing-verification/index.md) | ✅ basic functional test |
+| 8️⃣ [Operation](./08-operation/index.md) | ✅ video, poster |
+| 9️⃣ [Change management](./09-Change-Management/index.md) | ✅ change log |
 
-[![Ukážka merania](../img/demo-strip.jpg)](../video/blotly-demo.mp4)
+[![Measurement demo](../img/demo-strip.jpg)](../img/blotly-demo.mp4)
 
-▶ [Video: celý postup merania (22 s)](../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../video/blotly-start.mp4)
+▶ [Video: the whole measurement (22 s)](../img/blotly-demo.mp4) · [Video: start screen (3 s)](../img/blotly-start.mp4)

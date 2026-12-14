@@ -23,11 +23,11 @@ guid: "ba249f1e-8ec1-5e2c-be83-d1fe033101e2"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Dátový model"
+title: "data model"
 sidebar_position: 10
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Dátový model"
+description: "Blotly — data model"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,20 +135,20 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/03-solution-architecture/data-model.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 🗄️ Data Model
 
-Blotly nepoužíva databázu. Pri meraní vznikajú tieto údaje:
+Blotly uses no database. A measurement produces these values:
 
-| Údaj | Popis |
+| Value | Description |
 |------|-------|
-| `ref` | referencia čistého papierika (v ukážke 841 lx) |
-| `dark` | hodnota senzora pri zhasnutej LED (vzorka) |
-| `lit` | hodnota senzora pri svietiacej LED (vzorka) |
-| `net` | `lit − dark`, čistý signál LED (každé z `dark` a `lit` je priemer z 5 odčítaní) |
-| `percent` | priepustnosť `100 · net / ref` v % voči čistému papieriku |
+| `ref` | reference of the clean paper (841 lx in the demo) |
+| `dark` | sensor value with the LED off (sample) |
+| `lit` | sensor value with the LED on (sample) |
+| `net` | `lit − dark`, the net LED signal (`dark` and `lit` are each the average of 5 readings) |
+| `percent` | transmittance `100 · net / ref` in % of the clean paper |
 
-Referencia `ref` je `net` čistého papierika. V ukážke: `100 · (1278 − 78) / 841 = 142,7 %`. Firmvér posiela každé meranie aj do sériového monitora ako CSV: `time_ms,type,dark_lx,lit_lx,net_lx,transmittance_pct`.
+The reference `ref` is the `net` of the clean paper. In the demo: `100 · (1278 − 78) / 841 = 142.7%`. The firmware also sends every measurement to the serial monitor as CSV: `time_ms,type,dark_lx,lit_lx,net_lx,transmittance_pct`.
 
 ![Business class diagram](../../img/ea-business-class.png)

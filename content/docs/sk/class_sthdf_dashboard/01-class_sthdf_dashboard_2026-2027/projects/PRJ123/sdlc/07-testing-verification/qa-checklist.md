@@ -23,11 +23,11 @@ guid: "aa0b1ad8-52c4-5b0e-aced-4365ee3ed745"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "QA checklist"
+title: "qa checklist"
 sidebar_position: 21
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — QA checklist"
+description: "Blotly — qa checklist"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,15 +135,15 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/07-testing-verification/qa-checklist.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # ✅ QA Checklist
 
-- [x] Biela LED svieti pri meraní
-- [x] Stavová LED mení farbu podľa stavu
-- [x] Displej zobrazuje všetky stavy (úvod, referencia, výsledok, chyba senzora)
-- [x] Meranie referencie a vzorky funguje
-- [ ] Skrinka neprepúšťa svetlo
-- [ ] Kazeta sa vsúva a drží polohu
-- [ ] Pružinový odberník drží tlak a nezasekáva sa
-- [ ] Meranie je opakovateľné (viac meraní)
+- [x] The white LED lights up during a measurement
+- [x] The status LED changes colour with the state
+- [x] The display shows all states (start, reference, result, sensor error)
+- [x] Reference and sample measurements work
+- [ ] The case lets no light in
+- [ ] The cassette slides in and stays in position
+- [ ] The spring sampler keeps its pressure and does not jam
+- [ ] The measurement is repeatable (several measurements)

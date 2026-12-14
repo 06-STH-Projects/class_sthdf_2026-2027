@@ -23,11 +23,11 @@ guid: "0104a855-fe43-5532-af3c-a68a28047c63"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Postup zostavenia"
+title: "build instructions"
 sidebar_position: 17
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Postup zostavenia"
+description: "Blotly — build instructions"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,53 +135,53 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/06-implementation/setup-instructions.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # ⚙️ Setup Instructions
 
-## 1. 3D tlač
-- Materiál PLA alebo PETG, vrstva 0,2 mm.
-- Skrinku a kazetu tlač **čiernym** filamentom, aby optika zostala svetlotesná.
-- Skrinku tlač hore nohami, puzdro odberníka čiapočkou nadol a piest pätou nadol.
+## 1. 3D printing
+- PLA or PETG, 0.2 mm layers.
+- Print the case and the cassette in **black** filament so that the optics stay light-tight.
+- Print the case upside down, the sampler housing cap down and the piston foot down.
 
-## 2. Zapojenie na breadboarde
-Zapájaj po krokoch a po každom kroku si over, že displej funguje.
+## 2. Breadboard wiring
+Wire in steps and after each step check that the display works.
 
-**Krok 1 – ESP32-C3 a OLED (kroky 1 až 16):**
+**Step 1 – ESP32-C3 and OLED (steps 1 to 16):**
 
-![Prvý test](../../img/wiring-first-test.jpg)
+![First test](../../img/wiring-first-test.jpg)
 
-**Krok 2 – pridajte senzor BH1750 (kroky 17 a 18):**
+**Step 2 – add the BH1750 sensor (steps 17 and 18):**
 
-![Druhý test](../../img/wiring-second-test.jpg)
+![Second test](../../img/wiring-second-test.jpg)
 
-**Krok 3 – úplné zapojenie** (tranzistor s bielou LED, stavová LED, tlačidlo):
+**Step 3 – complete wiring** (transistor with the white LED, status LED, button):
 
-![Úplné zapojenie](../../img/wiring-breadboard-layout.jpg)
+![Complete wiring](../../img/wiring-breadboard-layout.jpg)
 
-Čísla pinov:
+Pin numbers:
 
-| Funkcia | Pin ESP32-C3 |
+| Function | ESP32-C3 pin |
 |---------|--------------|
 | I²C SDA (BH1750, OLED) | GPIO6 |
 | I²C SCL (BH1750, OLED) | GPIO7 |
-| Biela LED (cez 2N2222) | GPIO4 |
-| Stavová LED – červená | GPIO3 |
-| Stavová LED – zelená | GPIO0 |
-| Tlačidlo | GPIO1 |
+| White LED (via 2N2222) | GPIO4 |
+| Status LED – red | GPIO3 |
+| Status LED – green | GPIO0 |
+| Button | GPIO1 |
 
-OLED a BH1750 sú napájané z 3,3 V. Pin 5 V ide len cez rezistor 100 Ω k bielej LED (spína ju tranzistor 2N2222). Dvojfarebná stavová LED má pre každú farbu rezistor 330 Ω.
+The OLED and the BH1750 are powered from 3.3 V. The 5 V pin goes only through a 100 Ω resistor to the white LED (switched by the 2N2222 transistor). The two-colour status LED has a 330 Ω resistor for each colour.
 
-## 3. Firmvér
-Do ESP32-C3 sa nahrá firmvér napísaný v Arduine. Používa knižnice BH1750 a U8g2. Pri chybnom zapojení senzora firmvér vypíše „BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND“. Po správnom spustení displej zobrazí „Sebum meter test – Insert CLEAN strip and press button“. Čo firmvér robí, je popísané v [prezentácii](../../presentation/slides.md).
+## 3. Firmware
+The firmware written in Arduino is uploaded to the ESP32-C3. It uses the BH1750 and U8g2 libraries. If the sensor is wired incorrectly, the firmware prints "BH1750 not found – Check SDA=6 SCL=7 – VCC=3V3, GND". After a correct start the display shows "Sebum meter test – Insert CLEAN strip and press button". What the firmware does is described in the [presentation](../../presentation/slides.md).
 
-## 4. Prvé meranie
-1. Po zapnutí firmvér otestuje LED (červená, zelená, biela) a prečíta I²C zbernicu. Displej zobrazí **„Sebum meter test – Insert CLEAN strip and press button“** a stavová LED svieti na červeno (zatiaľ nie je referencia).
-2. **Prvé stlačenie tlačidla = referencia.** Pri vypnutej a zapnutej bielej LED senzor BH1750 zmeria „dark“ a „lit“ (každé ako priemer z 5 odčítaní), referencia je `lit − dark`. Displej: **„Reference saved 841 lx – Now insert a sample“**, stavová LED sa rozsvieti na zeleno.
-3. **Každé ďalšie stlačenie = vzorka.** Vloží sa papierik so vzorkou a stlačí sa tlačidlo. Displej ukáže „Sample 1 (vs clean)“ a priepustnosť papierika v % voči referencii, v ukážke **142.7 %** (dark 78, lit 1278).
-4. **Dlhé stlačenie (1,5 s)** referenciu zmaže a postup začína odznova.
+## 4. First measurement
+1. After switching on, the firmware tests the LEDs (red, green, white) and reads the I²C bus. The display shows **"Sebum meter test – Insert CLEAN strip and press button"** and the status LED is red (no reference yet).
+2. **First button press = reference.** With the white LED off and on, the BH1750 sensor measures "dark" and "lit" (each as the average of 5 readings); the reference is `lit − dark`. Display: **"Reference saved 841 lx – Now insert a sample"**, the status LED turns green.
+3. **Every further press = a sample.** Insert the sample paper and press the button. The display shows "Sample 1 (vs clean)" and the transmittance of the paper in % of the reference, in the demo **142.7 %** (dark 78, lit 1278).
+4. **A long press (1.5 s)** deletes the reference and the procedure starts over.
 
-Stavová LED: červená = chýba referencia alebo je chyba, zelená = pripravené, oranžová (obe farby) = senzor je presvietený („SATURATED“). Výsledky sa zároveň posielajú do sériového monitora (115200) ako CSV.
+Status LED: red = no reference or an error, green = ready, orange (both colours) = the sensor is overexposed ("SATURATED"). The results are also sent to the serial monitor (115200) as CSV.
 
-## 5. Osadenie do skrinky
-Po vytlačení vlož senzor do vrecka pod optickým tunelom, LED do vývrtu nad tunelom a zatvor veko štyrmi skrutkami M3×8. Do odberníka vlož pružinu a piest zaisti čapom (skrutka M3).
+## 5. Fitting into the case
+After printing, put the sensor into the pocket under the optical tunnel and the LED into the bore above the tunnel, then close the lid with four M3×8 screws. Put the spring into the sampler and secure the piston with a pin (M3 screw).

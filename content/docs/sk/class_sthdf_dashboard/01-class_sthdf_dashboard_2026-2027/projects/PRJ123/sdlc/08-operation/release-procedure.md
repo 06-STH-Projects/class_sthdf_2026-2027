@@ -23,11 +23,11 @@ guid: "6902f64d-7b65-582d-be05-7c3ea919bb88"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Postup vydania"
+title: "release procedure"
 sidebar_position: 25
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Postup vydania"
+description: "Blotly — release procedure"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,8 +135,8 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/08-operation/release-procedure.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 🚀 Release Procedure
 
-Blotly je školský prototyp, a preto nemá formálny proces vydávania ani verzie. Aktuálny stav je zdokumentovaný v [prezentácii](../../presentation/slides.md) a na videu.
+Blotly is a school prototype, so it has no formal release process or versions. The current state is documented in the [presentation](../../presentation/slides.md) and on video.

@@ -23,11 +23,11 @@ guid: "0de07e77-5bab-5877-a43b-83ac04b45d80"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "04 Analýza"
+title: "04 analysis"
 sidebar_position: 11
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 04 Analýza"
+description: "Blotly — 04 analysis"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,8 +135,8 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/04-analysis/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 04 Analysis
 
-Analýza uskutočniteľnosti a výber princípu merania. Podrobnosti sú v [štúdii uskutočniteľnosti](feasibility-study.md).
+Feasibility analysis and the choice of the measurement principle. Details are in the [feasibility study](feasibility-study.md).

@@ -23,11 +23,11 @@ guid: "c370d459-11b5-4941-b4c8-9d7c6aa452e5"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Backlog"
+title: "backlog"
 sidebar_position: 13
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Backlog"
+description: "Blotly — backlog"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,16 +135,16 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/04-analysis/backlog.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# 🗂️ Backlog vylepšení
+# 🗂️ Improvement backlog
 
-| Úprava | Dôvod | Stav |
+| Change | Reason | Status |
 |--------|-------|------|
-| Upraviť 3D model na senzor BH1750 | pôvodný model počítal s iným senzorom (TSL2591), prototyp používa BH1750 (21×16 mm, vrecko je presne 21 mm) | plánované |
-| Pridať čiapočku tlačidla | tlačidlo 12×12×4,3 mm | plánované |
-| Prispôsobiť dĺžku pružiny | zvolená pružina 0,8×8,3×60 mm | plánované |
-| Osadiť prototyp do 3D skrinky | prototyp zatiaľ beží na breadboarde | plánované |
-| Opakovateľnosť a porovnanie s referenčným prístrojom | overenie presnosti | plánované |
-| Prahy (suché / normálne / mastné) | z nameraných percent | nápad |
-| Ukladanie histórie meraní | sledovanie zmien v čase | nápad |
+| Adapt the 3D model to the BH1750 sensor | the original model expected a different sensor (TSL2591); the prototype uses the BH1750 (21×16 mm, the pocket is exactly 21 mm) | planned |
+| Add a button cap | 12×12×4.3 mm button | planned |
+| Adjust the spring length | chosen spring 0.8×8.3×60 mm | planned |
+| Fit the prototype into the 3D case | the prototype still runs on a breadboard | planned |
+| Repeatability and comparison with a reference instrument | verifying accuracy | planned |
+| Thresholds (dry / normal / oily) | from the measured percentages | idea |
+| Storing the measurement history | tracking changes over time | idea |

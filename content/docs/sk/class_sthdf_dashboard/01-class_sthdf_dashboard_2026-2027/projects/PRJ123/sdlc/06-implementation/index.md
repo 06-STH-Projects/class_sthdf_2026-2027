@@ -23,11 +23,11 @@ guid: "f624b2e1-6c66-54fb-bc1d-8a4bb3667b05"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "06 Implementácia"
+title: "06 implementation"
 sidebar_position: 15
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 06 Implementácia"
+description: "Blotly — 06 implementation"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,33 +135,33 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/06-implementation/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 06 Implementation
 
-Prototyp je hotový a funguje.
+The prototype is finished and works.
 
-| Časť | Stav |
+| Part | Status |
 |------|------|
-| 3D model skrinky, kazety a odberníka | ✅ hotové |
-| Súčiastky | ✅ k dispozícii |
-| Zapojenie na breadboarde | ✅ hotové |
-| Firmvér pre ESP32-C3 | ✅ beží na prototype |
-| Funkčný prototyp (referencia + meranie vzorky) | ✅ funguje, pozri video |
-| Tlač a osadenie do 3D skrinky | ⏳ ďalší krok (model je hotový) |
+| 3D model of the case, cassette and sampler | ✅ done |
+| Parts | ✅ available |
+| Breadboard wiring | ✅ done |
+| Firmware for ESP32-C3 | ✅ runs on the prototype |
+| Working prototype (reference + sample measurement) | ✅ works, see the video |
+| Printing and fitting into the 3D case | ⏳ next step (the model is ready) |
 
-- [Použité technológie](used-technologies.md)
-- [Postup zostavenia](setup-instructions.md)
-- [Štruktúra riešenia](code-structure.md)
+- [Technologies used](used-technologies.md)
+- [Build instructions](setup-instructions.md)
+- [Solution structure](code-structure.md)
 
-## Video a fotky
+## Video and photos
 
-[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+[![Measurement demo](../../img/demo-strip.jpg)](../../img/blotly-demo.mp4)
 
-▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
+▶ [Video: the whole measurement (22 s)](../../img/blotly-demo.mp4) · [Video: start screen (3 s)](../../img/blotly-start.mp4)
 
-![Zapojený prototyp](../../img/real-breadboard-overview.jpg)
+![Wired prototype](../../img/real-breadboard-overview.jpg)
 
-![Detail zapojenia](../../img/real-breadboard-detail.jpg)
+![Wiring detail](../../img/real-breadboard-detail.jpg)
 
-![ESP32-C3 s prispájkovanými pinmi](../../img/real-esp32-soldered.jpg)
+![ESP32-C3 with soldered pins](../../img/real-esp32-soldered.jpg)

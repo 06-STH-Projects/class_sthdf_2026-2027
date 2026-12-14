@@ -23,11 +23,11 @@ guid: "ba052332-bbcd-50be-ba21-02198eb5db1e"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "09 Riadenie zmien"
+title: "09 Change Management"
 sidebar_position: 29
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 09 Riadenie zmien"
+description: "Blotly — 09 Change Management"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,8 +135,8 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/09-Change-Management/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 09 Change Management
 
-Zmeny projektu sú zaznamenané v [zázname zmien](change-log.md).
+Project changes are recorded in the [change log](change-log.md).

@@ -23,11 +23,11 @@ guid: "70729230-2be0-570a-987a-b967a08cafe9"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "07 Testovanie a overenie"
+title: "07 testing verification"
 sidebar_position: 19
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 07 Testovanie a overenie"
+description: "Blotly — 07 testing verification"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,12 +135,12 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/07-testing-verification/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 07 Testing and verification
 
-Základný funkčný test prototypu je hotový a zdokumentovaný. Ďalšie testy (opakovateľnosť, porovnanie s referenčným prístrojom) sú naplánované.
+The basic functional test of the prototype is done and documented. Further tests (repeatability, comparison with a reference instrument) are planned.
 
-- [Testovacie prípady](test-cases.md)
+- [Test cases](test-cases.md)
 - [QA checklist](qa-checklist.md)
-- [Výsledky](test-report.md)
+- [Results](test-report.md)

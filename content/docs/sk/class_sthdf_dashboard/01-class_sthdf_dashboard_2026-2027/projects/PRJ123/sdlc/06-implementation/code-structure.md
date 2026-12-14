@@ -23,11 +23,11 @@ guid: "ac739c9d-47a1-5590-982d-e984f16b401f"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Štruktúra riešenia"
+title: "solution structure"
 sidebar_position: 16
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Štruktúra riešenia"
+description: "Blotly — solution structure"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,18 +135,18 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/06-implementation/code-structure.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# 🧩 Štruktúra riešenia
+# 🧩 Solution structure
 
-Riešenie tvoria tri časti:
+The solution has three parts:
 
-| Časť | Čo obsahuje |
+| Part | What it contains |
 |------|-------------|
-| Firmvér | program pre ESP32-C3 napísaný v Arduine: stavový automat riadený jedným tlačidlom |
-| 3D model | parametrický model skrinky, veka, kazety a odberníka |
-| Diagramy | model v Enterprise Architect ([diagramy](../03-solution-architecture/design.md)) |
+| Firmware | the ESP32-C3 program written in Arduino: a state machine controlled by one button |
+| 3D model | a parametric model of the case, lid, cassette and sampler |
+| Diagrams | the Enterprise Architect model ([diagrams](../03-solution-architecture/design.md)) |
 
-Firmvér prechádza stavmi: inicializácia (kontrola senzora a displeja), čakanie na čistý pásik, meranie referencie, čakanie na vzorku, meranie vzorky a zobrazenie výsledku (pozri [stavový diagram](../03-solution-architecture/design.md)). Dlhé stlačenie (1,5 s) referenciu zmaže.
+The firmware goes through these states: initialisation (sensor and display check), waiting for a clean strip, reference measurement, waiting for a sample, sample measurement and showing the result (see the [state diagram](../03-solution-architecture/design.md)). A long press (1.5 s) deletes the reference.
 
-3D model pozostáva z piatich dielov: skrinka, spodné veko, kazeta, puzdro odberníka a piest odberníka. Rozmery sú parametre, takže zmena jednej hodnoty sa prenesie do všetkých dielov.
+The 3D model consists of five parts: case, bottom lid, cassette, sampler housing and sampler piston. The dimensions are parameters, so changing one value carries through to all parts.

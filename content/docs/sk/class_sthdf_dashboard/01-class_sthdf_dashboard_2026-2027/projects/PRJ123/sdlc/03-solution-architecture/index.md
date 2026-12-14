@@ -23,11 +23,11 @@ guid: "5192eda0-b7c3-57de-8a5f-fd66ebae9c95"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "03 Návrh riešenia"
+title: "03 solution architecture"
 sidebar_position: 8
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 03 Návrh riešenia"
+description: "Blotly — 03 solution architecture"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,15 +135,15 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/03-solution-architecture/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 03 Solution architecture
 
-Návrh zariadenia: diagramy, zapojenie a displej.
+Design of the device: diagrams, wiring and display.
 
-- [Diagramy z Enterprise Architect](design.md): všetky diagramy na jednom mieste s krátkym vysvetlením
-- [Architektúra a zapojenie](../02-top-level-architecture/index.md)
-- [Obrazovky displeja](../05-design/prototype.md)
-- [Dátový model merania](data-model.md)
+- [Diagrams from Enterprise Architect](design.md): all diagrams in one place with a short explanation
+- [Architecture and wiring](../02-top-level-architecture/index.md)
+- [Display screens](../05-design/prototype.md)
+- [Measurement data model](data-model.md)
 
-![Rozložený model](../../img/blotly-exploded.png)
+![Exploded model](../../img/blotly-exploded.png)

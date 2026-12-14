@@ -23,11 +23,11 @@ guid: "a989a40e-65ae-5f8c-b954-64e456721263"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "05 Dizajn"
+title: "05 design"
 sidebar_position: 41
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 05 Dizajn"
+description: "Blotly — 05 design"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,12 +135,12 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/05-design/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 05 Design
 
-Podoba zariadenia a jeho ovládanie.
+The look of the device and how it is operated.
 
-- [Prototyp a obrazovky displeja](prototype.md)
+- [Prototype and display screens](prototype.md)
 
-![Zostavený model](../../img/blotly-assembled.png)
+![Assembled model](../../img/blotly-assembled.png)

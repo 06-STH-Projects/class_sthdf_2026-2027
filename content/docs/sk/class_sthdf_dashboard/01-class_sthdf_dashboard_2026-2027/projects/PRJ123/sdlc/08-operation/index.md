@@ -23,11 +23,11 @@ guid: "190d52fa-a244-58f6-982b-3aaf61bef2e4"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "08 Prevádzka"
+title: "08 operation"
 sidebar_position: 23
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 08 Prevádzka"
+description: "Blotly — 08 operation"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,11 +135,11 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/08-operation/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
 # 08 Operation
 
-Funkčný prototyp je zdokumentovaný videom a plagátom.
+The working prototype is documented with a video and a poster.
 
-- [Demo a odkazy](demo-links.md)
-- [Postup vydania](release-procedure.md)
+- [Demo and links](demo-links.md)
+- [Release procedure](release-procedure.md)

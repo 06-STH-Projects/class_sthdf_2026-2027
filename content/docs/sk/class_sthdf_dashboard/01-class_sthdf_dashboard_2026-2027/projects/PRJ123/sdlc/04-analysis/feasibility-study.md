@@ -23,11 +23,11 @@ guid: "a79c532e-e2df-57c6-84a8-cf4b74455768"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Štúdia uskutočniteľnosti"
+title: "feasibility study"
 sidebar_position: 12
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Štúdia uskutočniteľnosti"
+description: "Blotly — feasibility study"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,29 +135,29 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/04-analysis/feasibility-study.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 🧪 Feasibility Study
 
-## Porovnanie princípov
+## Comparison of principles
 
-| Princíp | Náročnosť | Presnosť | Spotrebný materiál |
+| Principle | Difficulty | Accuracy | Consumables |
 |---------|-----------|----------|--------------------|
-| **Optický** (papierik + LED + senzor) | stredná | vysoká | áno |
-| Kapacitný / odporový | nízka | nízka až stredná, ruší ho pot | nie |
-| Kamerový + softvér | vysoká | stredná | nie |
+| **Optical** (paper + LED + sensor) | medium | high | yes |
+| Capacitive / resistive | low | low to medium, disturbed by sweat | no |
+| Camera + software | high | medium | no |
 
-**Rozhodnutie:** optický princíp, rovnaký ako pri profesionálnom Sebumetri.
+**Decision:** the optical principle, the same as in the professional Sebumeter.
 
-## Orientačné náklady
-Optická verzia vychádza podľa prieskumu na približne 12 až 15 € za základné diely. S 3D tlačou, OLED displejom a ďalšími položkami spolu okolo ~30 €.
+## Estimated costs
+According to our research the optical version costs about €12 to €15 for the basic parts. With 3D printing, the OLED display and other items it is about €30 in total.
 
-## Riziká
+## Risks
 
-| Riziko | Dopad | Riešenie |
+| Risk | Impact | Mitigation |
 |--------|-------|----------|
-| rozptýlené svetlo | skreslené meranie | čierna svetlotesná skrinka |
-| nestabilná LED | nepresné hodnoty | spínanie tranzistorom, rezistory |
-| rôzne papieriky | rôzna priepustnosť | referencia pre konkrétny typ |
-| nedostupnosť dielov | oneskorenie | náhradné zdroje, záložný ESP32 |
-| neznáma presnosť | nízka dôveryhodnosť | kalibrácia, porovnanie s referenciou |
+| stray light | distorted measurement | black light-tight case |
+| unstable LED | inaccurate values | transistor switching, resistors |
+| different papers | different transmittance | a reference for the specific type |
+| parts unavailable | delay | alternative suppliers, spare ESP32 |
+| unknown accuracy | low credibility | calibration, comparison with a reference |

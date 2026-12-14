@@ -23,11 +23,11 @@ guid: "5ea9624d-f52d-5fcc-851d-8452fd365550"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Videá a odkazy"
+title: "videos and links"
 sidebar_position: 24
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Videá a odkazy"
+description: "Blotly — videos and links"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,14 +135,14 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/08-operation/demo-links.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# 🔗 Videá a odkazy
+# 🔗 Videos and links
 
-[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+[![Measurement demo](../../img/demo-strip.jpg)](../../img/blotly-demo.mp4)
 
-▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
+▶ [Video: the whole measurement (22 s)](../../img/blotly-demo.mp4) · [Video: start screen (3 s)](../../img/blotly-start.mp4)
 
-- [Plagát (PDF, A4)](../../files/blotly-poster.pdf)
-- [Prezentácia](../../presentation/slides.md)
-- [Všetky diagramy z Enterprise Architect](../03-solution-architecture/design.md)
+- [Poster (PDF, A4)](../../img/blotly-poster.pdf)
+- [Presentation](../../presentation/slides.md)
+- [All diagrams from Enterprise Architect](../03-solution-architecture/design.md)

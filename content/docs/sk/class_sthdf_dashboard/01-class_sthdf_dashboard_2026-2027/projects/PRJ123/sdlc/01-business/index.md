@@ -23,11 +23,11 @@ guid: "636401ee-6250-5935-98cb-40cd98e19126"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "01 Business a požiadavky"
+title: "01 business"
 sidebar_position: 4
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — 01 Business a požiadavky"
+description: "Blotly — 01 business"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,11 +135,11 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](../index.md) · [🌐 English](../../en/sdlc/01-business/index.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](../index.md)
 
-# 01 Business a požiadavky
+# 01 Business and requirements
 
-**Cieľ:** lacný, otvorený merač mastnoty vlasov a pokožky hlavy, ktorý si dokáže postaviť aj bežný záujemca.
+**Goal:** a low-cost, open meter of hair and scalp oiliness that an ordinary enthusiast can build.
 
 - [User stories](user-stories.md)
-- [Nefunkčné požiadavky](non-functional.md)
+- [Non-functional requirements](non-functional.md)

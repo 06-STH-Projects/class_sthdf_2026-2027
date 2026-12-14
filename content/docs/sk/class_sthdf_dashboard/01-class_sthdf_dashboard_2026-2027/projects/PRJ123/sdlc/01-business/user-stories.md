@@ -23,11 +23,11 @@ guid: "480a59cd-9659-53ff-841a-de702b688613"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "User stories"
+title: "user stories"
 sidebar_position: 5
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — User stories"
+description: "Blotly — user stories"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,17 +135,17 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/01-business/user-stories.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
 # 📖 User Stories
 
-| Ako... | chcem... | aby som... |
+| As a... | I want to... | so that I... |
 |--------|----------|------------|
-| bežný používateľ | zmerať mastnotu vlasov | vedel, kedy ich treba umyť |
-| človek s citlivou pokožkou hlavy | sledovať, ako reaguje na šampón | upravil starostlivosť |
-| kaderník | rýchlo zistiť stav pokožky hlavy | poradil klientovi |
-| kutil / študent | postaviť zariadenie z lacných dielov | sa pri tom niečo naučil |
-| tvorca | mať otvorený návod, modely a kód | som mohol Blotly vylepšovať |
+| everyday user | measure the oiliness of my hair | know when to wash it |
+| person with a sensitive scalp | watch how it reacts to a shampoo | can adjust my care |
+| hairdresser | quickly check the state of a scalp | can advise the client |
+| maker / student | build the device from cheap parts | learn something along the way |
+| creator | have an open guide, models and code | can keep improving Blotly |
 
 ## Use case diagram
 

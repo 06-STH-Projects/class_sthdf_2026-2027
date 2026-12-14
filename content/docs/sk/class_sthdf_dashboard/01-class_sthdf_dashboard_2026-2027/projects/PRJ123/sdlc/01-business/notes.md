@@ -23,11 +23,11 @@ guid: "a4046644-845d-44ba-b16e-73f8f85ef4a3"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Business poznámky"
+title: "notes"
 sidebar_position: 40
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Blotly — Business poznámky"
+description: "Blotly — notes"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -64,7 +64,7 @@ tags: []
 # 🌍 LOCALIZATION -----------------------------------------------------
 
 # Jazyk dokumentu – doplní skript podľa štruktúry
-locale: "sk"
+locale: "en"
 
 
 # 🕒 LIFECYCLE --------------------------------------------------------
@@ -135,16 +135,16 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/01-business/notes.md)
+[🏠 Home](../../../../index.md) · [⬅️ Up](index.md)
 
-# 💡 Business poznámky
+# 💡 Business notes
 
-**Problém:** vlasy umývame zo zvyku a mastnotu posudzujeme od oka, profesionálne prístroje sú drahé.
+**Problem:** we wash our hair out of habit and judge oiliness by eye; professional instruments are expensive.
 
-**Riešenie:** lacný merač, ktorý ukáže číslo namiesto odhadu.
+**Solution:** a low-cost meter that shows a number instead of a guess.
 
-**Cieľová skupina:** bežní ľudia, ľudia s citlivou pokožkou hlavy, kaderníctva, kutilovia a študenti.
+**Target group:** everyday people, people with a sensitive scalp, hairdressers, makers and students.
 
 ![Business diagram](../../img/ea-business.png)
 
-Ceny a porovnanie s inými riešeniami sú v [prezentácii](../../presentation/slides.md).
+Prices and a comparison with other solutions are in the [presentation](../../presentation/slides.md).
