@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "03 solution architecture"
-sidebar_position: 8
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — 03 solution architecture"

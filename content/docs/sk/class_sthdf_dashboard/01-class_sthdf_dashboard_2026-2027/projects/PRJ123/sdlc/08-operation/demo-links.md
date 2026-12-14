@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "videos and links"
-sidebar_position: 24
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — videos and links"

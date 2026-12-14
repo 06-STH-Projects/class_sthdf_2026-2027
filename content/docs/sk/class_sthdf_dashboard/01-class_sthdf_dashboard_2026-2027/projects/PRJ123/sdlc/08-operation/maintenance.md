@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "maintenance"
-sidebar_position: 26
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — maintenance"

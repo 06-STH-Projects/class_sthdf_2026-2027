@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "solution structure"
-sidebar_position: 16
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — solution structure"

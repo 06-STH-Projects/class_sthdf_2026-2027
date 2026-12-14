@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "impact analysis"
-sidebar_position: 32
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — impact analysis"

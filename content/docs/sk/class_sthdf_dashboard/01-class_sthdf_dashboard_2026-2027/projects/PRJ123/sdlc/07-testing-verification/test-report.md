@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "test report"
-sidebar_position: 22
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — test report"

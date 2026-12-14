@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "code links"
-sidebar_position: 42
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — code links"

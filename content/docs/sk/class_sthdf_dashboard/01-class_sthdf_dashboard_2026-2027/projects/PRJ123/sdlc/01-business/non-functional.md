@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "non-functional requirements"
-sidebar_position: 6
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — non-functional requirements"

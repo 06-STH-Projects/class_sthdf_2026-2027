@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "data model"
-sidebar_position: 10
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — data model"

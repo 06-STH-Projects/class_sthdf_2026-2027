@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "notes"
-sidebar_position: 40
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — notes"

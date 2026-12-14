@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "04 analysis"
-sidebar_position: 11
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — 04 analysis"

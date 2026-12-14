@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "07 testing verification"
-sidebar_position: 19
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — 07 testing verification"

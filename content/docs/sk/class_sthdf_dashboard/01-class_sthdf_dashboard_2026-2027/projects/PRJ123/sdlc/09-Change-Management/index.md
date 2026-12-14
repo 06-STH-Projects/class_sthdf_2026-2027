@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "09 Change Management"
-sidebar_position: 29
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — 09 Change Management"

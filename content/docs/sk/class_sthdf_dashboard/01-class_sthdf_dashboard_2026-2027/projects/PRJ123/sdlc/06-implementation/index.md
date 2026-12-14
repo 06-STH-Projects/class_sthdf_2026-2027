@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "06 implementation"
-sidebar_position: 15
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — 06 implementation"

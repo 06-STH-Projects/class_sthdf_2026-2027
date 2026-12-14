@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "backlog"
-sidebar_position: 13
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — backlog"

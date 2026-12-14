@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "design"
-sidebar_position: 9
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — design"

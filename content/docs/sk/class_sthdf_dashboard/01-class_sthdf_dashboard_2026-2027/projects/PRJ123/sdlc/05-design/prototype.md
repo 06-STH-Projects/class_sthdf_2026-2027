@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "prototype"
-sidebar_position: 14
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — prototype"

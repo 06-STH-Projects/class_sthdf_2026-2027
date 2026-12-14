@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "release procedure"
-sidebar_position: 25
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — release procedure"

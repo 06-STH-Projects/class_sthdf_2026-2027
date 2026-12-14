@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "feasibility study"
-sidebar_position: 12
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — feasibility study"

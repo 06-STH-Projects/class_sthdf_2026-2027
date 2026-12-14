@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "change requests"
-sidebar_position: 31
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — change requests"

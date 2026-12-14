@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "sdlc"
-sidebar_position: 3
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — sdlc"

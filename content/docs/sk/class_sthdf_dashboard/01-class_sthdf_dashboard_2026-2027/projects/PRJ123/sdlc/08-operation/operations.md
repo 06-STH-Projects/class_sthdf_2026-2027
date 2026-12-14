@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "operations"
-sidebar_position: 27
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — operations"

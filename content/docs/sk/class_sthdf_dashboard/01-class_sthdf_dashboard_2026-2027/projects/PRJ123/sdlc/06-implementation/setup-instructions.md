@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "build instructions"
-sidebar_position: 17
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — build instructions"

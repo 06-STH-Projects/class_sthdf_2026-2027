@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "02 top level architecture"
-sidebar_position: 7
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — 02 top level architecture"

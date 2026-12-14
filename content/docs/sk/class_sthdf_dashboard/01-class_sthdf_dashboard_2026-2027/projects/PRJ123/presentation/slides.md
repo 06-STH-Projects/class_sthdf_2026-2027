@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "slides"
-sidebar_position: 2
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — slides"

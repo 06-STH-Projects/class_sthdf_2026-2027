@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "01 business"
-sidebar_position: 4
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — 01 business"

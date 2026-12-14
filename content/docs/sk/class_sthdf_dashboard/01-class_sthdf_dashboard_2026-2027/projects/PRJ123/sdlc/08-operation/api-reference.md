@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "api reference"
-sidebar_position: 28
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — api reference"

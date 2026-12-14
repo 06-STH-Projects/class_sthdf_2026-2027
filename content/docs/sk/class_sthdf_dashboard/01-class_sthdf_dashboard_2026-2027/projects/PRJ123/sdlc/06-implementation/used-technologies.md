@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "technologies used"
-sidebar_position: 18
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — technologies used"

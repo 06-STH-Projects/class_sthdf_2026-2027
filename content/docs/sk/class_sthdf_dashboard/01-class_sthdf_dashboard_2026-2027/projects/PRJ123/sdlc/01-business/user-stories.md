@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "user stories"
-sidebar_position: 5
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — user stories"

@@ -24,7 +24,6 @@ dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
 title: "qa checklist"
-sidebar_position: 21
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
 description: "Blotly — qa checklist"
