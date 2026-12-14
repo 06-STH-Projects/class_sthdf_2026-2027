@@ -27,17 +27,18 @@ title: "PRJ123 — Analyzátor mastnoty vlasov"
 sidebar_position: 123
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Blotly — PRJ123 — Analyzátor mastnoty vlasov"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viliam Vachan"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viliam Vachan"
+  - "Tomáš Majerník"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -75,7 +76,7 @@ created: "2026-09-17 11:24"
 modified: "2026-09-17 11:24"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -84,7 +85,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Viliam Vachan, Tomáš Majerník"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -96,7 +97,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Viliam Vachan, Tomáš Majerník"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -105,7 +106,7 @@ copyright: "© 2025 Roman Kazicka"
 origin_repo: ""
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/Vilvac003/PRJ-123-Blotly"
 
 # Commit pôvodu
 origin_commit: ""
@@ -117,7 +118,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Viliam Vachan"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -134,5 +135,51 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-[🏠 Domov](../../index.md) · [⬅️ Nahor](../)
-# PRJ123 — Analyzátor mastnoty vlasov
+[🏠 Domov](../../index.md) · [⬅️ Nahor](.././) · [🌐 English](en/index.md)
+
+# PRJ123 — Analyzátor mastnoty vlasov (Blotly)
+
+![Odber vzorky papierikom pri koreňoch vlasov](img/hair-care.jpg)
+
+## Zdravé vlasy začínajú pri pokožke hlavy
+
+Každé vlasy sú iné. Niektoré sa mastia už na druhý deň, iné vydržia aj týždeň. Mnohí z nás ich preto umývajú „pre istotu“ každý deň, iní zasa čakajú príliš dlho. Pokožka hlavy pritom najlepšie vie, čo potrebuje, len my to nevieme zistiť.
+
+**Blotly** je malý pomocník pri starostlivosti o vlasy. Jednoduchým meraním ukáže, koľko mazu sa z vlasov a pokožky hlavy dostane na papierik. Podľa čísla si nastavíš rutinu: kedy umyť, aký šampón vyskúšať a ako zmeny ovplyvňujú tvoje vlasy.
+
+- **Poznaj svoje vlasy.** Číslo namiesto odhadu.
+- **Nastav si rutinu.** Sleduj, ako vlasy reagujú na šampón a zmeny v starostlivosti.
+- **Dopraj im presne toľko, koľko treba.** Bez zbytočného umývania a bez zbytočného čakania.
+
+### Prečo záleží na správnom umývaní
+
+![Umývanie vlasov príliš často alebo príliš zriedka](img/dve-krajnosti.jpg)
+
+Jeden správny počet umytí neexistuje, každé vlasy potrebujú niečo iné. Keď sa umýva zriedka, maz zostáva na pokožke dlhšie a môže ju dráždiť. Keď sa umýva častejšie, než treba, stojí to čas aj peniaze a ostrý šampón môže vysušovať. Blotly ti k rozhodnutiu dá číslo namiesto odhadu.
+
+### Na čo sa Blotly používa
+
+- **Rozhodnúť, či už vlasy umyť.** Zmeraj ráno a podľa čísla zistíš, či môžeš s umytím ešte počkať.
+- **Nastaviť si vlastnú rutinu.** Meraj v pravidelných dňoch a uvidíš, ako rýchlo sa tvoje vlasy mastia.
+- **Porovnať šampóny a starostlivosť.** Po zmene šampónu alebo spôsobu umývania sleduj, či sa vlasy mastia pomalšie alebo rýchlejšie.
+- **Všímať si zmeny pokožky hlavy.** Ak sa čísla dlhodobo výrazne menia, môže to byť podnet porozprávať sa s odborníkom.
+- **Ukázať klientovi stav vlasov.** Kaderníctva a štúdiá majú lacnú pomôcku do rozhovoru s klientom.
+- **Učiť sa a stavať.** Kutilovia a študenti sa pri stavbe naučia, ako spolu fungujú senzor, mikrokontrolér a 3D tlač.
+
+Hodnota na displeji je **relatívna**: porovnáva papierik so vzorkou s čistým papierikom, ktorý si zmeral predtým. Zatiaľ nie je kalibrovaná voči profesionálnemu prístroju, preto merania porovnávaj len medzi sebou.
+
+*Blotly je učebný prototyp a nenahrádza lekára ani zdravotnícky prístroj.*
+
+**Blotly — Umyť dnes? Zmeraj, nehádaj.**
+
+*Viliam Vachan (ST048), Tomáš Majerník (ST039)*
+
+**V skratke:** Blotly je lacný merač mastnoty vlasov. Zmatňujúci papierik z vlasov nasaje maz, LED ho presvieti a svetelný senzor zmeria, koľko svetla prešlo. Čím viac mazu, tým viac svetla. Číslo ukáže displej. **Prototyp funguje**, môžete si ho pozrieť na videu. Skrinku a odberník vzorky si môže každý vytlačiť na 3D tlačiarni a elektroniku zložiť z bežných súčiastok za približne 30 €. K zariadeniu patrí hotová mobilná webová aplikácia s históriou a grafom.
+
+[![Ukážka merania](img/demo-strip.jpg)](video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](video/blotly-start.mp4)
+
+- [Prezentácia / Slides](presentation/slides.md)
+- [SDLC](sdlc/index.md)
+- [Plagát (PDF)](files/blotly-poster.pdf)

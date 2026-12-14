@@ -23,20 +23,22 @@ guid: "0da2ae4e-bfe4-4e04-a452-ad9306096336"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "operations"
+title: "Používateľská príručka"
+sidebar_position: 27
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Blotly — Používateľská príručka"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viliam Vachan"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viliam Vachan"
+  - "Tomáš Majerník"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -74,7 +76,7 @@ created: "2026-09-17 11:24"
 modified: "2026-09-17 11:24"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -83,7 +85,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Viliam Vachan, Tomáš Majerník"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +97,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Viliam Vachan, Tomáš Majerník"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -104,7 +106,7 @@ copyright: "© 2025 Roman Kazicka"
 origin_repo: ""
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/Vilvac003/PRJ-123-Blotly"
 
 # Commit pôvodu
 origin_commit: ""
@@ -116,7 +118,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Viliam Vachan"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,4 +135,22 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ123 / 08-operation / operations.md
+[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/08-operation/operations.md)
+
+# 📘 User Guide
+
+![Postup](../../img/workflow.svg)
+
+1. **Referencia.** Vlož čistý papierik pod LED a stlač tlačidlo. Displej potvrdí „Reference saved“ a ukáže hodnotu referencie.
+2. **Odber vzorky.** Odberníkom pritlač papierik na vlasy alebo pokožku hlavy.
+3. **Meranie.** Vlož papierik so vzorkou a stlač tlačidlo. LED ho presvieti a senzor zmeria svetlo. Každé ďalšie stlačenie je ďalšia vzorka.
+4. **Výsledok.** Displej ukáže priepustnosť v % voči čistému papieriku. Vyššie číslo znamená viac mazu.
+5. **Nová referencia.** Podrž tlačidlo 1,5 s, referencia sa zmaže.
+
+[![Ukážka merania](../../img/demo-strip.jpg)](../../video/blotly-demo.mp4)
+
+▶ [Video: celý postup merania (22 s)](../../video/blotly-demo.mp4) · [Video: úvodná obrazovka (3 s)](../../video/blotly-start.mp4)
+
+![Aktivitný diagram](../../img/ea-activity.png)
+
+**Upozornenie:** Blotly je učebný prototyp a nenahrádza zdravotnícky prístroj.

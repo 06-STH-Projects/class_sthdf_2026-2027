@@ -23,20 +23,22 @@ guid: "a4046644-845d-44ba-b16e-73f8f85ef4a3"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "notes"
+title: "Business poznámky"
+sidebar_position: 40
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Blotly — Business poznámky"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viliam Vachan"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viliam Vachan"
+  - "Tomáš Majerník"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -74,7 +76,7 @@ created: "2026-09-17 11:24"
 modified: "2026-09-17 11:24"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -83,7 +85,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Viliam Vachan, Tomáš Majerník"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +97,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Viliam Vachan, Tomáš Majerník"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -104,7 +106,7 @@ copyright: "© 2025 Roman Kazicka"
 origin_repo: ""
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/Vilvac003/PRJ-123-Blotly"
 
 # Commit pôvodu
 origin_commit: ""
@@ -116,7 +118,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Viliam Vachan"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,4 +135,16 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ123 / 01-business / notes.md
+[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/01-business/notes.md)
+
+# 💡 Business poznámky
+
+**Problém:** vlasy umývame zo zvyku a mastnotu posudzujeme od oka, profesionálne prístroje sú drahé.
+
+**Riešenie:** lacný merač, ktorý ukáže číslo namiesto odhadu.
+
+**Cieľová skupina:** bežní ľudia, ľudia s citlivou pokožkou hlavy, kaderníctva, kutilovia a študenti.
+
+![Business diagram](../../img/ea-business.png)
+
+Ceny a porovnanie s inými riešeniami sú v [prezentácii](../../presentation/slides.md).

@@ -23,20 +23,22 @@ guid: "c370d459-11b5-4941-b4c8-9d7c6aa452e5"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "backlog"
+title: "Backlog"
+sidebar_position: 13
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Blotly — Backlog"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viliam Vachan"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viliam Vachan"
+  - "Tomáš Majerník"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -74,7 +76,7 @@ created: "2026-09-17 11:24"
 modified: "2026-09-17 11:24"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -83,7 +85,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Viliam Vachan, Tomáš Majerník"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +97,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Viliam Vachan, Tomáš Majerník"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -104,7 +106,7 @@ copyright: "© 2025 Roman Kazicka"
 origin_repo: ""
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/Vilvac003/PRJ-123-Blotly"
 
 # Commit pôvodu
 origin_commit: ""
@@ -116,7 +118,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Viliam Vachan"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,4 +135,16 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ123 / 04-analysis / backlog.md
+[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/04-analysis/backlog.md)
+
+# 🗂️ Backlog vylepšení
+
+| Úprava | Dôvod | Stav |
+|--------|-------|------|
+| Upraviť 3D model na senzor BH1750 | pôvodný model počítal s iným senzorom (TSL2591), prototyp používa BH1750 (21×16 mm, vrecko je presne 21 mm) | plánované |
+| Pridať čiapočku tlačidla | tlačidlo 12×12×4,3 mm | plánované |
+| Prispôsobiť dĺžku pružiny | zvolená pružina 0,8×8,3×60 mm | plánované |
+| Osadiť prototyp do 3D skrinky | prototyp zatiaľ beží na breadboarde | plánované |
+| Opakovateľnosť a porovnanie s referenčným prístrojom | overenie presnosti | plánované |
+| Prahy (suché / normálne / mastné) | z nameraných percent | nápad |
+| Ukladanie histórie meraní | sledovanie zmien v čase | nápad |

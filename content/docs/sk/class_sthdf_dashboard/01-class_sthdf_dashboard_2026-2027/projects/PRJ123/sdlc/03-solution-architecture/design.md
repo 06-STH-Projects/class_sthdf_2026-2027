@@ -23,20 +23,22 @@ guid: "68ed3a88-30d4-48b3-b76c-a55f79e1c17d"
 dao: "class_sthdf_dashboard"
 
 # Názov zápisu – dopĺňa používateľ
-title: "design"
+title: "Diagramy z Enterprise Architect"
+sidebar_position: 9
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Blotly — Diagramy z Enterprise Architect"
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Viliam Vachan"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Viliam Vachan"
+  - "Tomáš Majerník"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -74,7 +76,7 @@ created: "2026-09-17 11:24"
 modified: "2026-09-17 11:24"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -83,7 +85,7 @@ privacy: "public"
 # ⚖ INTELLECTUAL PROPERTY -------------------------------------------
 
 # Držiteľ práv k obsahu – dopĺňa skript
-rights_holder_content: "Roman Kazicka"
+rights_holder_content: "Viliam Vachan, Tomáš Majerník"
 
 # Systémový vlastník práv
 rights_holder_system: "CAA / KNIFE / LetItGrow"
@@ -95,7 +97,7 @@ license: "CC-BY-NC-SA-4.0"
 disclaimer: "Use at your own risk. Methods provided as-is; participation is voluntary and context-aware."
 
 # Copyright
-copyright: "© 2025 Roman Kazicka"
+copyright: "© 2026 Viliam Vachan, Tomáš Majerník"
 
 
 # 🔗 ORIGIN / PROVENANCE ---------------------------------------------
@@ -104,7 +106,7 @@ copyright: "© 2025 Roman Kazicka"
 origin_repo: ""
 
 # URL pôvodného repozitára
-origin_repo_url: ""
+origin_repo_url: "https://github.com/Vilvac003/PRJ-123-Blotly"
 
 # Commit pôvodu
 origin_commit: ""
@@ -116,7 +118,7 @@ origin_branch: ""
 origin_system: "CAA"
 
 # Pôvodný autor
-origin_author: "Roman Kazicka"
+origin_author: "Viliam Vachan"
 
 # Importovaný zdroj
 origin_imported_from: ""
@@ -133,4 +135,62 @@ fm_reserved2: ""
 
 <!-- class_sthdf_dashboard_INSTANCE_ID: 01-class_sthdf_dashboard_2026-2027 -->
 
-PRJ123 / 03-solution-architecture / design.md
+[🏠 Domov](../../../../index.md) · [⬅️ Nahor](index.md) · [🌐 English](../../en/sdlc/03-solution-architecture/design.md)
+
+# 🧩 Diagramy z Enterprise Architect
+
+Všetky diagramy sú vytvorené v Enterprise Architect. Pri každom je jedna veta o tom, čo ukazuje.
+
+## 1. Business diagram (ArchiMate)
+
+Kto Blotly potrebuje a prečo: zainteresované strany, motivačné faktory, cieľ, požiadavky a business proces.
+
+![Business diagram (ArchiMate)](../../img/ea-business.png)
+
+## 2. Business class diagram (UML)
+
+Základné pojmy systému a ich vzťahy: používateľ, meranie, papierik, kazeta a zariadenie.
+
+![Business class diagram (UML)](../../img/ea-business-class.png)
+
+## 3. Digitálne dvojča (UML)
+
+Virtuálna kópia zariadenia: 3D model, konfigurácia a namerané údaje.
+
+![Digitálne dvojča (UML)](../../img/ea-digital-twin.png)
+
+## 4. Technologický diagram (ArchiMate)
+
+Technické súčasti a ich prepojenie: ESP32-C3, I²C zbernica, senzor, displej, LED, tlačidlo a skrinka.
+
+![Technologický diagram (ArchiMate)](../../img/ea-technology.png)
+
+## 5. Architektúra – komponenty (UML)
+
+Časti firmvéru a hardvéru, ktoré spolu komunikujú.
+
+![Architektúra – komponenty (UML)](../../img/ea-architecture.png)
+
+## 6. Aktivitný diagram (UML)
+
+Postup merania krok za krokom, od zapnutia po výsledok.
+
+![Aktivitný diagram (UML)](../../img/ea-activity.png)
+
+## 7. Sekvenčný diagram (UML)
+
+Kto s kým komunikuje počas jedného merania: tlačidlo, firmvér, LED, senzor a displej.
+
+![Sekvenčný diagram (UML)](../../img/ea-sequence.png)
+
+## 8. Stavový diagram (UML)
+
+V akých stavoch sa firmvér nachádza a čo ho medzi nimi prepína.
+
+![Stavový diagram (UML)](../../img/ea-state.png)
+
+## 9. Prípady použitia (UML)
+
+Čo môže používateľ s Blotly robiť.
+
+![Prípady použitia (UML)](../../img/ea-usecase.png)
